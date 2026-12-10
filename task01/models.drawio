@@ -519,19 +519,19 @@
         <mxCell id="user" value="Пользователь" style="whiteSpace=wrap;html=0;fontFamily=Helvetica;fontSize=17;strokeWidth=2;fillColor=#ffffff;strokeColor=#334155;" vertex="1" parent="1">
           <mxGeometry as="geometry" x="45" y="150" width="210" height="110" />
         </mxCell>
-        <mxCell id="browser" value="1. Отобразить сайт&#10;(браузер)" style="whiteSpace=wrap;html=0;fontFamily=Helvetica;fontSize=17;strokeWidth=2;fillColor=#ffffff;strokeColor=#334155;ellipse;" vertex="1" parent="1">
+        <mxCell id="browser" value="Отобразить сайт&#10;(браузер)" style="whiteSpace=wrap;html=0;fontFamily=Helvetica;fontSize=17;strokeWidth=2;fillColor=#eff6ff;strokeColor=#334155;rounded=1;absoluteArcSize=1;arcSize=28;spacingTop=30;" vertex="1" parent="1">
           <mxGeometry as="geometry" x="410" y="140" width="270" height="140" />
         </mxCell>
-        <mxCell id="server" value="2. Выдать ресурс&#10;(веб-сервер)" style="whiteSpace=wrap;html=0;fontFamily=Helvetica;fontSize=17;strokeWidth=2;fillColor=#ffffff;strokeColor=#334155;ellipse;" vertex="1" parent="1">
+        <mxCell id="server" value="Выдать ресурс&#10;(веб-сервер)" style="whiteSpace=wrap;html=0;fontFamily=Helvetica;fontSize=17;strokeWidth=2;fillColor=#eff6ff;strokeColor=#334155;rounded=1;absoluteArcSize=1;arcSize=28;spacingTop=30;" vertex="1" parent="1">
           <mxGeometry as="geometry" x="875" y="150" width="270" height="140" />
         </mxCell>
-        <mxCell id="files" value="D1: файлы сайта&#10;HTML и фото" style="whiteSpace=wrap;html=0;fontFamily=Helvetica;fontSize=17;strokeWidth=2;fillColor=#ffffff;strokeColor=#334155;shape=partialRectangle;top=1;bottom=1;left=0;right=0;" vertex="1" parent="1">
+        <mxCell id="files" value="Файлы сайта&#10;HTML и фото" style="whiteSpace=wrap;html=0;fontFamily=Helvetica;fontSize=17;strokeWidth=2;fillColor=#ffffff;strokeColor=#334155;shape=partialRectangle;top=1;bottom=1;left=1;right=0;spacingLeft=48;" vertex="1" parent="1">
           <mxGeometry as="geometry" x="875" y="445" width="270" height="100" />
         </mxCell>
-        <mxCell id="mail" value="3. Обработать почтовую ссылку" style="whiteSpace=wrap;html=0;fontFamily=Helvetica;fontSize=17;strokeWidth=2;fillColor=#ffffff;strokeColor=#334155;ellipse;" vertex="1" parent="1">
+        <mxCell id="mail" value="Обработать почтовую ссылку" style="whiteSpace=wrap;html=0;fontFamily=Helvetica;fontSize=17;strokeWidth=2;fillColor=#eff6ff;strokeColor=#334155;rounded=1;absoluteArcSize=1;arcSize=28;spacingTop=30;" vertex="1" parent="1">
           <mxGeometry as="geometry" x="410" y="620" width="270" height="140" />
         </mxCell>
-        <mxCell id="handler" value="4. Создать черновик&#10;(почтовый обработчик)" style="whiteSpace=wrap;html=0;fontFamily=Helvetica;fontSize=17;strokeWidth=2;fillColor=#ffffff;strokeColor=#334155;ellipse;" vertex="1" parent="1">
+        <mxCell id="handler" value="Создать черновик&#10;(почтовый обработчик)" style="whiteSpace=wrap;html=0;fontFamily=Helvetica;fontSize=17;strokeWidth=2;fillColor=#eff6ff;strokeColor=#334155;rounded=1;absoluteArcSize=1;arcSize=28;spacingTop=30;" vertex="1" parent="1">
           <mxGeometry as="geometry" x="860" y="635" width="285" height="110" />
         </mxCell>
         <mxCell id="edge0" style="edgeStyle=none;html=0;endArrow=block;strokeColor=#334155;strokeWidth=2;exitX=1.0;exitY=0.24545454545454545;exitPerimeter=0;entryX=0.0;entryY=0.2642857142857143;entryPerimeter=0;" edge="1" parent="1" source="user" target="browser">
@@ -595,7 +595,7 @@
           <mxGeometry as="geometry" x="801.0" y="340" width="170" height="64" />
         </mxCell>
         <mxCell id="label7" value="Байты файла" style="text;html=0;whiteSpace=wrap;fontSize=16;align=center;verticalAlign=middle;" vertex="1" parent="1">
-          <mxGeometry as="geometry" x="1015.0" y="340" width="170" height="64" />
+          <mxGeometry as="geometry" x="1080" y="340" width="120" height="64" />
         </mxCell>
         <mxCell id="label8" value="Адрес email из HTML" style="text;html=0;whiteSpace=wrap;fontSize=16;align=center;verticalAlign=middle;" vertex="1" parent="1">
           <mxGeometry as="geometry" x="555.0" y="422" width="170" height="64" />
@@ -608,6 +608,36 @@
         </mxCell>
         <mxCell id="label11" value="Черновик письма с заполненным получателем" style="text;html=0;whiteSpace=wrap;fontSize=16;align=center;verticalAlign=middle;" vertex="1" parent="1">
           <mxGeometry as="geometry" x="455.0" y="874" width="170" height="64" />
+        </mxCell>
+        <mxCell id="browser-divider" value="" style="rounded=0;strokeColor=none;fillColor=#334155;" vertex="1" parent="browser">
+          <mxGeometry as="geometry" x="0" y="29" width="270" height="2" />
+        </mxCell>
+        <mxCell id="browser-number" value="1" style="text;html=0;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=16;fontStyle=1;fontColor=#0f172a;" vertex="1" parent="browser">
+          <mxGeometry as="geometry" x="8" y="3" width="28" height="24" />
+        </mxCell>
+        <mxCell id="server-divider" value="" style="rounded=0;strokeColor=none;fillColor=#334155;" vertex="1" parent="server">
+          <mxGeometry as="geometry" x="0" y="29" width="270" height="2" />
+        </mxCell>
+        <mxCell id="server-number" value="2" style="text;html=0;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=16;fontStyle=1;fontColor=#0f172a;" vertex="1" parent="server">
+          <mxGeometry as="geometry" x="8" y="3" width="28" height="24" />
+        </mxCell>
+        <mxCell id="mail-divider" value="" style="rounded=0;strokeColor=none;fillColor=#334155;" vertex="1" parent="mail">
+          <mxGeometry as="geometry" x="0" y="29" width="270" height="2" />
+        </mxCell>
+        <mxCell id="mail-number" value="3" style="text;html=0;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=16;fontStyle=1;fontColor=#0f172a;" vertex="1" parent="mail">
+          <mxGeometry as="geometry" x="8" y="3" width="28" height="24" />
+        </mxCell>
+        <mxCell id="handler-divider" value="" style="rounded=0;strokeColor=none;fillColor=#334155;" vertex="1" parent="handler">
+          <mxGeometry as="geometry" x="0" y="29" width="285" height="2" />
+        </mxCell>
+        <mxCell id="handler-number" value="4" style="text;html=0;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=16;fontStyle=1;fontColor=#0f172a;" vertex="1" parent="handler">
+          <mxGeometry as="geometry" x="8" y="3" width="28" height="24" />
+        </mxCell>
+        <mxCell id="files-divider" value="" style="rounded=0;strokeColor=none;fillColor=#334155;" vertex="1" parent="files">
+          <mxGeometry as="geometry" x="47" y="0" width="2" height="100" />
+        </mxCell>
+        <mxCell id="files-number" value="D1" style="text;html=0;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=16;fontStyle=1;fontColor=#0f172a;" vertex="1" parent="files">
+          <mxGeometry as="geometry" x="0" y="38" width="48" height="24" />
         </mxCell>
       </root>
     </mxGraphModel>
