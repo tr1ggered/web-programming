@@ -186,241 +186,427 @@
     </mxGraphModel>
   </diagram>
   <diagram name="BPMN — открытие сайта и почтовой ссылки" id="1">
-    <mxGraphModel grid="1" gridSize="10" page="1" pageScale="1" pageWidth="922" pageHeight="861" background="#ffffff">
+    <mxGraphModel grid="1" gridSize="10" page="1" pageScale="1" pageWidth="1100" pageHeight="1170" background="#ffffff">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="user" parent="1" vertex="1" value="Пользователь" style="rounded=0;strokeWidth=2;fillColor=#f2f4f7;strokeColor=#172438;html=0;align=center;verticalAlign=middle;spacing=0;whiteSpace=wrap;fontFamily=DejaVu Sans;fontSize=21;fontStyle=1;fontColor=#172438;verticalAlign=top;spacingTop=12;">
-          <mxGeometry as="geometry" x="19" y="19" width="176" height="598" />
+        <mxCell id="user" parent="1" vertex="1" value="Пользователь" style="swimlane;horizontal=1;startSize=50;rounded=0;collapsible=0;container=1;swimlaneLine=1;strokeWidth=2;strokeColor=#172438;fillColor=#edf1f6;swimlaneFillColor=#ffffff;html=0;align=center;verticalAlign=middle;whiteSpace=wrap;spacing=0;fontFamily=DejaVu Sans;fontSize=22;fontColor=#172438;fontStyle=1;">
+          <mxGeometry as="geometry" x="10" y="10" width="295" height="1150" />
         </mxCell>
-        <mxCell id="browser" parent="1" vertex="1" value="Браузер" style="swimlane;horizontal=1;startSize=50;rounded=0;collapsible=0;container=1;pointerEvents=0;swimlaneLine=1;strokeWidth=2;fillColor=#f2f4f7;swimlaneFillColor=#ffffff;strokeColor=#172438;html=0;align=center;verticalAlign=middle;spacing=0;whiteSpace=wrap;fontFamily=DejaVu Sans;fontSize=21;fontStyle=1;fontColor=#172438;">
-          <mxGeometry as="geometry" x="333" y="19" width="290" height="823" />
+        <mxCell id="browser" parent="1" vertex="1" value="Браузер" style="swimlane;horizontal=1;startSize=50;rounded=0;collapsible=0;container=1;swimlaneLine=1;strokeWidth=2;strokeColor=#172438;fillColor=#edf1f6;swimlaneFillColor=#ffffff;html=0;align=center;verticalAlign=middle;whiteSpace=wrap;spacing=0;fontFamily=DejaVu Sans;fontSize=22;fontColor=#172438;fontStyle=1;">
+          <mxGeometry as="geometry" x="407" y="10" width="310" height="1150" />
         </mxCell>
-        <mxCell id="server" parent="1" vertex="1" value="Веб-сервер" style="rounded=0;strokeWidth=2;fillColor=#f2f4f7;strokeColor=#172438;html=0;align=center;verticalAlign=middle;spacing=0;whiteSpace=wrap;fontFamily=DejaVu Sans;fontSize=21;fontStyle=1;fontColor=#172438;verticalAlign=top;spacingTop=12;">
-          <mxGeometry as="geometry" x="751" y="115" width="153" height="357" />
+        <mxCell id="server" parent="1" vertex="1" value="Веб-сервер" style="swimlane;horizontal=1;startSize=50;rounded=0;collapsible=0;container=1;swimlaneLine=1;strokeWidth=2;strokeColor=#172438;fillColor=#edf1f6;swimlaneFillColor=#ffffff;html=0;align=center;verticalAlign=middle;whiteSpace=wrap;spacing=0;fontFamily=DejaVu Sans;fontSize=22;fontColor=#172438;fontStyle=1;">
+          <mxGeometry as="geometry" x="840" y="145" width="250" height="515" />
         </mxCell>
-        <mxCell id="mail" parent="1" vertex="1" value="Почтовый&#10;обработчик" style="rounded=0;strokeWidth=2;fillColor=#f2f4f7;strokeColor=#172438;html=0;align=center;verticalAlign=middle;spacing=0;whiteSpace=wrap;fontFamily=DejaVu Sans;fontSize=21;fontStyle=1;fontColor=#172438;">
-          <mxGeometry as="geometry" x="721" y="699" width="183" height="53" />
+        <mxCell id="mail" parent="1" vertex="1" value="Почтовый обработчик" style="swimlane;horizontal=1;startSize=50;rounded=0;collapsible=0;container=1;swimlaneLine=1;strokeWidth=2;strokeColor=#172438;fillColor=#edf1f6;swimlaneFillColor=#ffffff;html=0;align=center;verticalAlign=middle;whiteSpace=wrap;spacing=0;fontFamily=DejaVu Sans;fontSize=20;fontColor=#172438;fontStyle=1;">
+          <mxGeometry as="geometry" x="804" y="786" width="286" height="374" />
         </mxCell>
-        <mxCell id="start" parent="browser" vertex="1" value="" style="ellipse;aspect=fixed;fillColor=#e8f4ec;strokeColor=#172438;strokeWidth=2;">
-          <mxGeometry as="geometry" x="129.0" y="70.0" width="42" height="42" />
+        <mxCell id="start" parent="user" vertex="1" value="" style="ellipse;aspect=fixed;fillColor=#ffffff;strokeColor=#172438;strokeWidth=2;">
+          <mxGeometry as="geometry" x="130" y="72" width="36" height="36" />
         </mxCell>
-        <mxCell id="start-marker" parent="start" vertex="1" value="" style="rounded=0;fillColor=#ffffff;strokeColor=#172438;strokeWidth=1.5;">
-          <mxGeometry as="geometry" x="10.0" y="14.0" width="22" height="14" />
+        <mxCell id="enter-url" parent="user" vertex="1" value="Ввести адрес&#10;и нажать Enter" style="rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#e9f4ed;strokeColor=#172438;strokeWidth=2;html=0;align=center;verticalAlign=middle;whiteSpace=wrap;spacing=0;fontFamily=DejaVu Sans;fontSize=21;fontColor=#172438;fontStyle=0;">
+          <mxGeometry as="geometry" x="29.0" y="132.0" width="238" height="64" />
         </mxCell>
-        <mxCell id="start-marker-left" parent="start-marker" edge="1" style="edgeStyle=none;startArrow=none;endArrow=none;strokeColor=#172438;strokeWidth=1.5;">
+        <mxCell id="page-ready" parent="user" vertex="1" value="" style="ellipse;aspect=fixed;fillColor=#ffffff;strokeColor=#172438;strokeWidth=2;">
+          <mxGeometry as="geometry" x="126" y="583" width="44" height="44" />
+        </mxCell>
+        <mxCell id="page-ready-inner" parent="page-ready" vertex="1" value="" style="ellipse;aspect=fixed;fillColor=#ffffff;strokeColor=#172438;strokeWidth=1.5;">
+          <mxGeometry as="geometry" x="4" y="4" width="36" height="36" />
+        </mxCell>
+        <mxCell id="page-ready-envelope" parent="page-ready" vertex="1" value="" style="rounded=0;strokeColor=#172438;strokeWidth=1.6;fillColor=#ffffff;">
+          <mxGeometry as="geometry" x="10" y="14" width="24" height="16" />
+        </mxCell>
+        <mxCell id="page-ready-envelope-fold" parent="page-ready-envelope" edge="1" style="edgeStyle=none;startArrow=none;endArrow=none;strokeColor=#172438;strokeWidth=1.6;">
           <mxGeometry as="geometry" relative="1">
             <mxPoint as="sourcePoint" x="0" y="0" />
-            <mxPoint as="targetPoint" x="11" y="8" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="start-marker-right" parent="start-marker" edge="1" style="edgeStyle=none;startArrow=none;endArrow=none;strokeColor=#172438;strokeWidth=1.5;">
-          <mxGeometry as="geometry" relative="1">
-            <mxPoint as="sourcePoint" x="11" y="8" />
-            <mxPoint as="targetPoint" x="22" y="0" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="get-html" parent="browser" vertex="1" value="Запросить HTML" style="rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#e9f1fb;strokeColor=#172438;strokeWidth=2;html=0;align=center;verticalAlign=middle;spacing=0;whiteSpace=wrap;fontFamily=DejaVu Sans;fontSize=20;fontStyle=0;fontColor=#172438;">
-          <mxGeometry as="geometry" x="50" y="135" width="200" height="50" />
-        </mxCell>
-        <mxCell id="receive-html" parent="browser" vertex="1" value="" style="ellipse;aspect=fixed;fillColor=#ffffff;strokeColor=#172438;strokeWidth=2;">
-          <mxGeometry as="geometry" x="129.0" y="201.0" width="42" height="42" />
-        </mxCell>
-        <mxCell id="receive-html-inner" parent="receive-html" vertex="1" value="" style="ellipse;aspect=fixed;fillColor=#ffffff;strokeColor=#172438;strokeWidth=1.3;">
-          <mxGeometry as="geometry" x="4.0" y="4.0" width="34" height="34" />
-        </mxCell>
-        <mxCell id="receive-html-marker" parent="receive-html" vertex="1" value="" style="rounded=0;fillColor=#ffffff;strokeColor=#172438;strokeWidth=1.5;">
-          <mxGeometry as="geometry" x="10.0" y="14.0" width="22" height="14" />
-        </mxCell>
-        <mxCell id="receive-html-marker-left" parent="receive-html-marker" edge="1" style="edgeStyle=none;startArrow=none;endArrow=none;strokeColor=#172438;strokeWidth=1.5;">
-          <mxGeometry as="geometry" relative="1">
-            <mxPoint as="sourcePoint" x="0" y="0" />
-            <mxPoint as="targetPoint" x="11" y="8" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="receive-html-marker-right" parent="receive-html-marker" edge="1" style="edgeStyle=none;startArrow=none;endArrow=none;strokeColor=#172438;strokeWidth=1.5;">
-          <mxGeometry as="geometry" relative="1">
-            <mxPoint as="sourcePoint" x="11" y="8" />
-            <mxPoint as="targetPoint" x="22" y="0" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="parse-html" parent="browser" vertex="1" value="Разобрать HTML&#10;и найти адрес фото" style="rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#e9f1fb;strokeColor=#172438;strokeWidth=2;html=0;align=center;verticalAlign=middle;spacing=0;whiteSpace=wrap;fontFamily=DejaVu Sans;fontSize=20;fontStyle=0;fontColor=#172438;">
-          <mxGeometry as="geometry" x="43" y="260" width="214" height="56" />
-        </mxCell>
-        <mxCell id="get-photo" parent="browser" vertex="1" value="Запросить фото" style="rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#e9f1fb;strokeColor=#172438;strokeWidth=2;html=0;align=center;verticalAlign=middle;spacing=0;whiteSpace=wrap;fontFamily=DejaVu Sans;fontSize=20;fontStyle=0;fontColor=#172438;">
-          <mxGeometry as="geometry" x="50" y="336" width="200" height="50" />
-        </mxCell>
-        <mxCell id="receive-photo" parent="browser" vertex="1" value="" style="ellipse;aspect=fixed;fillColor=#ffffff;strokeColor=#172438;strokeWidth=2;">
-          <mxGeometry as="geometry" x="129.0" y="403.0" width="42" height="42" />
-        </mxCell>
-        <mxCell id="receive-photo-inner" parent="receive-photo" vertex="1" value="" style="ellipse;aspect=fixed;fillColor=#ffffff;strokeColor=#172438;strokeWidth=1.3;">
-          <mxGeometry as="geometry" x="4.0" y="4.0" width="34" height="34" />
-        </mxCell>
-        <mxCell id="receive-photo-marker" parent="receive-photo" vertex="1" value="" style="rounded=0;fillColor=#ffffff;strokeColor=#172438;strokeWidth=1.5;">
-          <mxGeometry as="geometry" x="10.0" y="14.0" width="22" height="14" />
-        </mxCell>
-        <mxCell id="receive-photo-marker-left" parent="receive-photo-marker" edge="1" style="edgeStyle=none;startArrow=none;endArrow=none;strokeColor=#172438;strokeWidth=1.5;">
-          <mxGeometry as="geometry" relative="1">
-            <mxPoint as="sourcePoint" x="0" y="0" />
-            <mxPoint as="targetPoint" x="11" y="8" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="receive-photo-marker-right" parent="receive-photo-marker" edge="1" style="edgeStyle=none;startArrow=none;endArrow=none;strokeColor=#172438;strokeWidth=1.5;">
-          <mxGeometry as="geometry" relative="1">
-            <mxPoint as="sourcePoint" x="11" y="8" />
-            <mxPoint as="targetPoint" x="22" y="0" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="display" parent="browser" vertex="1" value="Показать страницу&#10;с фотографией" style="rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#e9f1fb;strokeColor=#172438;strokeWidth=2;html=0;align=center;verticalAlign=middle;spacing=0;whiteSpace=wrap;fontFamily=DejaVu Sans;fontSize=20;fontStyle=0;fontColor=#172438;">
-          <mxGeometry as="geometry" x="43" y="463" width="214" height="56" />
-        </mxCell>
-        <mxCell id="receive-choice" parent="browser" vertex="1" value="" style="ellipse;aspect=fixed;fillColor=#ffffff;strokeColor=#172438;strokeWidth=2;">
-          <mxGeometry as="geometry" x="129.0" y="538.0" width="42" height="42" />
-        </mxCell>
-        <mxCell id="receive-choice-inner" parent="receive-choice" vertex="1" value="" style="ellipse;aspect=fixed;fillColor=#ffffff;strokeColor=#172438;strokeWidth=1.3;">
-          <mxGeometry as="geometry" x="4.0" y="4.0" width="34" height="34" />
-        </mxCell>
-        <mxCell id="receive-choice-marker" parent="receive-choice" vertex="1" value="" style="rounded=0;fillColor=#ffffff;strokeColor=#172438;strokeWidth=1.5;">
-          <mxGeometry as="geometry" x="10.0" y="14.0" width="22" height="14" />
-        </mxCell>
-        <mxCell id="receive-choice-marker-left" parent="receive-choice-marker" edge="1" style="edgeStyle=none;startArrow=none;endArrow=none;strokeColor=#172438;strokeWidth=1.5;">
-          <mxGeometry as="geometry" relative="1">
-            <mxPoint as="sourcePoint" x="0" y="0" />
-            <mxPoint as="targetPoint" x="11" y="8" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="receive-choice-marker-right" parent="receive-choice-marker" edge="1" style="edgeStyle=none;startArrow=none;endArrow=none;strokeColor=#172438;strokeWidth=1.5;">
-          <mxGeometry as="geometry" relative="1">
-            <mxPoint as="sourcePoint" x="11" y="8" />
-            <mxPoint as="targetPoint" x="22" y="0" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="choice" parent="browser" vertex="1" value="×" style="rhombus;fillColor=#fff5dc;strokeColor=#172438;strokeWidth=2;html=0;align=center;verticalAlign=middle;spacing=0;whiteSpace=wrap;fontFamily=DejaVu Sans;fontSize=28;fontStyle=1;fontColor=#172438;">
-          <mxGeometry as="geometry" x="127" y="601" width="46" height="46" />
-        </mxCell>
-        <mxCell id="pass-mailto" parent="browser" vertex="1" value="Передать URI" style="rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#e9f1fb;strokeColor=#172438;strokeWidth=2;html=0;align=center;verticalAlign=middle;spacing=0;whiteSpace=wrap;fontFamily=DejaVu Sans;fontSize=20;fontStyle=0;fontColor=#172438;">
-          <mxGeometry as="geometry" x="67" y="680" width="166" height="45" />
-        </mxCell>
-        <mxCell id="view-ended" parent="browser" vertex="1" value="" style="ellipse;aspect=fixed;fillColor=#ffffff;strokeColor=#172438;strokeWidth=4;">
-          <mxGeometry as="geometry" x="23.0" y="740.0" width="38" height="38" />
-        </mxCell>
-        <mxCell id="mailto-passed" parent="browser" vertex="1" value="" style="ellipse;aspect=fixed;fillColor=#ffffff;strokeColor=#172438;strokeWidth=4;">
-          <mxGeometry as="geometry" x="131.0" y="740.0" width="38" height="38" />
-        </mxCell>
-        <mxCell id="start-get" parent="browser" edge="1" source="start" target="get-html" style="edgeStyle=none;rounded=0;strokeColor=#172438;strokeWidth=2.2;endArrow=block;endFill=1;endSize=9;exitX=0.500;exitY=1.000;exitPerimeter=0;entryX=0.500;entryY=0.000;entryPerimeter=0;">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="get-await-html" parent="browser" edge="1" source="get-html" target="receive-html" style="edgeStyle=none;rounded=0;strokeColor=#172438;strokeWidth=2.2;endArrow=block;endFill=1;endSize=9;exitX=0.500;exitY=1.000;exitPerimeter=0;entryX=0.500;entryY=0.000;entryPerimeter=0;">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="html-parse" parent="browser" edge="1" source="receive-html" target="parse-html" style="edgeStyle=none;rounded=0;strokeColor=#172438;strokeWidth=2.2;endArrow=block;endFill=1;endSize=9;exitX=0.500;exitY=1.000;exitPerimeter=0;entryX=0.500;entryY=0.000;entryPerimeter=0;">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="parse-get-photo" parent="browser" edge="1" source="parse-html" target="get-photo" style="edgeStyle=none;rounded=0;strokeColor=#172438;strokeWidth=2.2;endArrow=block;endFill=1;endSize=9;exitX=0.500;exitY=1.000;exitPerimeter=0;entryX=0.500;entryY=0.000;entryPerimeter=0;">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="get-await-photo" parent="browser" edge="1" source="get-photo" target="receive-photo" style="edgeStyle=none;rounded=0;strokeColor=#172438;strokeWidth=2.2;endArrow=block;endFill=1;endSize=9;exitX=0.500;exitY=1.000;exitPerimeter=0;entryX=0.500;entryY=0.000;entryPerimeter=0;">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="photo-display" parent="browser" edge="1" source="receive-photo" target="display" style="edgeStyle=none;rounded=0;strokeColor=#172438;strokeWidth=2.2;endArrow=block;endFill=1;endSize=9;exitX=0.500;exitY=1.000;exitPerimeter=0;entryX=0.500;entryY=0.000;entryPerimeter=0;">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="display-await-choice" parent="browser" edge="1" source="display" target="receive-choice" style="edgeStyle=none;rounded=0;strokeColor=#172438;strokeWidth=2.2;endArrow=block;endFill=1;endSize=9;exitX=0.500;exitY=1.000;exitPerimeter=0;entryX=0.500;entryY=0.000;entryPerimeter=0;">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="action-choice" parent="browser" edge="1" source="receive-choice" target="choice" style="edgeStyle=none;rounded=0;strokeColor=#172438;strokeWidth=2.2;endArrow=block;endFill=1;endSize=9;exitX=0.500;exitY=1.000;exitPerimeter=0;entryX=0.500;entryY=0.000;entryPerimeter=0;">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="choice-mailto" parent="browser" edge="1" source="choice" target="pass-mailto" style="edgeStyle=none;rounded=0;strokeColor=#172438;strokeWidth=2.2;endArrow=block;endFill=1;endSize=9;exitX=0.500;exitY=1.000;exitPerimeter=0;entryX=0.500;entryY=0.000;entryPerimeter=0;">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="choice-finish" parent="browser" edge="1" source="choice" target="view-ended" style="edgeStyle=none;rounded=0;strokeColor=#172438;strokeWidth=2.2;endArrow=block;endFill=1;endSize=9;exitX=0.000;exitY=0.500;exitPerimeter=0;entryX=0.500;entryY=0.000;entryPerimeter=0;">
-          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="targetPoint" x="24" y="0" />
             <Array as="points">
-              <mxPoint x="42" y="624" />
+              <mxPoint x="12" y="9" />
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="mailto-end" parent="browser" edge="1" source="pass-mailto" target="mailto-passed" style="edgeStyle=none;rounded=0;strokeColor=#172438;strokeWidth=2.2;endArrow=block;endFill=1;endSize=9;exitX=0.500;exitY=1.000;exitPerimeter=0;entryX=0.500;entryY=0.000;entryPerimeter=0;">
+        <mxCell id="view" parent="user" vertex="1" value="Просмотреть&#10;визитку" style="rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#e9f4ed;strokeColor=#172438;strokeWidth=2;html=0;align=center;verticalAlign=middle;whiteSpace=wrap;spacing=0;fontFamily=DejaVu Sans;fontSize=21;fontColor=#172438;fontStyle=0;">
+          <mxGeometry as="geometry" x="28.0" y="652.0" width="240" height="64" />
+        </mxCell>
+        <mxCell id="decide" parent="user" vertex="1" value="×" style="rhombus;fillColor=#fff4d8;strokeColor=#172438;strokeWidth=2;html=0;align=center;verticalAlign=middle;whiteSpace=wrap;spacing=0;fontFamily=DejaVu Sans;fontSize=34;fontColor=#172438;fontStyle=1;">
+          <mxGeometry as="geometry" x="118" y="759" width="60" height="60" />
+        </mxCell>
+        <mxCell id="question" parent="user" vertex="1" value="Написать&#10;автору?" style="text;strokeColor=none;fillColor=none;html=0;align=center;verticalAlign=middle;whiteSpace=wrap;spacing=0;fontFamily=DejaVu Sans;fontSize=19;fontColor=#172438;fontStyle=0;">
+          <mxGeometry as="geometry" x="156.5" y="719.7" width="133" height="48.6" />
+        </mxCell>
+        <mxCell id="yes" parent="user" vertex="1" value="Да" style="text;strokeColor=none;fillColor=none;html=0;align=center;verticalAlign=middle;whiteSpace=wrap;spacing=0;fontFamily=DejaVu Sans;fontSize=20;fontColor=#172438;fontStyle=0;">
+          <mxGeometry as="geometry" x="46.5" y="756.5" width="47" height="27.0" />
+        </mxCell>
+        <mxCell id="no" parent="user" vertex="1" value="Нет" style="text;strokeColor=none;fillColor=none;html=0;align=center;verticalAlign=middle;whiteSpace=wrap;spacing=0;fontFamily=DejaVu Sans;fontSize=20;fontColor=#172438;fontStyle=0;">
+          <mxGeometry as="geometry" x="178.0" y="814.5" width="56" height="27.0" />
+        </mxCell>
+        <mxCell id="close" parent="user" vertex="1" value="Закрыть&#10;вкладку" style="rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#e9f4ed;strokeColor=#172438;strokeWidth=2;html=0;align=center;verticalAlign=middle;whiteSpace=wrap;spacing=0;fontFamily=DejaVu Sans;fontSize=21;fontColor=#172438;fontStyle=0;">
+          <mxGeometry as="geometry" x="64.0" y="847.0" width="210" height="60" />
+        </mxCell>
+        <mxCell id="user-left" parent="user" vertex="1" value="" style="ellipse;aspect=fixed;fillColor=#ffffff;strokeColor=#172438;strokeWidth=4.2;">
+          <mxGeometry as="geometry" x="151" y="922" width="36" height="36" />
+        </mxCell>
+        <mxCell id="click" parent="user" vertex="1" value="Нажать ссылку&#10;mailto:" style="rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#e9f4ed;strokeColor=#172438;strokeWidth=2;html=0;align=center;verticalAlign=middle;whiteSpace=wrap;spacing=0;fontFamily=DejaVu Sans;fontSize=21;fontColor=#172438;fontStyle=0;">
+          <mxGeometry as="geometry" x="58.0" y="966.0" width="222" height="62" />
+        </mxCell>
+        <mxCell id="user-clicked" parent="user" vertex="1" value="" style="ellipse;aspect=fixed;fillColor=#ffffff;strokeColor=#172438;strokeWidth=4.2;">
+          <mxGeometry as="geometry" x="151" y="1064" width="36" height="36" />
+        </mxCell>
+        <mxCell id="start-to-enter-url" parent="user" edge="1" source="start" target="enter-url" style="edgeStyle=none;rounded=0;strokeColor=#172438;strokeWidth=2.2;endArrow=block;endFill=1;endSize=9;exitX=0.5;exitY=1.0;exitPerimeter=0;entryX=0.5;entryY=0.0;entryPerimeter=0;">
           <mxGeometry as="geometry" relative="1" />
         </mxCell>
-        <mxCell id="confirmed-url" parent="1" edge="1" source="user" target="start" style="edgeStyle=none;rounded=0;strokeColor=#172438;strokeWidth=2.2;startArrow=oval;startFill=0;startSize=8;endArrow=open;endFill=0;endSize=10;dashed=1;dashPattern=8 6;exitX=1.000;exitY=0.152;exitPerimeter=0;entryX=0.000;entryY=0.500;entryPerimeter=0;">
+        <mxCell id="enter-url-to-page-ready" parent="user" edge="1" source="enter-url" target="page-ready" style="edgeStyle=none;rounded=0;strokeColor=#172438;strokeWidth=2.2;endArrow=block;endFill=1;endSize=9;exitX=0.5;exitY=1.0;exitPerimeter=0;entryX=0.5;entryY=0.0;entryPerimeter=0;">
           <mxGeometry as="geometry" relative="1" />
         </mxCell>
-        <mxCell id="http-get-html" parent="1" edge="1" source="get-html" target="server" style="edgeStyle=none;rounded=0;strokeColor=#172438;strokeWidth=2.2;startArrow=oval;startFill=0;startSize=8;endArrow=open;endFill=0;endSize=10;dashed=1;dashPattern=8 6;exitX=1.000;exitY=0.500;exitPerimeter=0;entryX=0.000;entryY=0.179;entryPerimeter=0;">
+        <mxCell id="page-ready-to-view" parent="user" edge="1" source="page-ready" target="view" style="edgeStyle=none;rounded=0;strokeColor=#172438;strokeWidth=2.2;endArrow=block;endFill=1;endSize=9;exitX=0.5;exitY=1.0;exitPerimeter=0;entryX=0.5;entryY=0.0;entryPerimeter=0;">
           <mxGeometry as="geometry" relative="1" />
         </mxCell>
-        <mxCell id="http-200-html" parent="1" edge="1" source="server" target="receive-html" style="edgeStyle=none;rounded=0;strokeColor=#172438;strokeWidth=2.2;startArrow=oval;startFill=0;startSize=8;endArrow=open;endFill=0;endSize=10;dashed=1;dashPattern=8 6;exitX=0.000;exitY=0.353;exitPerimeter=0;entryX=1.000;entryY=0.500;entryPerimeter=0;">
+        <mxCell id="view-to-decide" parent="user" edge="1" source="view" target="decide" style="edgeStyle=none;rounded=0;strokeColor=#172438;strokeWidth=2.2;endArrow=block;endFill=1;endSize=9;exitX=0.5;exitY=1.0;exitPerimeter=0;entryX=0.5;entryY=0.0;entryPerimeter=0;">
           <mxGeometry as="geometry" relative="1" />
         </mxCell>
-        <mxCell id="http-get-photo" parent="1" edge="1" source="get-photo" target="server" style="edgeStyle=none;rounded=0;strokeColor=#172438;strokeWidth=2.2;startArrow=oval;startFill=0;startSize=8;endArrow=open;endFill=0;endSize=10;dashed=1;dashPattern=8 6;exitX=1.000;exitY=0.500;exitPerimeter=0;entryX=0.000;entryY=0.742;entryPerimeter=0;">
+        <mxCell id="decide-to-close" parent="user" edge="1" source="decide" target="close" style="edgeStyle=none;rounded=0;strokeColor=#172438;strokeWidth=2.2;endArrow=block;endFill=1;endSize=9;exitX=0.5;exitY=1.0;exitPerimeter=0;entryX=0.5;entryY=0.0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="148" y="829" />
+              <mxPoint x="169" y="829" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="decide-to-click" parent="user" edge="1" source="decide" target="click" style="edgeStyle=none;rounded=0;strokeColor=#172438;strokeWidth=2.2;endArrow=block;endFill=1;endSize=9;exitX=0.0;exitY=0.5;exitPerimeter=0;entryX=0.0;entryY=0.5;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="26" y="789" />
+              <mxPoint x="26" y="997" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="close-to-user-left" parent="user" edge="1" source="close" target="user-left" style="edgeStyle=none;rounded=0;strokeColor=#172438;strokeWidth=2.2;endArrow=block;endFill=1;endSize=9;exitX=0.5;exitY=1.0;exitPerimeter=0;entryX=0.5;entryY=0.0;entryPerimeter=0;">
           <mxGeometry as="geometry" relative="1" />
         </mxCell>
-        <mxCell id="http-200-photo" parent="1" edge="1" source="server" target="receive-photo" style="edgeStyle=none;rounded=0;strokeColor=#172438;strokeWidth=2.2;startArrow=oval;startFill=0;startSize=8;endArrow=open;endFill=0;endSize=10;dashed=1;dashPattern=8 6;exitX=0.000;exitY=0.919;exitPerimeter=0;entryX=1.000;entryY=0.500;entryPerimeter=0;">
+        <mxCell id="click-to-user-clicked" parent="user" edge="1" source="click" target="user-clicked" style="edgeStyle=none;rounded=0;strokeColor=#172438;strokeWidth=2.2;endArrow=block;endFill=1;endSize=9;exitX=0.5;exitY=1.0;exitPerimeter=0;entryX=0.5;entryY=0.0;entryPerimeter=0;">
           <mxGeometry as="geometry" relative="1" />
         </mxCell>
-        <mxCell id="page-for-user" parent="1" edge="1" source="display" target="user" style="edgeStyle=none;rounded=0;strokeColor=#172438;strokeWidth=2.2;startArrow=oval;startFill=0;startSize=8;endArrow=open;endFill=0;endSize=10;dashed=1;dashPattern=8 6;exitX=0.000;exitY=0.500;exitPerimeter=0;entryX=1.000;entryY=0.821;entryPerimeter=0;">
+        <mxCell id="url" parent="browser" vertex="1" value="" style="ellipse;aspect=fixed;fillColor=#ffffff;strokeColor=#172438;strokeWidth=2;">
+          <mxGeometry as="geometry" x="133" y="142" width="44" height="44" />
+        </mxCell>
+        <mxCell id="url-envelope" parent="url" vertex="1" value="" style="rounded=0;strokeColor=#172438;strokeWidth=1.6;fillColor=#ffffff;">
+          <mxGeometry as="geometry" x="10" y="14" width="24" height="16" />
+        </mxCell>
+        <mxCell id="url-envelope-fold" parent="url-envelope" edge="1" style="edgeStyle=none;startArrow=none;endArrow=none;strokeColor=#172438;strokeWidth=1.6;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="0" y="0" />
+            <mxPoint as="targetPoint" x="24" y="0" />
+            <Array as="points">
+              <mxPoint x="12" y="9" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="get-html" parent="browser" vertex="1" value="Запросить HTML" style="rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#e9f1fb;strokeColor=#172438;strokeWidth=2;html=0;align=center;verticalAlign=middle;whiteSpace=wrap;spacing=0;fontFamily=DejaVu Sans;fontSize=21;fontColor=#172438;fontStyle=0;">
+          <mxGeometry as="geometry" x="35.0" y="213.0" width="240" height="54" />
+        </mxCell>
+        <mxCell id="html" parent="browser" vertex="1" value="" style="ellipse;aspect=fixed;fillColor=#ffffff;strokeColor=#172438;strokeWidth=2;">
+          <mxGeometry as="geometry" x="133" y="296" width="44" height="44" />
+        </mxCell>
+        <mxCell id="html-inner" parent="html" vertex="1" value="" style="ellipse;aspect=fixed;fillColor=#ffffff;strokeColor=#172438;strokeWidth=1.5;">
+          <mxGeometry as="geometry" x="4" y="4" width="36" height="36" />
+        </mxCell>
+        <mxCell id="html-envelope" parent="html" vertex="1" value="" style="rounded=0;strokeColor=#172438;strokeWidth=1.6;fillColor=#ffffff;">
+          <mxGeometry as="geometry" x="10" y="14" width="24" height="16" />
+        </mxCell>
+        <mxCell id="html-envelope-fold" parent="html-envelope" edge="1" style="edgeStyle=none;startArrow=none;endArrow=none;strokeColor=#172438;strokeWidth=1.6;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="0" y="0" />
+            <mxPoint as="targetPoint" x="24" y="0" />
+            <Array as="points">
+              <mxPoint x="12" y="9" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="parse" parent="browser" vertex="1" value="Найти адрес фото&#10;в разметке HTML" style="rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#e9f1fb;strokeColor=#172438;strokeWidth=2;html=0;align=center;verticalAlign=middle;whiteSpace=wrap;spacing=0;fontFamily=DejaVu Sans;fontSize=21;fontColor=#172438;fontStyle=0;">
+          <mxGeometry as="geometry" x="23.0" y="360.0" width="264" height="64" />
+        </mxCell>
+        <mxCell id="get-photo" parent="browser" vertex="1" value="Запросить фото" style="rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#e9f1fb;strokeColor=#172438;strokeWidth=2;html=0;align=center;verticalAlign=middle;whiteSpace=wrap;spacing=0;fontFamily=DejaVu Sans;fontSize=21;fontColor=#172438;fontStyle=0;">
+          <mxGeometry as="geometry" x="35.0" y="440.0" width="240" height="50" />
+        </mxCell>
+        <mxCell id="photo" parent="browser" vertex="1" value="" style="ellipse;aspect=fixed;fillColor=#ffffff;strokeColor=#172438;strokeWidth=2;">
+          <mxGeometry as="geometry" x="133" y="508" width="44" height="44" />
+        </mxCell>
+        <mxCell id="photo-inner" parent="photo" vertex="1" value="" style="ellipse;aspect=fixed;fillColor=#ffffff;strokeColor=#172438;strokeWidth=1.5;">
+          <mxGeometry as="geometry" x="4" y="4" width="36" height="36" />
+        </mxCell>
+        <mxCell id="photo-envelope" parent="photo" vertex="1" value="" style="rounded=0;strokeColor=#172438;strokeWidth=1.6;fillColor=#ffffff;">
+          <mxGeometry as="geometry" x="10" y="14" width="24" height="16" />
+        </mxCell>
+        <mxCell id="photo-envelope-fold" parent="photo-envelope" edge="1" style="edgeStyle=none;startArrow=none;endArrow=none;strokeColor=#172438;strokeWidth=1.6;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="0" y="0" />
+            <mxPoint as="targetPoint" x="24" y="0" />
+            <Array as="points">
+              <mxPoint x="12" y="9" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="display" parent="browser" vertex="1" value="Показать визитку&#10;с фотографией" style="rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#e9f1fb;strokeColor=#172438;strokeWidth=2;html=0;align=center;verticalAlign=middle;whiteSpace=wrap;spacing=0;fontFamily=DejaVu Sans;fontSize=21;fontColor=#172438;fontStyle=0;">
+          <mxGeometry as="geometry" x="31.0" y="574.0" width="248" height="62" />
+        </mxCell>
+        <mxCell id="await-action" parent="browser" vertex="1" value="" style="rhombus;fillColor=#fff4d8;strokeColor=#172438;strokeWidth=2;html=0;align=center;verticalAlign=middle;whiteSpace=wrap;spacing=0;fontFamily=DejaVu Sans;fontSize=34;fontColor=#172438;fontStyle=1;">
+          <mxGeometry as="geometry" x="125" y="759" width="60" height="60" />
+        </mxCell>
+        <mxCell id="await-action-outer" parent="await-action" vertex="1" value="" style="ellipse;aspect=fixed;fillColor=#ffffff;strokeColor=#172438;strokeWidth=1.7;">
+          <mxGeometry as="geometry" x="13" y="13" width="34" height="34" />
+        </mxCell>
+        <mxCell id="await-action-inner" parent="await-action" vertex="1" value="" style="ellipse;aspect=fixed;fillColor=#ffffff;strokeColor=#172438;strokeWidth=1.3;">
+          <mxGeometry as="geometry" x="16" y="16" width="28" height="28" />
+        </mxCell>
+        <mxCell id="await-action-pentagon" parent="await-action" edge="1" style="edgeStyle=none;startArrow=none;endArrow=none;strokeColor=#172438;strokeWidth=1.6;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="30.0" y="20.0" />
+            <mxPoint as="targetPoint" x="30.0" y="20.0" />
+            <Array as="points">
+              <mxPoint x="39.51" y="26.91" />
+              <mxPoint x="35.88" y="38.09" />
+              <mxPoint x="24.12" y="38.09" />
+              <mxPoint x="20.49" y="26.91" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wait-label" parent="browser" vertex="1" value="Ожидание&#10;команды" style="text;strokeColor=none;fillColor=none;html=0;align=center;verticalAlign=middle;whiteSpace=wrap;spacing=0;fontFamily=DejaVu Sans;fontSize=19;fontColor=#172438;fontStyle=0;">
+          <mxGeometry as="geometry" x="158.5" y="687.7" width="145" height="48.6" />
+        </mxCell>
+        <mxCell id="close-command" parent="browser" vertex="1" value="" style="ellipse;aspect=fixed;fillColor=#ffffff;strokeColor=#172438;strokeWidth=2;">
+          <mxGeometry as="geometry" x="46" y="855" width="44" height="44" />
+        </mxCell>
+        <mxCell id="close-command-inner" parent="close-command" vertex="1" value="" style="ellipse;aspect=fixed;fillColor=#ffffff;strokeColor=#172438;strokeWidth=1.5;">
+          <mxGeometry as="geometry" x="4" y="4" width="36" height="36" />
+        </mxCell>
+        <mxCell id="close-command-envelope" parent="close-command" vertex="1" value="" style="rounded=0;strokeColor=#172438;strokeWidth=1.6;fillColor=#ffffff;">
+          <mxGeometry as="geometry" x="10" y="14" width="24" height="16" />
+        </mxCell>
+        <mxCell id="close-command-envelope-fold" parent="close-command-envelope" edge="1" style="edgeStyle=none;startArrow=none;endArrow=none;strokeColor=#172438;strokeWidth=1.6;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="0" y="0" />
+            <mxPoint as="targetPoint" x="24" y="0" />
+            <Array as="points">
+              <mxPoint x="12" y="9" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="closed" parent="browser" vertex="1" value="" style="ellipse;aspect=fixed;fillColor=#ffffff;strokeColor=#172438;strokeWidth=4.2;">
+          <mxGeometry as="geometry" x="50" y="922" width="36" height="36" />
+        </mxCell>
+        <mxCell id="close-label" parent="browser" vertex="1" value="Закрытие" style="text;strokeColor=none;fillColor=none;html=0;align=center;verticalAlign=middle;whiteSpace=wrap;spacing=0;fontFamily=DejaVu Sans;fontSize=19;fontColor=#172438;fontStyle=0;">
+          <mxGeometry as="geometry" x="99.0" y="864.1" width="118" height="25.8" />
+        </mxCell>
+        <mxCell id="link-command" parent="browser" vertex="1" value="" style="ellipse;aspect=fixed;fillColor=#ffffff;strokeColor=#172438;strokeWidth=2;">
+          <mxGeometry as="geometry" x="221" y="975" width="44" height="44" />
+        </mxCell>
+        <mxCell id="link-command-inner" parent="link-command" vertex="1" value="" style="ellipse;aspect=fixed;fillColor=#ffffff;strokeColor=#172438;strokeWidth=1.5;">
+          <mxGeometry as="geometry" x="4" y="4" width="36" height="36" />
+        </mxCell>
+        <mxCell id="link-command-envelope" parent="link-command" vertex="1" value="" style="rounded=0;strokeColor=#172438;strokeWidth=1.6;fillColor=#ffffff;">
+          <mxGeometry as="geometry" x="10" y="14" width="24" height="16" />
+        </mxCell>
+        <mxCell id="link-command-envelope-fold" parent="link-command-envelope" edge="1" style="edgeStyle=none;startArrow=none;endArrow=none;strokeColor=#172438;strokeWidth=1.6;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="0" y="0" />
+            <mxPoint as="targetPoint" x="24" y="0" />
+            <Array as="points">
+              <mxPoint x="12" y="9" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="link-label" parent="browser" vertex="1" value="Ссылка выбрана" style="text;strokeColor=none;fillColor=none;html=0;align=center;verticalAlign=middle;whiteSpace=wrap;spacing=0;fontFamily=DejaVu Sans;fontSize=19;fontColor=#172438;fontStyle=0;">
+          <mxGeometry as="geometry" x="37.0" y="964.1" width="186" height="25.8" />
+        </mxCell>
+        <mxCell id="pass-uri" parent="browser" vertex="1" value="Передать URI" style="rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#e9f1fb;strokeColor=#172438;strokeWidth=2;html=0;align=center;verticalAlign=middle;whiteSpace=wrap;spacing=0;fontFamily=DejaVu Sans;fontSize=21;fontColor=#172438;fontStyle=0;">
+          <mxGeometry as="geometry" x="34.0" y="1035.0" width="242" height="48" />
+        </mxCell>
+        <mxCell id="passed" parent="browser" vertex="1" value="" style="ellipse;aspect=fixed;fillColor=#ffffff;strokeColor=#172438;strokeWidth=4.2;">
+          <mxGeometry as="geometry" x="137" y="1101" width="36" height="36" />
+        </mxCell>
+        <mxCell id="url-to-get-html" parent="browser" edge="1" source="url" target="get-html" style="edgeStyle=none;rounded=0;strokeColor=#172438;strokeWidth=2.2;endArrow=block;endFill=1;endSize=9;exitX=0.5;exitY=1.0;exitPerimeter=0;entryX=0.5;entryY=0.0;entryPerimeter=0;">
           <mxGeometry as="geometry" relative="1" />
         </mxCell>
-        <mxCell id="user-choice" parent="1" edge="1" source="user" target="receive-choice" style="edgeStyle=none;rounded=0;strokeColor=#172438;strokeWidth=2.2;startArrow=oval;startFill=0;startSize=8;endArrow=open;endFill=0;endSize=10;dashed=1;dashPattern=8 6;exitX=1.000;exitY=0.935;exitPerimeter=0;entryX=0.000;entryY=0.500;entryPerimeter=0;">
+        <mxCell id="get-html-to-html" parent="browser" edge="1" source="get-html" target="html" style="edgeStyle=none;rounded=0;strokeColor=#172438;strokeWidth=2.2;endArrow=block;endFill=1;endSize=9;exitX=0.5;exitY=1.0;exitPerimeter=0;entryX=0.5;entryY=0.0;entryPerimeter=0;">
           <mxGeometry as="geometry" relative="1" />
         </mxCell>
-        <mxCell id="handoff-mailto" parent="1" edge="1" source="pass-mailto" target="mail" style="edgeStyle=none;rounded=0;strokeColor=#172438;strokeWidth=2.2;startArrow=oval;startFill=0;startSize=8;endArrow=open;endFill=0;endSize=10;dashed=1;dashPattern=8 6;exitX=1.000;exitY=0.533;exitPerimeter=0;entryX=0.000;entryY=0.453;entryPerimeter=0;">
+        <mxCell id="html-to-parse" parent="browser" edge="1" source="html" target="parse" style="edgeStyle=none;rounded=0;strokeColor=#172438;strokeWidth=2.2;endArrow=block;endFill=1;endSize=9;exitX=0.5;exitY=1.0;exitPerimeter=0;entryX=0.5;entryY=0.0;entryPerimeter=0;">
           <mxGeometry as="geometry" relative="1" />
         </mxCell>
-        <mxCell id="confirmed-url-label" parent="1" vertex="1" value="URL&#10;подтверждён" style="text;html=0;align=center;verticalAlign=middle;spacing=0;whiteSpace=wrap;fontFamily=DejaVu Sans;fontSize=18;fontStyle=0;fontColor=#172438;">
-          <mxGeometry as="geometry" x="198.0" y="58.04" width="134" height="47.92" />
-        </mxCell>
-        <mxCell id="http-get-html-label" parent="1" vertex="1" value="HTTP GET" style="text;html=0;align=center;verticalAlign=middle;spacing=0;whiteSpace=wrap;fontFamily=DejaVu Sans;fontSize=19;fontStyle=0;fontColor=#172438;">
-          <mxGeometry as="geometry" x="623.5" y="147.41" width="125" height="27.18" />
-        </mxCell>
-        <mxCell id="http-200-html-label" parent="1" vertex="1" value="HTTP 200&#10;с HTML" style="text;html=0;align=center;verticalAlign=middle;spacing=0;whiteSpace=wrap;fontFamily=DejaVu Sans;fontSize=18;fontStyle=0;fontColor=#172438;">
-          <mxGeometry as="geometry" x="623.5" y="189.04" width="125" height="47.92" />
-        </mxCell>
-        <mxCell id="http-get-photo-label" parent="1" vertex="1" value="HTTP GET" style="text;html=0;align=center;verticalAlign=middle;spacing=0;whiteSpace=wrap;fontFamily=DejaVu Sans;fontSize=19;fontStyle=0;fontColor=#172438;">
-          <mxGeometry as="geometry" x="623.5" y="348.41" width="125" height="27.18" />
-        </mxCell>
-        <mxCell id="http-200-photo-label" parent="1" vertex="1" value="HTTP 200&#10;с фото" style="text;html=0;align=center;verticalAlign=middle;spacing=0;whiteSpace=wrap;fontFamily=DejaVu Sans;fontSize=18;fontStyle=0;fontColor=#172438;">
-          <mxGeometry as="geometry" x="623.5" y="391.04" width="125" height="47.92" />
-        </mxCell>
-        <mxCell id="page-for-user-label" parent="1" vertex="1" value="Страница&#10;с фото" style="text;html=0;align=center;verticalAlign=middle;spacing=0;whiteSpace=wrap;fontFamily=DejaVu Sans;fontSize=18;fontStyle=0;fontColor=#172438;">
-          <mxGeometry as="geometry" x="198.0" y="458.04" width="134" height="47.92" />
-        </mxCell>
-        <mxCell id="user-choice-label" parent="1" vertex="1" value="Выбор&#10;пользователя" style="text;html=0;align=center;verticalAlign=middle;spacing=0;whiteSpace=wrap;fontFamily=DejaVu Sans;fontSize=18;fontStyle=0;fontColor=#172438;">
-          <mxGeometry as="geometry" x="198.0" y="526.04" width="134" height="47.92" />
-        </mxCell>
-        <mxCell id="handoff-mailto-label" parent="1" vertex="1" value="URI mailto:" style="text;html=0;align=center;verticalAlign=middle;spacing=0;whiteSpace=wrap;fontFamily=DejaVu Sans;fontSize=17;fontStyle=0;fontColor=#172438;">
-          <mxGeometry as="geometry" x="624.0" y="692.63" width="96" height="24.74" />
-        </mxCell>
-        <mxCell id="start-label" parent="browser" vertex="1" value="URL&#10;получен" style="text;html=0;align=center;verticalAlign=middle;spacing=0;whiteSpace=wrap;fontFamily=DejaVu Sans;fontSize=19;fontStyle=0;fontColor=#172438;">
-          <mxGeometry as="geometry" x="175.5" y="65.82" width="107" height="50.36" />
-        </mxCell>
-        <mxCell id="receive-html-label" parent="browser" vertex="1" value="HTML&#10;получен" style="text;html=0;align=center;verticalAlign=middle;spacing=0;whiteSpace=wrap;fontFamily=DejaVu Sans;fontSize=19;fontStyle=0;fontColor=#172438;">
-          <mxGeometry as="geometry" x="18.5" y="196.82" width="105" height="50.36" />
-        </mxCell>
-        <mxCell id="receive-photo-label" parent="browser" vertex="1" value="Фото&#10;получено" style="text;html=0;align=center;verticalAlign=middle;spacing=0;whiteSpace=wrap;fontFamily=DejaVu Sans;fontSize=19;fontStyle=0;fontColor=#172438;">
-          <mxGeometry as="geometry" x="14.0" y="398.82" width="110" height="50.36" />
-        </mxCell>
-        <mxCell id="receive-choice-label" parent="browser" vertex="1" value="Выбор&#10;получен" style="text;html=0;align=center;verticalAlign=middle;spacing=0;whiteSpace=wrap;fontFamily=DejaVu Sans;fontSize=19;fontStyle=0;fontColor=#172438;">
-          <mxGeometry as="geometry" x="176.0" y="533.82" width="110" height="50.36" />
-        </mxCell>
-        <mxCell id="choice-finish-label" parent="browser" vertex="1" value="Завершить&#10;просмотр" style="text;html=0;align=center;verticalAlign=middle;spacing=0;whiteSpace=wrap;fontFamily=DejaVu Sans;fontSize=16;fontStyle=0;fontColor=#172438;">
-          <mxGeometry as="geometry" x="33.5" y="577.48" width="109" height="43.04" />
-        </mxCell>
-        <mxCell id="choice-mailto-label" parent="browser" vertex="1" value="Щелчок по&#10;ссылке mailto:" style="text;html=0;align=center;verticalAlign=middle;spacing=0;whiteSpace=wrap;fontFamily=DejaVu Sans;fontSize=16;fontStyle=0;fontColor=#172438;">
-          <mxGeometry as="geometry" x="161.0" y="623.48" width="126" height="43.04" />
-        </mxCell>
-        <mxCell id="view-ended-label" parent="browser" vertex="1" value="Просмотр&#10;завершён" style="text;html=0;align=center;verticalAlign=middle;spacing=0;whiteSpace=wrap;fontFamily=DejaVu Sans;fontSize=18;fontStyle=0;fontColor=#172438;">
-          <mxGeometry as="geometry" x="3.5" y="775.04" width="119" height="47.92" />
-        </mxCell>
-        <mxCell id="mailto-passed-label" parent="browser" vertex="1" value="URI передан" style="text;html=0;align=center;verticalAlign=middle;spacing=0;whiteSpace=wrap;fontFamily=DejaVu Sans;fontSize=18;fontStyle=0;fontColor=#172438;">
-          <mxGeometry as="geometry" x="107.0" y="786.02" width="140" height="25.96" />
-        </mxCell>
-        <mxCell id="draft-note" parent="1" vertex="1" value="Открывает черновик&#10;с получателем" style="shape=partialRectangle;top=1;bottom=1;left=1;right=0;fillColor=none;strokeColor=#172438;strokeWidth=1.7;html=0;align=center;verticalAlign=middle;spacing=0;whiteSpace=wrap;fontFamily=DejaVu Sans;fontSize=16;fontStyle=0;fontColor=#172438;">
-          <mxGeometry as="geometry" x="721" y="774" width="183" height="62" />
-        </mxCell>
-        <mxCell id="mail-draft" parent="1" edge="1" source="mail" target="draft-note" style="edgeStyle=none;rounded=0;strokeColor=#172438;strokeWidth=2.2;startArrow=none;endArrow=none;dashed=1;dashPattern=2 4;exitX=0.497;exitY=1.000;exitPerimeter=0;entryX=0.497;entryY=0.000;entryPerimeter=0;">
+        <mxCell id="parse-to-get-photo" parent="browser" edge="1" source="parse" target="get-photo" style="edgeStyle=none;rounded=0;strokeColor=#172438;strokeWidth=2.2;endArrow=block;endFill=1;endSize=9;exitX=0.5;exitY=1.0;exitPerimeter=0;entryX=0.5;entryY=0.0;entryPerimeter=0;">
           <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="get-photo-to-photo" parent="browser" edge="1" source="get-photo" target="photo" style="edgeStyle=none;rounded=0;strokeColor=#172438;strokeWidth=2.2;endArrow=block;endFill=1;endSize=9;exitX=0.5;exitY=1.0;exitPerimeter=0;entryX=0.5;entryY=0.0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="photo-to-display" parent="browser" edge="1" source="photo" target="display" style="edgeStyle=none;rounded=0;strokeColor=#172438;strokeWidth=2.2;endArrow=block;endFill=1;endSize=9;exitX=0.5;exitY=1.0;exitPerimeter=0;entryX=0.5;entryY=0.0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="display-to-await-action" parent="browser" edge="1" source="display" target="await-action" style="edgeStyle=none;rounded=0;strokeColor=#172438;strokeWidth=2.2;endArrow=block;endFill=1;endSize=9;exitX=0.5;exitY=1.0;exitPerimeter=0;entryX=0.5;entryY=0.0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="await-action-to-close-command" parent="browser" edge="1" source="await-action" target="close-command" style="edgeStyle=none;rounded=0;strokeColor=#172438;strokeWidth=2.2;endArrow=block;endFill=1;endSize=9;exitX=0.0;exitY=0.5;exitPerimeter=0;entryX=0.5;entryY=0.0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="68" y="789" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="await-action-to-link-command" parent="browser" edge="1" source="await-action" target="link-command" style="edgeStyle=none;rounded=0;strokeColor=#172438;strokeWidth=2.2;endArrow=block;endFill=1;endSize=9;exitX=1.0;exitY=0.5;exitPerimeter=0;entryX=0.5;entryY=0.0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="243" y="789" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="close-command-to-closed" parent="browser" edge="1" source="close-command" target="closed" style="edgeStyle=none;rounded=0;strokeColor=#172438;strokeWidth=2.2;endArrow=block;endFill=1;endSize=9;exitX=0.5;exitY=1.0;exitPerimeter=0;entryX=0.5;entryY=0.0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="link-command-to-pass-uri" parent="browser" edge="1" source="link-command" target="pass-uri" style="edgeStyle=none;rounded=0;strokeColor=#172438;strokeWidth=2.2;endArrow=block;endFill=1;endSize=9;exitX=0.5;exitY=1.0;exitPerimeter=0;entryX=0.5;entryY=0.0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="243" y="1027" />
+              <mxPoint x="155" y="1027" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pass-uri-to-passed" parent="browser" edge="1" source="pass-uri" target="passed" style="edgeStyle=none;rounded=0;strokeColor=#172438;strokeWidth=2.2;endArrow=block;endFill=1;endSize=9;exitX=0.5;exitY=1.0;exitPerimeter=0;entryX=0.5;entryY=0.0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="html-request" parent="server" vertex="1" value="" style="ellipse;aspect=fixed;fillColor=#ffffff;strokeColor=#172438;strokeWidth=2;">
+          <mxGeometry as="geometry" x="103" y="83" width="44" height="44" />
+        </mxCell>
+        <mxCell id="html-request-envelope" parent="html-request" vertex="1" value="" style="rounded=0;strokeColor=#172438;strokeWidth=1.6;fillColor=#ffffff;">
+          <mxGeometry as="geometry" x="10" y="14" width="24" height="16" />
+        </mxCell>
+        <mxCell id="html-request-envelope-fold" parent="html-request-envelope" edge="1" style="edgeStyle=none;startArrow=none;endArrow=none;strokeColor=#172438;strokeWidth=1.6;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="0" y="0" />
+            <mxPoint as="targetPoint" x="24" y="0" />
+            <Array as="points">
+              <mxPoint x="12" y="9" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="serve-html" parent="server" vertex="1" value="Вернуть HTML&#10;страницы" style="rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#f1effb;strokeColor=#172438;strokeWidth=2;html=0;align=center;verticalAlign=middle;whiteSpace=wrap;spacing=0;fontFamily=DejaVu Sans;fontSize=21;fontColor=#172438;fontStyle=0;">
+          <mxGeometry as="geometry" x="16.0" y="154.0" width="218" height="58" />
+        </mxCell>
+        <mxCell id="html-sent" parent="server" vertex="1" value="" style="ellipse;aspect=fixed;fillColor=#ffffff;strokeColor=#172438;strokeWidth=4.2;">
+          <mxGeometry as="geometry" x="107" y="237" width="36" height="36" />
+        </mxCell>
+        <mxCell id="html-request-to-serve-html" parent="server" edge="1" source="html-request" target="serve-html" style="edgeStyle=none;rounded=0;strokeColor=#172438;strokeWidth=2.2;endArrow=block;endFill=1;endSize=9;exitX=0.5;exitY=1.0;exitPerimeter=0;entryX=0.5;entryY=0.0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="serve-html-to-html-sent" parent="server" edge="1" source="serve-html" target="html-sent" style="edgeStyle=none;rounded=0;strokeColor=#172438;strokeWidth=2.2;endArrow=block;endFill=1;endSize=9;exitX=0.5;exitY=1.0;exitPerimeter=0;entryX=0.5;entryY=0.0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="get-html-to-html-request" parent="1" edge="1" source="get-html" target="html-request" style="edgeStyle=none;rounded=0;strokeColor=#172438;strokeWidth=2.2;startArrow=oval;startFill=0;startSize=8;endArrow=open;endFill=0;endSize=10;dashed=1;dashPattern=8 6;exitX=1.0;exitY=0.5;exitPerimeter=0;entryX=0.0;entryY=0.5;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="get-html-caption" parent="1" vertex="1" value="HTTP GET" style="text;strokeColor=none;fillColor=none;html=0;align=center;verticalAlign=middle;whiteSpace=wrap;spacing=0;fontFamily=DejaVu Sans;fontSize=19;fontColor=#172438;fontStyle=0;">
+          <mxGeometry as="geometry" x="719.0" y="218.1" width="118" height="25.8" />
+        </mxCell>
+        <mxCell id="serve-html-to-html" parent="1" edge="1" source="serve-html" target="html" style="edgeStyle=none;rounded=0;strokeColor=#172438;strokeWidth=2.2;startArrow=oval;startFill=0;startSize=8;endArrow=open;endFill=0;endSize=10;dashed=1;dashPattern=8 6;exitX=0.0;exitY=0.5;exitPerimeter=0;entryX=1.0;entryY=0.5;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="serve-html-caption" parent="1" vertex="1" value="HTTP 200" style="text;strokeColor=none;fillColor=none;html=0;align=center;verticalAlign=middle;whiteSpace=wrap;spacing=0;fontFamily=DejaVu Sans;fontSize=19;fontColor=#172438;fontStyle=0;">
+          <mxGeometry as="geometry" x="719.0" y="296.1" width="118" height="25.8" />
+        </mxCell>
+        <mxCell id="photo-request" parent="server" vertex="1" value="" style="ellipse;aspect=fixed;fillColor=#ffffff;strokeColor=#172438;strokeWidth=2;">
+          <mxGeometry as="geometry" x="103" y="308" width="44" height="44" />
+        </mxCell>
+        <mxCell id="photo-request-envelope" parent="photo-request" vertex="1" value="" style="rounded=0;strokeColor=#172438;strokeWidth=1.6;fillColor=#ffffff;">
+          <mxGeometry as="geometry" x="10" y="14" width="24" height="16" />
+        </mxCell>
+        <mxCell id="photo-request-envelope-fold" parent="photo-request-envelope" edge="1" style="edgeStyle=none;startArrow=none;endArrow=none;strokeColor=#172438;strokeWidth=1.6;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="0" y="0" />
+            <mxPoint as="targetPoint" x="24" y="0" />
+            <Array as="points">
+              <mxPoint x="12" y="9" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="serve-photo" parent="server" vertex="1" value="Вернуть файл&#10;фотографии" style="rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#f1effb;strokeColor=#172438;strokeWidth=2;html=0;align=center;verticalAlign=middle;whiteSpace=wrap;spacing=0;fontFamily=DejaVu Sans;fontSize=21;fontColor=#172438;fontStyle=0;">
+          <mxGeometry as="geometry" x="16.0" y="366.0" width="218" height="58" />
+        </mxCell>
+        <mxCell id="photo-sent" parent="server" vertex="1" value="" style="ellipse;aspect=fixed;fillColor=#ffffff;strokeColor=#172438;strokeWidth=4.2;">
+          <mxGeometry as="geometry" x="107" y="452" width="36" height="36" />
+        </mxCell>
+        <mxCell id="photo-request-to-serve-photo" parent="server" edge="1" source="photo-request" target="serve-photo" style="edgeStyle=none;rounded=0;strokeColor=#172438;strokeWidth=2.2;endArrow=block;endFill=1;endSize=9;exitX=0.5;exitY=1.0;exitPerimeter=0;entryX=0.5;entryY=0.0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="serve-photo-to-photo-sent" parent="server" edge="1" source="serve-photo" target="photo-sent" style="edgeStyle=none;rounded=0;strokeColor=#172438;strokeWidth=2.2;endArrow=block;endFill=1;endSize=9;exitX=0.5;exitY=1.0;exitPerimeter=0;entryX=0.5;entryY=0.0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="get-photo-to-photo-request" parent="1" edge="1" source="get-photo" target="photo-request" style="edgeStyle=none;rounded=0;strokeColor=#172438;strokeWidth=2.2;startArrow=oval;startFill=0;startSize=8;endArrow=open;endFill=0;endSize=10;dashed=1;dashPattern=8 6;exitX=1.0;exitY=0.5;exitPerimeter=0;entryX=0.0;entryY=0.5;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="get-photo-caption" parent="1" vertex="1" value="HTTP GET" style="text;strokeColor=none;fillColor=none;html=0;align=center;verticalAlign=middle;whiteSpace=wrap;spacing=0;fontFamily=DejaVu Sans;fontSize=19;fontColor=#172438;fontStyle=0;">
+          <mxGeometry as="geometry" x="719.0" y="443.1" width="118" height="25.8" />
+        </mxCell>
+        <mxCell id="serve-photo-to-photo" parent="1" edge="1" source="serve-photo" target="photo" style="edgeStyle=none;rounded=0;strokeColor=#172438;strokeWidth=2.2;startArrow=oval;startFill=0;startSize=8;endArrow=open;endFill=0;endSize=10;dashed=1;dashPattern=8 6;exitX=0.0;exitY=0.5;exitPerimeter=0;entryX=1.0;entryY=0.5;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="serve-photo-caption" parent="1" vertex="1" value="HTTP 200" style="text;strokeColor=none;fillColor=none;html=0;align=center;verticalAlign=middle;whiteSpace=wrap;spacing=0;fontFamily=DejaVu Sans;fontSize=19;fontColor=#172438;fontStyle=0;">
+          <mxGeometry as="geometry" x="719.0" y="508.1" width="118" height="25.8" />
+        </mxCell>
+        <mxCell id="uri" parent="mail" vertex="1" value="" style="ellipse;aspect=fixed;fillColor=#ffffff;strokeColor=#172438;strokeWidth=2;">
+          <mxGeometry as="geometry" x="129" y="94" width="44" height="44" />
+        </mxCell>
+        <mxCell id="uri-envelope" parent="uri" vertex="1" value="" style="rounded=0;strokeColor=#172438;strokeWidth=1.6;fillColor=#ffffff;">
+          <mxGeometry as="geometry" x="10" y="14" width="24" height="16" />
+        </mxCell>
+        <mxCell id="uri-envelope-fold" parent="uri-envelope" edge="1" style="edgeStyle=none;startArrow=none;endArrow=none;strokeColor=#172438;strokeWidth=1.6;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="0" y="0" />
+            <mxPoint as="targetPoint" x="24" y="0" />
+            <Array as="points">
+              <mxPoint x="12" y="9" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="compose" parent="mail" vertex="1" value="Открыть черновик&#10;с адресом&#10;получателя" style="rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#f1effb;strokeColor=#172438;strokeWidth=2;html=0;align=center;verticalAlign=middle;whiteSpace=wrap;spacing=0;fontFamily=DejaVu Sans;fontSize=21;fontColor=#172438;fontStyle=0;">
+          <mxGeometry as="geometry" x="34.0" y="186.0" width="234" height="80" />
+        </mxCell>
+        <mxCell id="draft" parent="mail" vertex="1" value="" style="ellipse;aspect=fixed;fillColor=#ffffff;strokeColor=#172438;strokeWidth=4.2;">
+          <mxGeometry as="geometry" x="133" y="316" width="36" height="36" />
+        </mxCell>
+        <mxCell id="uri-to-compose" parent="mail" edge="1" source="uri" target="compose" style="edgeStyle=none;rounded=0;strokeColor=#172438;strokeWidth=2.2;endArrow=block;endFill=1;endSize=9;exitX=0.5;exitY=1.0;exitPerimeter=0;entryX=0.5;entryY=0.0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="compose-to-draft" parent="mail" edge="1" source="compose" target="draft" style="edgeStyle=none;rounded=0;strokeColor=#172438;strokeWidth=2.2;endArrow=block;endFill=1;endSize=9;exitX=0.5;exitY=1.0;exitPerimeter=0;entryX=0.5;entryY=0.0;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="enter-url-to-url" parent="1" edge="1" source="enter-url" target="url" style="edgeStyle=none;rounded=0;strokeColor=#172438;strokeWidth=2.2;startArrow=oval;startFill=0;startSize=8;endArrow=open;endFill=0;endSize=10;dashed=1;dashPattern=8 6;exitX=1.0;exitY=0.5;exitPerimeter=0;entryX=0.0;entryY=0.5;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="enter-url-caption" parent="1" vertex="1" value="URL" style="text;strokeColor=none;fillColor=none;html=0;align=center;verticalAlign=middle;whiteSpace=wrap;spacing=0;fontFamily=DejaVu Sans;fontSize=19;fontColor=#172438;fontStyle=0;">
+          <mxGeometry as="geometry" x="305.0" y="142.1" width="102" height="25.8" />
+        </mxCell>
+        <mxCell id="display-to-page-ready" parent="1" edge="1" source="display" target="page-ready" style="edgeStyle=none;rounded=0;strokeColor=#172438;strokeWidth=2.2;startArrow=oval;startFill=0;startSize=8;endArrow=open;endFill=0;endSize=10;dashed=1;dashPattern=8 6;exitX=0.0;exitY=0.5;exitPerimeter=0;entryX=1.0;entryY=0.5;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="display-caption" parent="1" vertex="1" value="Страница" style="text;strokeColor=none;fillColor=none;html=0;align=center;verticalAlign=middle;whiteSpace=wrap;spacing=0;fontFamily=DejaVu Sans;fontSize=19;fontColor=#172438;fontStyle=0;">
+          <mxGeometry as="geometry" x="305.0" y="583.1" width="102" height="25.8" />
+        </mxCell>
+        <mxCell id="close-to-close-command" parent="1" edge="1" source="close" target="close-command" style="edgeStyle=none;rounded=0;strokeColor=#172438;strokeWidth=2.2;startArrow=oval;startFill=0;startSize=8;endArrow=open;endFill=0;endSize=10;dashed=1;dashPattern=8 6;exitX=1.0;exitY=0.5;exitPerimeter=0;entryX=0.0;entryY=0.5;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="click-to-link-command" parent="1" edge="1" source="click" target="link-command" style="edgeStyle=none;rounded=0;strokeColor=#172438;strokeWidth=2.2;startArrow=oval;startFill=0;startSize=8;endArrow=open;endFill=0;endSize=10;dashed=1;dashPattern=8 6;exitX=1.0;exitY=0.5;exitPerimeter=0;entryX=0.0;entryY=0.5;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="pass-uri-to-uri" parent="1" edge="1" source="pass-uri" target="uri" style="edgeStyle=none;rounded=0;strokeColor=#172438;strokeWidth=2.2;startArrow=oval;startFill=0;startSize=8;endArrow=open;endFill=0;endSize=10;dashed=1;dashPattern=8 6;exitX=1.0;exitY=0.5;exitPerimeter=0;entryX=0.0;entryY=0.5;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="763" y="1069" />
+              <mxPoint x="763" y="902" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uri-label" parent="mail" vertex="1" value="mailto:" style="text;strokeColor=none;fillColor=none;html=0;align=center;verticalAlign=middle;whiteSpace=wrap;spacing=0;fontFamily=DejaVu Sans;fontSize=19;fontColor=#172438;fontStyle=0;">
+          <mxGeometry as="geometry" x="10.0" y="83.10000000000002" width="104" height="25.8" />
         </mxCell>
       </root>
     </mxGraphModel>
