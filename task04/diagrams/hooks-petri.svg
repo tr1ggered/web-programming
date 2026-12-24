@@ -1,0 +1,128 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="1200" viewBox="0 0 1040 1200">
+  <title>4.1 · Счётчик · Сеть Петри</title>
+  <rect width="1040" height="1200" fill="#FFFFFF" />
+  <ellipse cx="105" cy="99" rx="85.0" ry="85.0" fill="#FFFFFF" stroke="#172B42" stroke-width="2.3" />
+  <polygon points="96.5,38.65 113.5,38.65 105,55.65" fill="#172B42" stroke="#172B42" stroke-width="1" />
+  <text x="105" y="104.81" fill="#172B42" font-family="Liberation Sans, Arial, sans-serif" font-size="21" font-weight="400" text-anchor="middle">Запрошен</text>
+  <text x="105" y="128.81" fill="#172B42" font-family="Liberation Sans, Arial, sans-serif" font-size="21" font-weight="400" text-anchor="middle">счётчик</text>
+  <ellipse cx="376" cy="99" rx="85.0" ry="85.0" fill="#FFFFFF" stroke="#172B42" stroke-width="2.3" />
+  <rect x="367.5" y="38.65" width="17" height="17" rx="0" fill="#172B42" stroke="#172B42" stroke-width="1" />
+  <text x="376" y="92.81" fill="#172B42" font-family="Liberation Sans, Arial, sans-serif" font-size="21" font-weight="400" text-anchor="middle">Создание</text>
+  <text x="376" y="116.81" fill="#172B42" font-family="Liberation Sans, Arial, sans-serif" font-size="21" font-weight="400" text-anchor="middle">счётчика</text>
+  <text x="376" y="140.81" fill="#172B42" font-family="Liberation Sans, Arial, sans-serif" font-size="21" font-weight="400" text-anchor="middle">с нулём</text>
+  <ellipse cx="651" cy="99" rx="85.0" ry="85.0" fill="#FFFFFF" stroke="#172B42" stroke-width="2.3" />
+  <rect x="642.5" y="38.65" width="17" height="17" rx="0" fill="#172B42" stroke="#172B42" stroke-width="1" />
+  <text x="651" y="92.81" fill="#172B42" font-family="Liberation Sans, Arial, sans-serif" font-size="21" font-weight="400" text-anchor="middle">Монтаж</text>
+  <text x="651" y="116.81" fill="#172B42" font-family="Liberation Sans, Arial, sans-serif" font-size="21" font-weight="400" text-anchor="middle">и вызов</text>
+  <text x="651" y="140.81" fill="#172B42" font-family="Liberation Sans, Arial, sans-serif" font-size="21" font-weight="400" text-anchor="middle">mounted</text>
+  <ellipse cx="928" cy="99" rx="85.0" ry="85.0" fill="#FFFFFF" stroke="#172B42" stroke-width="2.3" />
+  <rect x="919.5" y="38.65" width="17" height="17" rx="0" fill="#172B42" stroke="#172B42" stroke-width="1" />
+  <text x="928" y="104.81" fill="#172B42" font-family="Liberation Sans, Arial, sans-serif" font-size="21" font-weight="400" text-anchor="middle">Вызов</text>
+  <text x="928" y="128.81" fill="#172B42" font-family="Liberation Sans, Arial, sans-serif" font-size="21" font-weight="400" text-anchor="middle">activated</text>
+  <ellipse cx="492" cy="326" rx="85.0" ry="85.0" fill="#FFFFFF" stroke="#172B42" stroke-width="2.3" />
+  <ellipse cx="492" cy="274.15" rx="8.5" ry="8.5" fill="#172B42" stroke="#172B42" stroke-width="1" />
+  <text x="492" y="331.81" fill="#172B42" font-family="Liberation Sans, Arial, sans-serif" font-size="21" font-weight="400" text-anchor="middle">Счётчик</text>
+  <text x="492" y="355.81" fill="#172B42" font-family="Liberation Sans, Arial, sans-serif" font-size="21" font-weight="400" text-anchor="middle">активен</text>
+  <polyline points="190.00,99.00 282.00,99.00" stroke="#172B42" stroke-width="2.5" fill="none" />
+  <polygon points="279.00,104.70 291.0,99.0 279.00,93.30" stroke="#172B42" fill="#172B42" stroke-width="1" />
+  <polyline points="461.00,99.00 557.00,99.00" stroke="#172B42" stroke-width="2.5" fill="none" />
+  <polygon points="554.00,104.70 566.0,99.0 554.00,93.30" stroke="#172B42" fill="#172B42" stroke-width="1" />
+  <polyline points="736.00,99.00 834.00,99.00" stroke="#172B42" stroke-width="2.5" fill="none" />
+  <polygon points="831.00,104.70 843.0,99.0 831.00,93.30" stroke="#172B42" fill="#172B42" stroke-width="1" />
+  <polyline points="928.00,184.00 928.00,204.00 530.00,204.00 519.96,236.26" stroke="#172B42" stroke-width="2.5" fill="none" />
+  <polygon points="515.41,231.70 517.28,244.85 526.29,235.09" stroke="#172B42" fill="#172B42" stroke-width="1" />
+  <ellipse cx="112" cy="326" rx="85.0" ry="85.0" fill="#FFFFFF" stroke="#172B42" stroke-width="2.3" />
+  <text x="112" y="321.18" fill="#172B42" font-family="Liberation Sans, Arial, sans-serif" font-size="21" font-weight="400" text-anchor="middle">Нажата</text>
+  <text x="112" y="345.18" fill="#172B42" font-family="Liberation Sans, Arial, sans-serif" font-size="21" font-weight="400" text-anchor="middle">кнопка «+1»</text>
+  <ellipse cx="191" cy="560" rx="85.0" ry="85.0" fill="#FFFFFF" stroke="#172B42" stroke-width="2.3" />
+  <rect x="182.5" y="499.65" width="17" height="17" rx="0" fill="#172B42" stroke="#172B42" stroke-width="1" />
+  <text x="191" y="555.47" fill="#172B42" font-family="Liberation Sans, Arial, sans-serif" font-size="20" font-weight="400" text-anchor="middle">Увеличение</text>
+  <text x="191" y="577.47" fill="#172B42" font-family="Liberation Sans, Arial, sans-serif" font-size="20" font-weight="400" text-anchor="middle">счётчика</text>
+  <text x="191" y="599.47" fill="#172B42" font-family="Liberation Sans, Arial, sans-serif" font-size="20" font-weight="400" text-anchor="middle">и показ числа</text>
+  <rect x="87.0" y="439.0" width="242" height="10" rx="0" fill="#172B42" stroke="#172B42" stroke-width="1" />
+  <polyline points="106.74,410.84 105.56,430.02" stroke="#172B42" stroke-width="2.5" fill="none" />
+  <polygon points="100.05,426.67 105,439 111.43,427.37" stroke="#172B42" fill="#172B42" stroke-width="1" />
+  <polyline points="419.90,371.01 318.63,434.23" stroke="#172B42" stroke-width="2.5" fill="none" />
+  <polygon points="318.16,427.81 311,439 324.20,437.48" stroke="#172B42" fill="#172B42" stroke-width="1" />
+  <polyline points="191.00,449.00 191.00,466.00" stroke="#172B42" stroke-width="2.5" fill="none" />
+  <polygon points="185.30,463.00 191.0,475.0 196.70,463.00" stroke="#172B42" fill="#172B42" stroke-width="1" />
+  <polyline points="276.00,560.00 362.00,560.00 446.35,408.17" stroke="#172B42" stroke-width="2.5" fill="none" />
+  <polygon points="449.88,413.56 450.72,400.3 439.91,408.02" stroke="#172B42" fill="#172B42" stroke-width="1" />
+  <ellipse cx="928" cy="326" rx="85.0" ry="85.0" fill="#FFFFFF" stroke="#172B42" stroke-width="2.3" />
+  <text x="928" y="321.18" fill="#172B42" font-family="Liberation Sans, Arial, sans-serif" font-size="21" font-weight="400" text-anchor="middle">Выбрано</text>
+  <text x="928" y="345.18" fill="#172B42" font-family="Liberation Sans, Arial, sans-serif" font-size="21" font-weight="400" text-anchor="middle">«Скрыть»</text>
+  <ellipse cx="833" cy="560" rx="85.0" ry="85.0" fill="#FFFFFF" stroke="#172B42" stroke-width="2.3" />
+  <rect x="824.5" y="499.65" width="17" height="17" rx="0" fill="#172B42" stroke="#172B42" stroke-width="1" />
+  <text x="833" y="565.81" fill="#172B42" font-family="Liberation Sans, Arial, sans-serif" font-size="21" font-weight="400" text-anchor="middle">Вызов</text>
+  <text x="833" y="589.81" fill="#172B42" font-family="Liberation Sans, Arial, sans-serif" font-size="21" font-weight="400" text-anchor="middle">deactivated</text>
+  <rect x="676.0" y="439.0" width="282" height="10" rx="0" fill="#172B42" stroke="#172B42" stroke-width="1" />
+  <polyline points="566.18,367.50 686.15,434.61" stroke="#172B42" stroke-width="2.5" fill="none" />
+  <polygon points="680.74,438.12 694,439 686.31,428.17" stroke="#172B42" fill="#172B42" stroke-width="1" />
+  <polyline points="936.98,410.52 939.05,430.05" stroke="#172B42" stroke-width="2.5" fill="none" />
+  <polygon points="933.07,427.67 940,439 944.40,426.47" stroke="#172B42" fill="#172B42" stroke-width="1" />
+  <polyline points="833.00,449.00 833.00,466.00" stroke="#172B42" stroke-width="2.5" fill="none" />
+  <polygon points="827.30,463.00 833.0,475.0 838.70,463.00" stroke="#172B42" fill="#172B42" stroke-width="1" />
+  <ellipse cx="742" cy="765" rx="85.0" ry="85.0" fill="#FFFFFF" stroke="#172B42" stroke-width="2.3" />
+  <ellipse cx="742" cy="713.15" rx="8.5" ry="8.5" fill="#172B42" stroke="#172B42" stroke-width="1" />
+  <text x="742" y="770.81" fill="#172B42" font-family="Liberation Sans, Arial, sans-serif" font-size="21" font-weight="400" text-anchor="middle">Счётчик</text>
+  <text x="742" y="794.81" fill="#172B42" font-family="Liberation Sans, Arial, sans-serif" font-size="21" font-weight="400" text-anchor="middle">в кэше</text>
+  <polyline points="798.51,637.69 780.14,679.08" stroke="#172B42" stroke-width="2.5" fill="none" />
+  <polygon points="776.15,674.03 776.49,687.31 786.57,678.65" stroke="#172B42" fill="#172B42" stroke-width="1" />
+  <ellipse cx="928" cy="765" rx="85.0" ry="85.0" fill="#FFFFFF" stroke="#172B42" stroke-width="2.3" />
+  <text x="928" y="760.18" fill="#172B42" font-family="Liberation Sans, Arial, sans-serif" font-size="21" font-weight="400" text-anchor="middle">Выбрано</text>
+  <text x="928" y="784.18" fill="#172B42" font-family="Liberation Sans, Arial, sans-serif" font-size="21" font-weight="400" text-anchor="middle">«Вернуть»</text>
+  <ellipse cx="833" cy="1002" rx="85.0" ry="85.0" fill="#FFFFFF" stroke="#172B42" stroke-width="2.3" />
+  <rect x="824.5" y="941.65" width="17" height="17" rx="0" fill="#172B42" stroke="#172B42" stroke-width="1" />
+  <text x="833" y="997.47" fill="#172B42" font-family="Liberation Sans, Arial, sans-serif" font-size="20" font-weight="400" text-anchor="middle">Возврат</text>
+  <text x="833" y="1019.47" fill="#172B42" font-family="Liberation Sans, Arial, sans-serif" font-size="20" font-weight="400" text-anchor="middle">из кэша и вызов</text>
+  <text x="833" y="1041.47" fill="#172B42" font-family="Liberation Sans, Arial, sans-serif" font-size="20" font-weight="400" text-anchor="middle">activated</text>
+  <rect x="724.0" y="881.0" width="245" height="10" rx="0" fill="#172B42" stroke="#172B42" stroke-width="1" />
+  <polyline points="742.00,850.00 742.00,872.00" stroke="#172B42" stroke-width="2.5" fill="none" />
+  <polygon points="736.30,869.00 742,881 747.70,869.00" stroke="#172B42" fill="#172B42" stroke-width="1" />
+  <polyline points="944.53,848.38 949.25,872.17" stroke="#172B42" stroke-width="2.5" fill="none" />
+  <polygon points="943.07,870.34 951,881 954.26,868.12" stroke="#172B42" fill="#172B42" stroke-width="1" />
+  <polyline points="833.00,891.00 833.00,908.00" stroke="#172B42" stroke-width="2.5" fill="none" />
+  <polygon points="827.30,905.00 833.0,917.0 838.70,905.00" stroke="#172B42" fill="#172B42" stroke-width="1" />
+  <polyline points="918.00,1002.00 1027.00,1002.00 1027.00,227.00 664.00,227.00 573.47,279.11" stroke="#172B42" stroke-width="2.5" fill="none" />
+  <polygon points="573.23,272.67 565.67,283.6 578.91,282.55" stroke="#172B42" fill="#172B42" stroke-width="1" />
+  <ellipse cx="128" cy="765" rx="85.0" ry="85.0" fill="#FFFFFF" stroke="#172B42" stroke-width="2.3" />
+  <text x="128" y="748.18" fill="#172B42" font-family="Liberation Sans, Arial, sans-serif" font-size="21" font-weight="400" text-anchor="middle">Выбрано</text>
+  <text x="128" y="772.18" fill="#172B42" font-family="Liberation Sans, Arial, sans-serif" font-size="21" font-weight="400" text-anchor="middle">удаление</text>
+  <text x="128" y="796.18" fill="#172B42" font-family="Liberation Sans, Arial, sans-serif" font-size="21" font-weight="400" text-anchor="middle">при показе</text>
+  <ellipse cx="206" cy="1002" rx="85.0" ry="85.0" fill="#FFFFFF" stroke="#172B42" stroke-width="2.3" />
+  <rect x="197.5" y="941.65" width="17" height="17" rx="0" fill="#172B42" stroke="#172B42" stroke-width="1" />
+  <text x="206" y="995.81" fill="#172B42" font-family="Liberation Sans, Arial, sans-serif" font-size="21" font-weight="400" text-anchor="middle">Деактивация</text>
+  <text x="206" y="1019.81" fill="#172B42" font-family="Liberation Sans, Arial, sans-serif" font-size="21" font-weight="400" text-anchor="middle">и удаление</text>
+  <text x="206" y="1043.81" fill="#172B42" font-family="Liberation Sans, Arial, sans-serif" font-size="21" font-weight="400" text-anchor="middle">счётчика</text>
+  <rect x="87.0" y="881.0" width="277" height="10" rx="0" fill="#172B42" stroke="#172B42" stroke-width="1" />
+  <polyline points="111.47,848.38 106.75,872.17" stroke="#172B42" stroke-width="2.5" fill="none" />
+  <polygon points="101.74,868.12 105,881 112.93,870.34" stroke="#172B42" fill="#172B42" stroke-width="1" />
+  <polyline points="469.14,407.87 339.42,872.33" stroke="#172B42" stroke-width="2.5" fill="none" />
+  <polygon points="334.74,867.91 337,881 345.72,870.98" stroke="#172B42" fill="#172B42" stroke-width="1" />
+  <polyline points="206.00,891.00 206.00,908.00" stroke="#172B42" stroke-width="2.5" fill="none" />
+  <polygon points="200.30,905.00 206.0,917.0 211.70,905.00" stroke="#172B42" fill="#172B42" stroke-width="1" />
+  <ellipse cx="506" cy="765" rx="85.0" ry="85.0" fill="#FFFFFF" stroke="#172B42" stroke-width="2.3" />
+  <text x="506" y="748.18" fill="#172B42" font-family="Liberation Sans, Arial, sans-serif" font-size="21" font-weight="400" text-anchor="middle">Выбрано</text>
+  <text x="506" y="772.18" fill="#172B42" font-family="Liberation Sans, Arial, sans-serif" font-size="21" font-weight="400" text-anchor="middle">удаление</text>
+  <text x="506" y="796.18" fill="#172B42" font-family="Liberation Sans, Arial, sans-serif" font-size="21" font-weight="400" text-anchor="middle">после скрытия</text>
+  <ellipse cx="543" cy="1002" rx="85.0" ry="85.0" fill="#FFFFFF" stroke="#172B42" stroke-width="2.3" />
+  <rect x="534.5" y="941.65" width="17" height="17" rx="0" fill="#172B42" stroke="#172B42" stroke-width="1" />
+  <text x="543" y="995.81" fill="#172B42" font-family="Liberation Sans, Arial, sans-serif" font-size="21" font-weight="400" text-anchor="middle">Удаление</text>
+  <text x="543" y="1019.81" fill="#172B42" font-family="Liberation Sans, Arial, sans-serif" font-size="21" font-weight="400" text-anchor="middle">счётчика</text>
+  <text x="543" y="1043.81" fill="#172B42" font-family="Liberation Sans, Arial, sans-serif" font-size="21" font-weight="400" text-anchor="middle">из кэша</text>
+  <rect x="444.0" y="881.0" width="241" height="10" rx="0" fill="#172B42" stroke="#172B42" stroke-width="1" />
+  <polyline points="475.85,844.47 465.19,872.58" stroke="#172B42" stroke-width="2.5" fill="none" />
+  <polygon points="460.92,867.76 462,881 471.58,871.80" stroke="#172B42" fill="#172B42" stroke-width="1" />
+  <polyline points="695.85,836.38 671.89,873.44" stroke="#172B42" stroke-width="2.5" fill="none" />
+  <polygon points="668.73,867.83 667,881 678.30,874.02" stroke="#172B42" fill="#172B42" stroke-width="1" />
+  <polyline points="543.00,891.00 543.00,908.00" stroke="#172B42" stroke-width="2.5" fill="none" />
+  <polygon points="537.30,905.00 543.0,917.0 548.70,905.00" stroke="#172B42" fill="#172B42" stroke-width="1" />
+  <ellipse cx="373" cy="1124" rx="64.0" ry="64.0" fill="#FFFFFF" stroke="#172B42" stroke-width="2.3" />
+  <polygon points="364.5,1093.46 381.5,1093.46 373,1076.46" fill="#172B42" stroke="#172B42" stroke-width="1" />
+  <text x="373" y="1139.18" fill="#172B42" font-family="Liberation Sans, Arial, sans-serif" font-size="21" font-weight="400" text-anchor="middle">Конец</text>
+  <polyline points="274.64,1052.14 314.05,1080.94" stroke="#172B42" stroke-width="2.5" fill="none" />
+  <polygon points="308.27,1083.77 321.32,1086.25 314.99,1074.57" stroke="#172B42" fill="#172B42" stroke-width="1" />
+  <polyline points="473.94,1051.56 432.31,1081.44" stroke="#172B42" stroke-width="2.5" fill="none" />
+  <polygon points="431.42,1075.06 425.0,1086.69 438.07,1084.32" stroke="#172B42" fill="#172B42" stroke-width="1" />
+</svg>

@@ -1,0 +1,165 @@
+:root {
+  --ink: #172f42;
+  --muted: #4d6676;
+  --green: #086c5c;
+  --mint: #e2f5ee;
+  --border: #d3e1e4;
+  --paper: #f3f7f8;
+  font: 16px/1.5 system-ui, sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+}
+* { box-sizing: border-box }
+[v-cloak] { display: none }
+body, h1, h2, p, ul, ol { margin: 0 }
+header { background: var(--ink); color: white }
+.bar, main { width: min(990px, 92%); margin: auto }
+.bar, .row, .controls, form, nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: .75rem;
+}
+.brand { display: flex; align-items: center; gap: .7rem; font-size: 1.15rem }
+.brand::before {
+  content: "";
+  width: 28px;
+  height: 24px;
+  background: #75e2ba;
+  clip-path: polygon(0 0, 27% 0, 50% 44%, 73% 0, 100% 0, 50% 100%);
+}
+nav { gap: 1.75rem }
+nav a {
+  text-decoration: none;
+  padding: 1.3rem 0 1.1rem;
+  color: #d3e1e4;
+  border-bottom: 3px solid transparent;
+}
+nav a:hover, nav a[aria-current] { color: white; border-color: #75e2ba }
+main { padding: 2rem 0 3rem }
+.label { color: var(--green); font-weight: 700; margin-bottom: .35rem; letter-spacing: .04em }
+h1 { font-size: clamp(1.7rem, 4vw, 2.45rem); line-height: 1.2; letter-spacing: -.025em }
+h2 { font-size: 1.2rem }
+p { color: var(--muted) }
+p:not(.label) { margin-top: .65rem }
+[role=status] { color: #984413 }
+button, input {
+  font: inherit;
+  color: inherit;
+  border: 1px solid #aebfc6;
+  border-radius: 9px;
+  padding: .6rem 1rem;
+  background: white;
+}
+button { cursor: pointer; font-weight: 600 }
+button:hover { background: var(--paper) }
+button:disabled { opacity: .5; cursor: default }
+:focus-visible { outline: 3px solid #eca23c; outline-offset: 3px }
+.primary { background: var(--green); color: white; border-color: var(--green) }
+.primary:enabled:hover { background: #065649 }
+.link { font-size: .92rem; color: var(--green); background: transparent; padding: .4rem 0; border: 0 }
+.link:hover { background: none; text-decoration: underline }
+section, .categories > li {
+  padding: 1.5rem;
+  min-width: 0;
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  box-shadow: 0 3px 6px #152b4206;
+}
+
+/* Счётчик и последовательность вызовов */
+.columns, .categories {
+  display: grid;
+  gap: 1.25rem;
+  margin-top: 1.65rem;
+  grid-template-columns: 2fr 3fr;
+  align-items: start;
+}
+.status {
+  background: var(--mint);
+  color: var(--green);
+  font-weight: 600;
+  font-size: .88rem;
+  padding: .25rem .75rem;
+  border-radius: 1rem;
+}
+.idle { background: #fff1d9; color: #814411 }
+.placeholder, .counter {
+  background: var(--paper);
+  min-height: 240px;
+  margin: 1.2rem 0;
+  padding: 1rem;
+  display: grid;
+  place-items: center;
+  align-content: center;
+  border-radius: 12px;
+  text-align: center;
+}
+.counter { background: var(--mint); gap: 1.25rem }
+output { color: var(--green); font-weight: 700; font-size: 5rem; line-height: 1.1 }
+.counter button { width: 7rem; font-size: 1.2rem }
+.controls button { flex-grow: 1 }
+ol { padding: 0; margin-top: .85rem; max-height: 27rem; overflow: auto }
+ol li {
+  display: grid;
+  grid-template-columns: 2.25rem 1fr 1.2fr;
+  align-items: center;
+  min-height: 2.25rem;
+  border-top: 1px solid var(--border);
+  font-size: .92rem;
+}
+small { text-align: right; padding-right: .65rem; color: var(--muted) }
+code { font-size: 1rem }
+ol li:first-child { color: var(--green); background: var(--mint); font-weight: 600 }
+
+/* Внешние и вложенные списки */
+.categories { grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); padding: 0 }
+.categories > li { list-style: disc inside; overflow-wrap: anywhere; padding: 1.25rem }
+.categories > li::marker { color: var(--green); font-size: 1.25rem }
+.categories h2 { display: inline }
+.categories ul { list-style: square outside; padding-left: 2.65rem; margin-top: .75rem }
+.categories ul li { padding: .15rem 0 }
+.categories ul li::marker { color: #6684a0 }
+.categories button { margin: .7rem 0 0 1.25rem }
+
+/* Лента и поле отправки */
+.chat { max-width: 810px }
+.chat section { margin-top: 1.65rem; padding: 0; background: white }
+.feed { height: clamp(240px, 54vh, 455px); overflow-y: auto; padding: 1.35rem }
+.feed p {
+  background: #ebf1f6;
+  color: var(--ink);
+  width: fit-content;
+  max-width: 80%;
+  padding: .42rem 1rem;
+  border-radius: 15px 15px 15px 3px;
+  overflow-wrap: anywhere;
+}
+.feed p:first-child { margin: 0 }
+.feed strong { display: block; font-size: .85rem; color: #456388 }
+.feed .user { margin-left: auto; border-radius: 15px 15px 3px 15px; background: var(--mint) }
+.user strong, .feed .typing { color: var(--green) }
+.feed .typing { font-style: italic; background: transparent; padding: .2rem 0 }
+form { padding: 1.2rem; border-top: 1px solid var(--border) }
+input { flex: 1; min-width: 0 }
+
+@media (max-width: 800px) {
+  .columns { grid-template-columns: 1fr }
+  .counter, .placeholder { min-height: 175px }
+  .bar { flex-direction: column; padding-top: 1rem; gap: 0 }
+  nav { font-size: .875rem; gap: 1rem }
+  nav a { padding: .8rem 0 }
+  main { padding-top: 1.25rem }
+  section, .feed, form { padding: 1rem }
+  .feed { height: clamp(220px, 36vh, 360px) }
+  .feed p { max-width: 92% }
+}
+@media (max-width: 500px) {
+  nav { font-size: .8rem; gap: .6rem }
+  ol li { grid-template-columns: 2rem 1fr; padding: .35rem 0 }
+  ol span { grid-column: 2 }
+  form { flex-direction: column; align-items: stretch }
+  input { font-size: 1rem; padding: .6rem }
+}

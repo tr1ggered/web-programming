@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Транспорт · Практикум Vue</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="bar">
+      <strong class="brand">Практикум Vue</strong>
+      <nav aria-label="Задачи">
+        <a href="index-hooks_Tumasyan_T_A.html">4.1 Хуки</a>
+        <a href="index-v-for_Tumasyan_T_A.html" aria-current="page">4.2 Списки</a>
+        <a href="index-watches_Tumasyan_T_A.html">4.3 Наблюдатели</a>
+      </nav>
+    </div>
+  </header>
+  <main id="app" v-cloak>
+    <p class="label">Вариант 7 / v-for</p>
+    <div class="row">
+      <h1>Транспорт</h1>
+      <button class="primary" @click="addCategory">+ Добавить категорию</button>
+    </div>
+    <p>Создайте категорию или добавьте вид транспорта в одну из существующих.</p>
+    <p v-if="notice" role="status">{{ notice }}</p>
+
+    <ul class="categories">
+      <li v-for="category in categories" :key="category.name">
+        <h2>{{ category.name }}</h2>
+        <ul>
+          <li v-for="item in category.items" :key="item">{{ item }}</li>
+        </ul>
+        <p v-if="!category.items.length">Пока нет видов транспорта.</p>
+        <button class="link" @click="addItem(category)"
+                :aria-label="'Добавить вид транспорта в категорию «' + category.name + '»'">
+          + Добавить вид
+        </button>
+      </li>
+    </ul>
+  </main>
+
+  <script src="vendor/vue.global.prod.js"></script>
+  <script>
+    Vue.createApp({
+      data() {
+        return {
+          categories: [
+            { name: 'Водный', items: ['Лодка', 'Катер', 'Паром'] },
+            { name: 'Железнодорожный', items: ['Дрезина', 'Электропоезд', 'Тепловоз'] },
+            { name: 'Воздушный', items: ['Самолёт', 'Вертолёт', 'Дирижабль'] },
+            { name: 'Автомобильный', items: ['Автобус', 'Легковой автомобиль', 'Грузовик'] },
+            { name: 'Гужевой', items: ['Повозка', 'Карета', 'Сани'] }
+          ],
+          notice: ''
+        };
+      },
+      methods: {
+        askName(question, names) {
+          this.notice = '';
+          const answer = window.prompt(question);
+          if (answer === null) return;
+          const name = answer.trim();
+          if (!name) {
+            this.notice = 'Введите непустое название.';
+          } else if (names.some(item => item.toLowerCase() === name.toLowerCase())) {
+            this.notice = 'Такое название уже есть в этом списке.';
+          } else {
+            return name;
+          }
+        },
+        addCategory() {
+          const name = this.askName('Название категории', this.categories.map(c => c.name));
+          if (name) this.categories.push({ name, items: [] });
+        },
+        addItem(category) {
+          const item = this.askName('Вид транспорта в категории «' + category.name + '»', category.items);
+          if (item) category.items.push(item);
+        }
+      }
+    }).mount('#app');
+  </script>
+</body>
+</html>
