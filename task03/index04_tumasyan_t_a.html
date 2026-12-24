@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Настольная лампа «Линия»</title>
+</head>
+<body style="margin: 0; padding: 24px 12px; background: #edf2f7;
+             color: #17243b; font-family: system-ui, sans-serif">
+  <main id="app" style="max-width: 640px; margin: auto; padding: 24px;
+                        background: white; border-radius: 12px">
+    <h1 style="margin-top: 0">Настольная лампа «Линия»</h1>
+    <fieldset style="border: 1px solid #bcc8d6">
+      <legend>Раздел карточки</legend>
+      <label>
+        <input type="radio" name="card" value="brief" v-model="activeCard">
+        Краткое описание
+      </label><br>
+      <label>
+        <input type="radio" name="card" value="specs" v-model="activeCard">
+        Подробные характеристики
+      </label><br>
+      <label>
+        <input type="radio" name="card" value="reviews" v-model="activeCard">
+        Отзывы
+      </label>
+    </fieldset>
+
+    <template v-if="activeCard === 'brief'">
+      <section>
+        <h2>Краткое описание</h2>
+        <p>Лампа с регулируемым наклоном для рабочего стола.</p>
+      </section>
+    </template>
+    <template v-else-if="activeCard === 'specs'">
+      <section>
+        <h2>Подробные характеристики</h2>
+        <ul>
+          <li>Высота 36 см</li>
+          <li>Питание USB-C, 5 В</li>
+          <li>Цветовая температура 4000 К</li>
+        </ul>
+        <button type="button" v-bind:aria-pressed="expanded"
+                v-on:click="expanded = !expanded">
+          Расширенный режим
+        </button>
+        <section v-if="expanded">
+          <h3>Скрытые параметры</h3>
+          <ul>
+            <li>Мощность 5 Вт</li>
+            <li>Длина кабеля 1,5 м</li>
+          </ul>
+        </section>
+      </section>
+    </template>
+    <template v-else>
+      <section>
+        <h2>Отзывы</h2>
+        <p>Отзывов пока нет.</p>
+        <label><input type="checkbox" v-model="authorized"> Авторизован</label>
+        <section v-if="authorized">
+          <h3>Написать отзыв</h3>
+          <label for="review">Текст отзыва</label><br>
+          <textarea id="review" rows="3" v-model="reviewDraft"
+                    style="width: 100%; box-sizing: border-box"></textarea>
+        </section>
+      </section>
+    </template>
+  </main>
+  <script src="vendor/vue.global.prod.js"></script>
+  <script>
+    Vue.createApp({
+      data() {
+        return {
+          activeCard: 'brief',
+          expanded: false,
+          authorized: false,
+          reviewDraft: ''
+        };
+      }
+    }).mount('#app');
+  </script>
+</body>
+</html>
