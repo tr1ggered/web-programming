@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="1220" viewBox="0 0 1100 1220" font-family="DejaVu Sans" fill="#19324a">
+<defs>
+<marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L10 6 0 11Z" fill="#19324a"/></marker>
+<marker id="open" markerWidth="14" markerHeight="14" refX="11" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1L11 7 1 13" fill="none" stroke="#19324a" stroke-width="2"/></marker>
+<marker id="dot" markerWidth="14" markerHeight="14" refX="7" refY="7" markerUnits="userSpaceOnUse"><circle cx="7" cy="7" r="4.3" stroke="#19324a" stroke-width="2" fill="white"/></marker>
+</defs><rect width="100%" height="100%" fill="white"/>
+<rect x="12.0" y="10.0" width="450" height="1200" rx="0" fill="#ffffff" stroke="#19324a" stroke-width="2"/>
+<rect x="12.0" y="10.0" width="450" height="58" rx="0" fill="#f1f5f8" stroke="#19324a" stroke-width="2"/>
+<text x="237" y="46.8" font-size="23" font-weight="700" text-anchor="middle">Сотрудник гостиницы</text>
+<rect x="611.0" y="10.0" width="476" height="1200" rx="0" fill="#ffffff" stroke="#19324a" stroke-width="2"/>
+<rect x="611.0" y="10.0" width="476" height="58" rx="0" fill="#f1f5f8" stroke="#19324a" stroke-width="2"/>
+<text x="849" y="46.8" font-size="23" font-weight="700" text-anchor="middle">Веб-приложение</text>
+<ellipse cx="302" cy="114" rx="21.5" ry="21.5" fill="#ffffff" stroke="#19324a" stroke-width="2"/>
+<rect x="179.5" y="177.5" width="245" height="67" rx="10" fill="#e2f4ee" stroke="#19324a" stroke-width="2"/>
+<text x="302" y="205.6" font-size="20" font-weight="400" text-anchor="middle">Указать даты</text>
+<text x="302" y="230.0" font-size="20" font-weight="400" text-anchor="middle">и состав группы</text>
+<ellipse cx="302" cy="315" rx="21.5" ry="21.5" fill="#ffffff" stroke="#19324a" stroke-width="2"/>
+<ellipse cx="302" cy="315" rx="17.5" ry="17.5" fill="#ffffff" stroke="#19324a" stroke-width="1.5"/>
+<text x="302" y="323.8" font-size="26" font-weight="400" text-anchor="middle">✉</text>
+<rect x="179.5" y="380.5" width="245" height="67" rx="10" fill="#e2f4ee" stroke="#19324a" stroke-width="2"/>
+<text x="302" y="420.8" font-size="20" font-weight="400" text-anchor="middle">Изучить варианты</text>
+<polygon points="275.0,520 302,493.0 329.0,520 302,547.0" fill="#fff0d7" stroke="#19324a" stroke-width="2"/>
+<text x="302" y="530.9" font-size="32" font-weight="700" text-anchor="middle">×</text>
+<text x="190" y="485.5" font-size="19" font-weight="400" text-anchor="middle">Есть номер?</text>
+<ellipse cx="81" cy="520" rx="21.5" ry="21.5" fill="#ffffff" stroke="#19324a" stroke-width="4"/>
+<text x="175" y="505.8" font-size="17" font-weight="400" text-anchor="middle">Нет</text>
+<text x="100" y="571.1" font-size="18" font-weight="400" text-anchor="middle">Подбор</text>
+<text x="100" y="593.1" font-size="18" font-weight="400" text-anchor="middle">завершён</text>
+<text x="335" y="571.1" font-size="18" font-weight="400" text-anchor="middle">Да</text>
+<rect x="170.0" y="591.0" width="264" height="74" rx="10" fill="#e2f4ee" stroke="#19324a" stroke-width="2"/>
+<text x="302" y="622.6" font-size="20" font-weight="400" text-anchor="middle">Выбрать номер,</text>
+<text x="302" y="647.0" font-size="20" font-weight="400" text-anchor="middle">гостя и статус</text>
+<rect x="179.5" y="694.5" width="245" height="67" rx="10" fill="#e2f4ee" stroke="#19324a" stroke-width="2"/>
+<text x="302" y="734.8" font-size="20" font-weight="400" text-anchor="middle">Сохранить заявку</text>
+<ellipse cx="302" cy="1025" rx="21.5" ry="21.5" fill="#ffffff" stroke="#19324a" stroke-width="2"/>
+<ellipse cx="302" cy="1025" rx="17.5" ry="17.5" fill="#ffffff" stroke="#19324a" stroke-width="1.5"/>
+<text x="302" y="1033.8" font-size="26" font-weight="400" text-anchor="middle">✉</text>
+<rect x="179.5" y="1066.5" width="245" height="67" rx="10" fill="#e2f4ee" stroke="#19324a" stroke-width="2"/>
+<text x="302" y="1106.8" font-size="20" font-weight="400" text-anchor="middle">Проверить результат</text>
+<ellipse cx="302" cy="1170" rx="21.5" ry="21.5" fill="#ffffff" stroke="#19324a" stroke-width="4"/>
+<polyline points="302.0,135.5 302.0,177.5" fill="none" stroke="#19324a" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="302.0,244.5 302.0,293.5" fill="none" stroke="#19324a" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="302.0,336.5 302.0,380.5" fill="none" stroke="#19324a" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="302.0,447.5 302.0,493.0" fill="none" stroke="#19324a" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="302.0,547.0 302.0,591.0" fill="none" stroke="#19324a" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="302.0,665.0 302.0,694.5" fill="none" stroke="#19324a" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="302.0,761.5 302.0,1003.5" fill="none" stroke="#19324a" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="302.0,1046.5 302.0,1066.5" fill="none" stroke="#19324a" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="302.0,1133.5 302.0,1148.5" fill="none" stroke="#19324a" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="275.0,520.0 102.5,520.0" fill="none" stroke="#19324a" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<ellipse cx="818" cy="211" rx="21.5" ry="21.5" fill="#ffffff" stroke="#19324a" stroke-width="2"/>
+<text x="818" y="219.8" font-size="26" font-weight="400" text-anchor="middle">✉</text>
+<rect x="684.0" y="278.0" width="268" height="74" rx="10" fill="#e8f1fb" stroke="#19324a" stroke-width="2"/>
+<text x="818" y="309.6" font-size="20" font-weight="400" text-anchor="middle">Найти свободные</text>
+<text x="818" y="334.0" font-size="20" font-weight="400" text-anchor="middle">номера и цены</text>
+<ellipse cx="818" cy="410" rx="21.5" ry="21.5" fill="#ffffff" stroke="#19324a" stroke-width="4"/>
+<polyline points="818.0,232.5 818.0,278.0" fill="none" stroke="#19324a" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="818.0,352.0 818.0,388.5" fill="none" stroke="#19324a" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="424.5,211.0 796.5,211.0" fill="none" stroke="#19324a" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="8 6" marker-start="url(#dot)" marker-end="url(#open)"/>
+<polyline points="684.0,315.0 323.5,315.0" fill="none" stroke="#19324a" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="8 6" marker-start="url(#dot)" marker-end="url(#open)"/>
+<ellipse cx="818" cy="728" rx="21.5" ry="21.5" fill="#ffffff" stroke="#19324a" stroke-width="2"/>
+<text x="818" y="736.8" font-size="26" font-weight="400" text-anchor="middle">✉</text>
+<rect x="682.0" y="773.0" width="272" height="66" rx="10" fill="#e8f1fb" stroke="#19324a" stroke-width="2"/>
+<text x="818" y="800.6" font-size="20" font-weight="400" text-anchor="middle">Проверить данные</text>
+<text x="818" y="825.0" font-size="20" font-weight="400" text-anchor="middle">и доступность</text>
+<polygon points="791.0,900 818,873.0 845.0,900 818,927.0" fill="#fff0d7" stroke="#19324a" stroke-width="2"/>
+<text x="818" y="910.9" font-size="32" font-weight="700" text-anchor="middle">×</text>
+<text x="713" y="868.1" font-size="18" font-weight="400" text-anchor="middle">Допустимо?</text>
+<text x="858" y="939.8" font-size="17" font-weight="400" text-anchor="middle">Да</text>
+<text x="977" y="885.8" font-size="17" font-weight="400" text-anchor="middle">Нет</text>
+<rect x="690.0" y="948.0" width="256" height="46" rx="10" fill="#e8f1fb" stroke="#19324a" stroke-width="2"/>
+<text x="818" y="977.8" font-size="20" font-weight="400" text-anchor="middle">Записать в хранилище</text>
+<polygon points="791.0,1061 818,1034.0 845.0,1061 818,1088.0" fill="#fff0d7" stroke="#19324a" stroke-width="2"/>
+<text x="818" y="1071.9" font-size="32" font-weight="700" text-anchor="middle">×</text>
+<rect x="691.0" y="1111.0" width="254" height="48" rx="10" fill="#e8f1fb" stroke="#19324a" stroke-width="2"/>
+<text x="818" y="1141.8" font-size="20" font-weight="400" text-anchor="middle">Вернуть результат</text>
+<ellipse cx="1012" cy="1135" rx="21.5" ry="21.5" fill="#ffffff" stroke="#19324a" stroke-width="4"/>
+<polyline points="818.0,749.5 818.0,773.0" fill="none" stroke="#19324a" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="818.0,839.0 818.0,873.0" fill="none" stroke="#19324a" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="818.0,927.0 818.0,948.0" fill="none" stroke="#19324a" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="818.0,994.0 818.0,1034.0" fill="none" stroke="#19324a" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="818.0,1088.0 818.0,1111.0" fill="none" stroke="#19324a" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="845.0,900.0 1008,900 1008,1061 845.0,1061.0" fill="none" stroke="#19324a" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="945.0,1135.0 990.5,1135.0" fill="none" stroke="#19324a" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="424.5,728.0 796.5,728.0" fill="none" stroke="#19324a" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="8 6" marker-start="url(#dot)" marker-end="url(#open)"/>
+<polyline points="691.0,1135.0 530,1135 530,1025 323.5,1025.0" fill="none" stroke="#19324a" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="8 6" marker-start="url(#dot)" marker-end="url(#open)"/>
+<text x="535" y="193.1" font-size="18" font-weight="400" text-anchor="middle">Условия</text>
+<text x="535" y="295.1" font-size="18" font-weight="400" text-anchor="middle">Варианты</text>
+<text x="535" y="710.1" font-size="18" font-weight="400" text-anchor="middle">Заявка</text>
+<text x="534" y="982.4" font-size="17" font-weight="400" text-anchor="middle">Ответ</text>
+<text x="534" y="1003.1" font-size="17" font-weight="400" text-anchor="middle">или ошибка</text>
+</svg>

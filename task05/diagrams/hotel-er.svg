@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="795" viewBox="0 0 1000 795" font-family="DejaVu Sans" fill="#19324a">
+<defs>
+<marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L10 6 0 11Z" fill="#19324a"/></marker>
+<marker id="open" markerWidth="14" markerHeight="14" refX="11" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1L11 7 1 13" fill="none" stroke="#19324a" stroke-width="2"/></marker>
+<marker id="dot" markerWidth="14" markerHeight="14" refX="7" refY="7" markerUnits="userSpaceOnUse"><circle cx="7" cy="7" r="4.3" stroke="#19324a" stroke-width="2" fill="white"/></marker>
+</defs><rect width="100%" height="100%" fill="white"/>
+<rect x="20.0" y="20.0" width="390" height="390" rx="0" fill="#ffffff" stroke="#19324a" stroke-width="2"/>
+<rect x="20.0" y="20.0" width="390" height="54" rx="0" fill="#e8f1fb" stroke="#19324a" stroke-width="2"/>
+<text x="215" y="54.1" font-size="21" font-weight="700" text-anchor="middle">Номер  ·  rooms</text>
+<text x="36.0" y="107.8" font-size="20" font-weight="700" text-anchor="start">id</text>
+<text x="331.0" y="107.1" font-size="18" font-weight="400" text-anchor="middle">PK · UUID</text>
+<text x="36.0" y="148.8" font-size="20" font-weight="400" text-anchor="start">number</text>
+<text x="331.0" y="148.1" font-size="18" font-weight="400" text-anchor="middle">целое · UQ</text>
+<text x="36.0" y="189.8" font-size="20" font-weight="400" text-anchor="start">category</text>
+<text x="331.0" y="189.1" font-size="18" font-weight="400" text-anchor="middle">строка</text>
+<text x="36.0" y="230.8" font-size="20" font-weight="400" text-anchor="start">capacity</text>
+<text x="331.0" y="230.1" font-size="18" font-weight="400" text-anchor="middle">целое</text>
+<text x="36.0" y="271.8" font-size="20" font-weight="400" text-anchor="start">rooms</text>
+<text x="331.0" y="271.1" font-size="18" font-weight="400" text-anchor="middle">целое</text>
+<text x="36.0" y="312.8" font-size="20" font-weight="400" text-anchor="start">fridge</text>
+<text x="331.0" y="312.1" font-size="18" font-weight="400" text-anchor="middle">логическое</text>
+<text x="36.0" y="353.8" font-size="20" font-weight="400" text-anchor="start">tv</text>
+<text x="331.0" y="353.1" font-size="18" font-weight="400" text-anchor="middle">логическое</text>
+<text x="36.0" y="394.8" font-size="20" font-weight="400" text-anchor="start">bar</text>
+<text x="331.0" y="394.1" font-size="18" font-weight="400" text-anchor="middle">логическое</text>
+<rect x="20.0" y="527.0" width="390" height="185" rx="0" fill="#ffffff" stroke="#19324a" stroke-width="2"/>
+<rect x="20.0" y="527.0" width="390" height="54" rx="0" fill="#e8f1fb" stroke="#19324a" stroke-width="2"/>
+<text x="215" y="561.1" font-size="21" font-weight="700" text-anchor="middle">Гость  ·  guests</text>
+<text x="36.0" y="614.8" font-size="20" font-weight="700" text-anchor="start">id</text>
+<text x="331.0" y="614.1" font-size="18" font-weight="400" text-anchor="middle">PK · UUID</text>
+<text x="36.0" y="655.8" font-size="20" font-weight="400" text-anchor="start">name</text>
+<text x="331.0" y="655.1" font-size="18" font-weight="400" text-anchor="middle">строка</text>
+<text x="36.0" y="696.8" font-size="20" font-weight="400" text-anchor="start">discount</text>
+<text x="331.0" y="696.1" font-size="18" font-weight="400" text-anchor="middle">целое, %</text>
+<rect x="586.0" y="160.0" width="394" height="390" rx="0" fill="#ffffff" stroke="#19324a" stroke-width="2"/>
+<rect x="586.0" y="160.0" width="394" height="54" rx="0" fill="#e8f1fb" stroke="#19324a" stroke-width="2"/>
+<text x="783" y="194.1" font-size="21" font-weight="700" text-anchor="middle">Размещение  ·  stays</text>
+<text x="602.0" y="247.8" font-size="20" font-weight="700" text-anchor="start">id</text>
+<text x="901.0" y="247.1" font-size="18" font-weight="400" text-anchor="middle">PK · UUID</text>
+<text x="602.0" y="288.8" font-size="20" font-weight="400" text-anchor="start">roomId</text>
+<text x="901.0" y="288.1" font-size="18" font-weight="400" text-anchor="middle">FK · UUID</text>
+<text x="602.0" y="329.8" font-size="20" font-weight="400" text-anchor="start">guestId</text>
+<text x="901.0" y="329.1" font-size="18" font-weight="400" text-anchor="middle">FK · UUID</text>
+<text x="602.0" y="370.8" font-size="20" font-weight="400" text-anchor="start">start</text>
+<text x="901.0" y="370.1" font-size="18" font-weight="400" text-anchor="middle">дата</text>
+<text x="602.0" y="411.8" font-size="20" font-weight="400" text-anchor="start">end</text>
+<text x="901.0" y="411.1" font-size="18" font-weight="400" text-anchor="middle">дата</text>
+<text x="602.0" y="452.8" font-size="20" font-weight="400" text-anchor="start">adults</text>
+<text x="901.0" y="452.1" font-size="18" font-weight="400" text-anchor="middle">целое</text>
+<text x="602.0" y="493.8" font-size="20" font-weight="400" text-anchor="start">children</text>
+<text x="901.0" y="493.1" font-size="18" font-weight="400" text-anchor="middle">целое</text>
+<text x="602.0" y="534.8" font-size="20" font-weight="400" text-anchor="start">status</text>
+<text x="901.0" y="534.1" font-size="18" font-weight="400" text-anchor="middle">строка</text>
+<polyline points="410.0,101.0 480,101 480,282 586.0,282.0" fill="none" stroke="#19324a" stroke-width="2.2" stroke-linejoin="round" />
+<polyline points="410.0,608.0 515,608 515,323 586.0,323.0" fill="none" stroke="#19324a" stroke-width="2.2" stroke-linejoin="round" />
+<text x="435" y="88.8" font-size="20" font-weight="700" text-anchor="middle">1</text>
+<text x="435" y="595.8" font-size="20" font-weight="700" text-anchor="middle">1</text>
+<text x="549" y="267.8" font-size="20" font-weight="700" text-anchor="middle">0..N</text>
+<text x="549" y="351.8" font-size="20" font-weight="700" text-anchor="middle">0..N</text>
+<text x="777" y="608.5" font-size="21" font-weight="400" text-anchor="middle">PK — первичный ключ</text>
+<text x="777" y="634.1" font-size="21" font-weight="400" text-anchor="middle">FK — внешний ключ</text>
+<text x="777" y="659.8" font-size="21" font-weight="400" text-anchor="middle">UQ — уникальное значение</text>
+<text x="500" y="762.1" font-size="21" font-weight="400" text-anchor="middle">Для каждой записи размещения обязательны один номер и один гость.</text>
+</svg>
