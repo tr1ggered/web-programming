@@ -1,135 +1,87 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1600" viewBox="0 0 1200 1600">
-<defs><marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 4 L0 8 Z" fill="black"/></marker></defs>
+<svg xmlns="http://www.w3.org/2000/svg" width="1050" height="1150" viewBox="0 0 1050 1150">
+<defs>
+<marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="5" orient="auto" viewBox="0 0 11 10">
+<path d="M 0 0 L 10 5 L 0 10 Z" fill="#172438"/></marker>
+<marker id="open-arrow" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="5" orient="auto" viewBox="0 0 11 10">
+<path d="M 1 1 L 10 5 L 1 9" fill="none" stroke="#172438" stroke-width="1.5"/></marker>
+</defs>
 <rect width="100%" height="100%" fill="white"/>
-<path d="M130.0,100.0 L215.0,100.0" fill="none" stroke="black" stroke-width="2" marker-end="url(#arrow)"/>
-<path d="M385.0,100.0 L455.0,100.0" fill="none" stroke="black" stroke-width="2" marker-end="url(#arrow)"/>
-<path d="M625.0,100.0 L715.0,100.0" fill="none" stroke="black" stroke-width="2" marker-end="url(#arrow)"/>
-<path d="M885.0,100.0 L975.0,100.0" fill="none" stroke="black" stroke-width="2" marker-end="url(#arrow)"/>
-<path d="M1060.0,185.0 L1060.0,255.0" fill="none" stroke="black" stroke-width="2" marker-end="url(#arrow)"/>
-<path d="M975.0,340.0 L885.0,340.0" fill="none" stroke="black" stroke-width="2" marker-end="url(#arrow)"/>
-<path d="M715.0,340.0 L625.0,340.0" fill="none" stroke="black" stroke-width="2" marker-end="url(#arrow)"/>
-<path d="M540.0,425.0 L540.0,495.0" fill="none" stroke="black" stroke-width="2" marker-end="url(#arrow)"/>
-<path d="M625.0,580.0 L715.0,580.0" fill="none" stroke="black" stroke-width="2" marker-end="url(#arrow)"/>
-<path d="M800.0,665.0 L800.0,735.0" fill="none" stroke="black" stroke-width="2" marker-end="url(#arrow)"/>
-<path d="M725.3788763022774,860.7024311078487 L585.5,937.0" fill="none" stroke="black" stroke-width="2" marker-end="url(#arrow)"/>
-<path d="M547.1495166791444,890.7242750187168 L578.0,937.0" fill="none" stroke="black" stroke-width="2" marker-end="url(#arrow)"/>
-<path d="M875.0,860.0 L1019.375,937.0" fill="none" stroke="black" stroke-width="2" marker-end="url(#arrow)"/>
-<path d="M1044.5843496080768,897.2705099460142 L1026.375,937.0" fill="none" stroke="black" stroke-width="2" marker-end="url(#arrow)"/>
-<path d="M580.0,943.0 L580.0,965.0" fill="none" stroke="black" stroke-width="2" marker-end="url(#arrow)"/>
-<path d="M580.0,1135.0 L580.0,1175.0" fill="none" stroke="black" stroke-width="2" marker-end="url(#arrow)"/>
-<path d="M580.0,1345.0 L580.0,1385.0" fill="none" stroke="black" stroke-width="2" marker-end="url(#arrow)"/>
-<path d="M665.0,1470.0 L810.0,1470.0" fill="none" stroke="black" stroke-width="2" marker-end="url(#arrow)"/>
-<path d="M1024.8636363636363,943.0 L1023.8596511780853,965.0876740821245" fill="none" stroke="black" stroke-width="2" marker-end="url(#arrow)"/>
-<path d="M1020.0,1135.0 L1020.0,1175.0" fill="none" stroke="black" stroke-width="2" marker-end="url(#arrow)"/>
-<path d="M966.518150563223,1326.0658140101364 L875.1679291467186,1438.9102051717007" fill="none" stroke="black" stroke-width="2" marker-end="url(#arrow)"/>
-<rect x="450" y="937" width="260" height="6"/>
-<rect x="910" y="937" width="230" height="6"/>
-<circle cx="90" cy="100" r="40" fill="white" stroke="black" stroke-width="2"/>
-<polygon points="78,90 102,90 90,112"/>
-<text x="90" y="165" text-anchor="middle" font-family="Arial" font-size="19">Начало</text>
-<circle cx="300" cy="100" r="85" fill="white" stroke="black" stroke-width="2"/>
-<circle cx="300" cy="48" r="8"/>
-<text x="300" y="87.0" text-anchor="middle" font-family="Arial" font-size="19">Задан адрес</text>
-<text x="300" y="110.0" text-anchor="middle" font-family="Arial" font-size="19">страницы</text>
-<text x="300" y="133.0" text-anchor="middle" font-family="Arial" font-size="19">по HTTP</text>
-<text x="397" y="25" text-anchor="middle" font-family="Arial" font-size="18">s₁</text>
-<circle cx="540" cy="100" r="85" fill="white" stroke="black" stroke-width="2"/>
-<rect x="532" y="40" width="16" height="16"/>
-<text x="540" y="87.0" text-anchor="middle" font-family="Arial" font-size="19">Браузер:</text>
-<text x="540" y="110.0" text-anchor="middle" font-family="Arial" font-size="19">запросить HTML</text>
-<text x="540" y="133.0" text-anchor="middle" font-family="Arial" font-size="19">по HTTP</text>
-<text x="637" y="25" text-anchor="middle" font-family="Arial" font-size="18">e₁</text>
-<circle cx="800" cy="100" r="85" fill="white" stroke="black" stroke-width="2"/>
-<rect x="792" y="40" width="16" height="16"/>
-<text x="800" y="87.0" text-anchor="middle" font-family="Arial" font-size="19">Сервер:</text>
-<text x="800" y="110.0" text-anchor="middle" font-family="Arial" font-size="19">прочитать HTML;</text>
-<text x="800" y="133.0" text-anchor="middle" font-family="Arial" font-size="19">ответ HTTP 200</text>
-<text x="897" y="25" text-anchor="middle" font-family="Arial" font-size="18">e₂</text>
-<circle cx="1060" cy="100" r="85" fill="white" stroke="black" stroke-width="2"/>
-<circle cx="1060" cy="48" r="8"/>
-<text x="1060" y="110.0" text-anchor="middle" font-family="Arial" font-size="19">HTML получен</text>
-<text x="1157" y="25" text-anchor="middle" font-family="Arial" font-size="18">s₂</text>
-<circle cx="1060" cy="340" r="85" fill="white" stroke="black" stroke-width="2"/>
-<rect x="1052" y="280" width="16" height="16"/>
-<text x="1060" y="327.0" text-anchor="middle" font-family="Arial" font-size="19">Браузер:</text>
-<text x="1060" y="350.0" text-anchor="middle" font-family="Arial" font-size="19">разобрать HTML,</text>
-<text x="1060" y="373.0" text-anchor="middle" font-family="Arial" font-size="19">найти путь фото</text>
-<text x="1157" y="265" text-anchor="middle" font-family="Arial" font-size="18">e₃</text>
-<circle cx="800" cy="340" r="85" fill="white" stroke="black" stroke-width="2"/>
-<rect x="792" y="280" width="16" height="16"/>
-<text x="800" y="327.0" text-anchor="middle" font-family="Arial" font-size="19">Браузер:</text>
-<text x="800" y="350.0" text-anchor="middle" font-family="Arial" font-size="19">запросить фото</text>
-<text x="800" y="373.0" text-anchor="middle" font-family="Arial" font-size="19">по HTTP</text>
-<text x="897" y="265" text-anchor="middle" font-family="Arial" font-size="18">e₄</text>
-<circle cx="540" cy="340" r="85" fill="white" stroke="black" stroke-width="2"/>
-<rect x="532" y="280" width="16" height="16"/>
-<text x="540" y="327.0" text-anchor="middle" font-family="Arial" font-size="19">Сервер:</text>
-<text x="540" y="350.0" text-anchor="middle" font-family="Arial" font-size="19">прочитать фото;</text>
-<text x="540" y="373.0" text-anchor="middle" font-family="Arial" font-size="19">ответ HTTP 200</text>
-<text x="637" y="265" text-anchor="middle" font-family="Arial" font-size="18">e₅</text>
-<circle cx="540" cy="580" r="85" fill="white" stroke="black" stroke-width="2"/>
-<circle cx="540" cy="528" r="8"/>
-<text x="540" y="590.0" text-anchor="middle" font-family="Arial" font-size="19">Фото получено</text>
-<text x="637" y="505" text-anchor="middle" font-family="Arial" font-size="18">s₃</text>
-<circle cx="800" cy="580" r="85" fill="white" stroke="black" stroke-width="2"/>
-<rect x="792" y="520" width="16" height="16"/>
-<text x="800" y="567.0" text-anchor="middle" font-family="Arial" font-size="19">Браузер:</text>
-<text x="800" y="590.0" text-anchor="middle" font-family="Arial" font-size="19">отобразить</text>
-<text x="800" y="613.0" text-anchor="middle" font-family="Arial" font-size="19">страницу</text>
-<text x="897" y="505" text-anchor="middle" font-family="Arial" font-size="18">e₆</text>
-<circle cx="800" cy="820" r="85" fill="white" stroke="black" stroke-width="2"/>
-<circle cx="800" cy="768" r="8"/>
-<text x="800" y="818.5" text-anchor="middle" font-family="Arial" font-size="19">Страница</text>
-<text x="800" y="841.5" text-anchor="middle" font-family="Arial" font-size="19">отображена</text>
-<text x="897" y="745" text-anchor="middle" font-family="Arial" font-size="18">s₄</text>
-<circle cx="500" cy="820" r="85" fill="white" stroke="black" stroke-width="2"/>
-<text x="500" y="818.5" text-anchor="middle" font-family="Arial" font-size="19">Пользователь</text>
-<text x="500" y="841.5" text-anchor="middle" font-family="Arial" font-size="19">решил написать</text>
-<text x="597" y="745" text-anchor="middle" font-family="Arial" font-size="18">p₁</text>
-<circle cx="1080" cy="820" r="85" fill="white" stroke="black" stroke-width="2"/>
-<text x="1080" y="818.5" text-anchor="middle" font-family="Arial" font-size="19">Просмотр</text>
-<text x="1080" y="841.5" text-anchor="middle" font-family="Arial" font-size="19">без письма</text>
-<text x="1177" y="745" text-anchor="middle" font-family="Arial" font-size="18">¬p₁</text>
-<circle cx="580" cy="1050" r="85" fill="white" stroke="black" stroke-width="2"/>
-<rect x="572" y="990" width="16" height="16"/>
-<text x="580" y="1037.0" text-anchor="middle" font-family="Arial" font-size="19">Нажать mailto;</text>
-<text x="580" y="1060.0" text-anchor="middle" font-family="Arial" font-size="19">передать URI</text>
-<text x="580" y="1083.0" text-anchor="middle" font-family="Arial" font-size="19">обработчику</text>
-<text x="677" y="975" text-anchor="middle" font-family="Arial" font-size="18">e₇</text>
-<circle cx="580" cy="1260" r="85" fill="white" stroke="black" stroke-width="2"/>
-<rect x="572" y="1200" width="16" height="16"/>
-<text x="580" y="1247.0" text-anchor="middle" font-family="Arial" font-size="19">Обработчик:</text>
-<text x="580" y="1270.0" text-anchor="middle" font-family="Arial" font-size="19">открыть черновик</text>
-<text x="580" y="1293.0" text-anchor="middle" font-family="Arial" font-size="19">с адресатом</text>
-<text x="677" y="1185" text-anchor="middle" font-family="Arial" font-size="18">e₈</text>
-<circle cx="580" cy="1470" r="85" fill="white" stroke="black" stroke-width="2"/>
-<circle cx="580" cy="1418" r="8"/>
-<text x="580" y="1468.5" text-anchor="middle" font-family="Arial" font-size="19">Черновик</text>
-<text x="580" y="1491.5" text-anchor="middle" font-family="Arial" font-size="19">письма открыт</text>
-<text x="677" y="1395" text-anchor="middle" font-family="Arial" font-size="18">s₅</text>
-<circle cx="1020" cy="1050" r="85" fill="white" stroke="black" stroke-width="2"/>
-<rect x="1012" y="990" width="16" height="16"/>
-<text x="1020" y="1048.5" text-anchor="middle" font-family="Arial" font-size="19">Завершить</text>
-<text x="1020" y="1071.5" text-anchor="middle" font-family="Arial" font-size="19">просмотр</text>
-<text x="1117" y="975" text-anchor="middle" font-family="Arial" font-size="18">e₉</text>
-<circle cx="1020" cy="1260" r="85" fill="white" stroke="black" stroke-width="2"/>
-<circle cx="1020" cy="1208" r="8"/>
-<text x="1020" y="1258.5" text-anchor="middle" font-family="Arial" font-size="19">Просмотр</text>
-<text x="1020" y="1281.5" text-anchor="middle" font-family="Arial" font-size="19">завершён</text>
-<text x="1117" y="1185" text-anchor="middle" font-family="Arial" font-size="18">s₆</text>
-<circle cx="850" cy="1470" r="40" fill="white" stroke="black" stroke-width="2"/>
-<polygon points="838,1480 862,1480 850,1458"/>
-<text x="850" y="1535" text-anchor="middle" font-family="Arial" font-size="19">Конец</text>
-<text x="35" y="280" text-anchor="start" font-family="Arial" font-size="23">Условные обозначения</text>
-<polygon points="43,320 67,320 55,342"/>
-<text x="85" y="337" text-anchor="start" font-family="Arial" font-size="21">начало процесса</text>
-<polygon points="43,388 67,388 55,366"/>
-<text x="85" y="385" text-anchor="start" font-family="Arial" font-size="21">конец процесса</text>
-<circle cx="55" cy="426" r="8"/>
-<text x="85" y="433" text-anchor="start" font-family="Arial" font-size="21">состояние s</text>
-<rect x="47" y="466" width="16" height="16"/>
-<text x="85" y="481" text-anchor="start" font-family="Arial" font-size="21">действие e</text>
-<circle cx="55" cy="522" r="10" fill="white" stroke="black" stroke-width="2"/>
-<text x="85" y="529" text-anchor="start" font-family="Arial" font-size="21">событие или условие p</text>
-<text x="35" y="600" text-anchor="start" font-family="Arial" font-size="21">¬p — отрицание условия</text>
+<ellipse cx="106.0" cy="113.0" rx="74.0" ry="74.0" fill="white" stroke="#172438" stroke-width="2"/>
+<polygon points="95,57 117,57 106.0,75" fill="#172438" stroke="#172438" stroke-width="1"/>
+<text x="106" y="121.24000000000001" text-anchor="middle" fill="#172438" font-family="DejaVu Sans" font-size="17" font-weight="400">Адрес</text>
+<text x="106" y="142.32" text-anchor="middle" fill="#172438" font-family="DejaVu Sans" font-size="17" font-weight="400">подтверждён</text>
+<ellipse cx="341.0" cy="113.0" rx="82.0" ry="82.0" fill="white" stroke="#172438" stroke-width="2"/>
+<rect x="334" y="53" width="14" height="14" rx="0" fill="#172438" stroke="#172438" stroke-width="1"/>
+<text x="341" y="121.24000000000001" text-anchor="middle" fill="#172438" font-family="DejaVu Sans" font-size="17" font-weight="400">Запуск загрузки</text>
+<text x="341" y="142.32" text-anchor="middle" fill="#172438" font-family="DejaVu Sans" font-size="17" font-weight="400">страницы</text>
+<ellipse cx="585.0" cy="113.0" rx="84.0" ry="84.0" fill="white" stroke="#172438" stroke-width="2"/>
+<ellipse cx="585.0" cy="58.0" rx="7.0" ry="7.0" fill="#172438" stroke="#172438" stroke-width="1"/>
+<text x="585" y="121.24000000000001" text-anchor="middle" fill="#172438" font-family="DejaVu Sans" font-size="17" font-weight="400">Браузер ждёт</text>
+<text x="585" y="142.32" text-anchor="middle" fill="#172438" font-family="DejaVu Sans" font-size="17" font-weight="400">HTML и фото</text>
+<ellipse cx="882.0" cy="113.0" rx="88.0" ry="88.0" fill="white" stroke="#172438" stroke-width="2"/>
+<text x="882" y="108.24000000000001" text-anchor="middle" fill="#172438" font-family="DejaVu Sans" font-size="17" font-weight="400">HTML и фото</text>
+<text x="882" y="129.32" text-anchor="middle" fill="#172438" font-family="DejaVu Sans" font-size="17" font-weight="400">получены</text>
+<rect x="545" y="224" width="361" height="10" rx="0" fill="#172438" stroke="#172438" stroke-width="1"/>
+<ellipse cx="725.0" cy="321.0" rx="69.0" ry="69.0" fill="white" stroke="#172438" stroke-width="2"/>
+<rect x="718" y="274" width="14" height="14" rx="0" fill="#172438" stroke="#172438" stroke-width="1"/>
+<text x="725" y="329.23999999999995" text-anchor="middle" fill="#172438" font-family="DejaVu Sans" font-size="17" font-weight="400">Показ</text>
+<text x="725" y="350.32" text-anchor="middle" fill="#172438" font-family="DejaVu Sans" font-size="17" font-weight="400">страницы</text>
+<ellipse cx="525.0" cy="479.0" rx="75.0" ry="75.0" fill="white" stroke="#172438" stroke-width="2"/>
+<ellipse cx="525.0" cy="433.0" rx="7.0" ry="7.0" fill="#172438" stroke="#172438" stroke-width="1"/>
+<text x="525" y="487.23999999999995" text-anchor="middle" fill="#172438" font-family="DejaVu Sans" font-size="17" font-weight="400">Страница</text>
+<text x="525" y="508.32" text-anchor="middle" fill="#172438" font-family="DejaVu Sans" font-size="17" font-weight="400">отображена</text>
+<ellipse cx="170.0" cy="479.0" rx="85.0" ry="85.0" fill="white" stroke="#172438" stroke-width="2"/>
+<text x="170" y="463.7" text-anchor="middle" fill="#172438" font-family="DejaVu Sans" font-size="17" font-weight="400">Пользователь</text>
+<text x="170" y="484.78" text-anchor="middle" fill="#172438" font-family="DejaVu Sans" font-size="17" font-weight="400">нажал ссылку</text>
+<text x="170" y="505.85999999999996" text-anchor="middle" fill="#172438" font-family="DejaVu Sans" font-size="17" font-weight="400">на почту</text>
+<ellipse cx="881.0" cy="479.0" rx="85.0" ry="85.0" fill="white" stroke="#172438" stroke-width="2"/>
+<text x="881" y="464.6" text-anchor="middle" fill="#172438" font-family="DejaVu Sans" font-size="16" font-weight="400">Пользователь</text>
+<text x="881" y="484.44" text-anchor="middle" fill="#172438" font-family="DejaVu Sans" font-size="16" font-weight="400">решил закончить</text>
+<text x="881" y="504.28" text-anchor="middle" fill="#172438" font-family="DejaVu Sans" font-size="16" font-weight="400">просмотр</text>
+<rect x="211" y="600" width="236" height="10" rx="0" fill="#172438" stroke="#172438" stroke-width="1"/>
+<rect x="603" y="600" width="236" height="10" rx="0" fill="#172438" stroke="#172438" stroke-width="1"/>
+<ellipse cx="329.0" cy="705.0" rx="76.0" ry="76.0" fill="white" stroke="#172438" stroke-width="2"/>
+<rect x="322" y="651" width="14" height="14" rx="0" fill="#172438" stroke="#172438" stroke-width="1"/>
+<text x="329" y="703.6" text-anchor="middle" fill="#172438" font-family="DejaVu Sans" font-size="16" font-weight="400">Передача URI</text>
+<text x="329" y="723.44" text-anchor="middle" fill="#172438" font-family="DejaVu Sans" font-size="16" font-weight="400">mailto</text>
+<text x="329" y="743.2800000000001" text-anchor="middle" fill="#172438" font-family="DejaVu Sans" font-size="16" font-weight="400">обработчику</text>
+<ellipse cx="721.0" cy="705.0" rx="76.0" ry="76.0" fill="white" stroke="#172438" stroke-width="2"/>
+<rect x="714" y="651" width="14" height="14" rx="0" fill="#172438" stroke="#172438" stroke-width="1"/>
+<text x="721" y="713.24" text-anchor="middle" fill="#172438" font-family="DejaVu Sans" font-size="17" font-weight="400">Завершение</text>
+<text x="721" y="734.3199999999999" text-anchor="middle" fill="#172438" font-family="DejaVu Sans" font-size="17" font-weight="400">просмотра</text>
+<ellipse cx="329.0" cy="878.0" rx="76.0" ry="76.0" fill="white" stroke="#172438" stroke-width="2"/>
+<rect x="322" y="824" width="14" height="14" rx="0" fill="#172438" stroke="#172438" stroke-width="1"/>
+<text x="329" y="875.6999999999999" text-anchor="middle" fill="#172438" font-family="DejaVu Sans" font-size="17" font-weight="400">Открытие</text>
+<text x="329" y="896.78" text-anchor="middle" fill="#172438" font-family="DejaVu Sans" font-size="17" font-weight="400">черновика</text>
+<text x="329" y="917.86" text-anchor="middle" fill="#172438" font-family="DejaVu Sans" font-size="17" font-weight="400">письма</text>
+<ellipse cx="721.0" cy="878.0" rx="76.0" ry="76.0" fill="white" stroke="#172438" stroke-width="2"/>
+<ellipse cx="721.0" cy="831.0" rx="7.0" ry="7.0" fill="#172438" stroke="#172438" stroke-width="1"/>
+<text x="721" y="876.6" text-anchor="middle" fill="#172438" font-family="DejaVu Sans" font-size="16" font-weight="400">Просмотр</text>
+<text x="721" y="896.44" text-anchor="middle" fill="#172438" font-family="DejaVu Sans" font-size="16" font-weight="400">окончен</text>
+<text x="721" y="916.2800000000001" text-anchor="middle" fill="#172438" font-family="DejaVu Sans" font-size="16" font-weight="400">без письма</text>
+<ellipse cx="329.0" cy="1051.0" rx="76.0" ry="76.0" fill="white" stroke="#172438" stroke-width="2"/>
+<ellipse cx="329.0" cy="1004.0" rx="7.0" ry="7.0" fill="#172438" stroke="#172438" stroke-width="1"/>
+<text x="329" y="1048.7" text-anchor="middle" fill="#172438" font-family="DejaVu Sans" font-size="17" font-weight="400">Черновик</text>
+<text x="329" y="1069.78" text-anchor="middle" fill="#172438" font-family="DejaVu Sans" font-size="17" font-weight="400">письма</text>
+<text x="329" y="1090.86" text-anchor="middle" fill="#172438" font-family="DejaVu Sans" font-size="17" font-weight="400">открыт</text>
+<ellipse cx="525.0" cy="1051.0" rx="60.0" ry="60.0" fill="white" stroke="#172438" stroke-width="2"/>
+<text x="525" y="1040.18" text-anchor="middle" fill="#172438" font-family="DejaVu Sans" font-size="27" font-weight="700">▲</text>
+<text x="525" y="1069.78" text-anchor="middle" fill="#172438" font-family="DejaVu Sans" font-size="17" font-weight="400">Конец</text>
+<polyline points="180,113 259,113" stroke="#172438" stroke-width="2.3" stroke-linejoin="round" fill="none" marker-end="url(#arrow)"/>
+<polyline points="423,113 501,113" stroke="#172438" stroke-width="2.3" stroke-linejoin="round" fill="none" marker-end="url(#arrow)"/>
+<polyline points="590,197 607,224" stroke="#172438" stroke-width="2.3" stroke-linejoin="round" fill="none" marker-end="url(#arrow)"/>
+<polyline points="876,201 846,224" stroke="#172438" stroke-width="2.3" stroke-linejoin="round" fill="none" marker-end="url(#arrow)"/>
+<polyline points="725,234 725,252" stroke="#172438" stroke-width="2.3" stroke-linejoin="round" fill="none" marker-end="url(#arrow)"/>
+<polyline points="674,368 584,433" stroke="#172438" stroke-width="2.3" stroke-linejoin="round" fill="none" marker-end="url(#arrow)"/>
+<polyline points="472,532 414,600" stroke="#172438" stroke-width="2.3" stroke-linejoin="round" fill="none" marker-end="url(#arrow)"/>
+<polyline points="578,532 638,600" stroke="#172438" stroke-width="2.3" stroke-linejoin="round" fill="none" marker-end="url(#arrow)"/>
+<polyline points="224,545 258,600" stroke="#172438" stroke-width="2.3" stroke-linejoin="round" fill="none" marker-end="url(#arrow)"/>
+<polyline points="826,544 789,600" stroke="#172438" stroke-width="2.3" stroke-linejoin="round" fill="none" marker-end="url(#arrow)"/>
+<polyline points="329,610 329,629" stroke="#172438" stroke-width="2.3" stroke-linejoin="round" fill="none" marker-end="url(#arrow)"/>
+<polyline points="721,610 721,629" stroke="#172438" stroke-width="2.3" stroke-linejoin="round" fill="none" marker-end="url(#arrow)"/>
+<polyline points="329,781 329,802" stroke="#172438" stroke-width="2.3" stroke-linejoin="round" fill="none" marker-end="url(#arrow)"/>
+<polyline points="721,781 721,802" stroke="#172438" stroke-width="2.3" stroke-linejoin="round" fill="none" marker-end="url(#arrow)"/>
+<polyline points="329,954 329,975" stroke="#172438" stroke-width="2.3" stroke-linejoin="round" fill="none" marker-end="url(#arrow)"/>
+<polyline points="405,1051 465,1051" stroke="#172438" stroke-width="2.3" stroke-linejoin="round" fill="none" marker-end="url(#arrow)"/>
+<polyline points="664,929 570,1011" stroke="#172438" stroke-width="2.3" stroke-linejoin="round" fill="none" marker-end="url(#arrow)"/>
 </svg>
