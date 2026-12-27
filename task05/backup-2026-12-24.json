@@ -1,0 +1,329 @@
+{
+  "version": 2,
+  "rooms": [
+    {
+      "id": "7413169b-c787-422a-8da9-9741eabd0661",
+      "number": 101,
+      "category": "Стандарт",
+      "capacity": 1,
+      "rooms": 1,
+      "fridge": false,
+      "tv": true,
+      "bar": false
+    },
+    {
+      "id": "dbb7df50-e5c5-491b-bca6-efc1db927b67",
+      "number": 102,
+      "category": "Стандарт",
+      "capacity": 2,
+      "rooms": 1,
+      "fridge": true,
+      "tv": true,
+      "bar": false
+    },
+    {
+      "id": "11a3f1de-5abf-4c8d-beb3-ed1b1e979af9",
+      "number": 103,
+      "category": "Стандарт",
+      "capacity": 2,
+      "rooms": 1,
+      "fridge": false,
+      "tv": true,
+      "bar": false
+    },
+    {
+      "id": "4d1809de-2317-4d80-aa30-95270ed4f7ea",
+      "number": 104,
+      "category": "Стандарт",
+      "capacity": 2,
+      "rooms": 1,
+      "fridge": true,
+      "tv": true,
+      "bar": false
+    },
+    {
+      "id": "71805e38-5901-4aba-a5a6-f4f6ae83c7b2",
+      "number": 105,
+      "category": "Стандарт",
+      "capacity": 3,
+      "rooms": 1,
+      "fridge": true,
+      "tv": true,
+      "bar": false
+    },
+    {
+      "id": "ab04fac2-1bc2-4f93-b5b8-ac02501ae479",
+      "number": 106,
+      "category": "Стандарт",
+      "capacity": 4,
+      "rooms": 2,
+      "fridge": true,
+      "tv": true,
+      "bar": false
+    },
+    {
+      "id": "df935fde-4e8a-425d-9ea2-8da763919cbb",
+      "number": 201,
+      "category": "Комфорт",
+      "capacity": 2,
+      "rooms": 1,
+      "fridge": true,
+      "tv": true,
+      "bar": false
+    },
+    {
+      "id": "49b30a5d-786a-428e-a4ac-8ff4a00371b0",
+      "number": 202,
+      "category": "Комфорт",
+      "capacity": 2,
+      "rooms": 1,
+      "fridge": true,
+      "tv": true,
+      "bar": true
+    },
+    {
+      "id": "f1a93cee-cd52-4f45-ab71-bfb79f60a2d5",
+      "number": 203,
+      "category": "Комфорт",
+      "capacity": 3,
+      "rooms": 2,
+      "fridge": true,
+      "tv": true,
+      "bar": false
+    },
+    {
+      "id": "ddab84a7-3fd9-4f99-9967-1b0e204d1e27",
+      "number": 204,
+      "category": "Комфорт",
+      "capacity": 4,
+      "rooms": 2,
+      "fridge": true,
+      "tv": true,
+      "bar": true
+    },
+    {
+      "id": "0fa99a56-1b70-4600-8df0-5ede7fc610f8",
+      "number": 205,
+      "category": "Комфорт",
+      "capacity": 4,
+      "rooms": 2,
+      "fridge": true,
+      "tv": true,
+      "bar": false
+    },
+    {
+      "id": "fc4fad42-0887-4773-a4d8-b1e6d35f7b39",
+      "number": 206,
+      "category": "Комфорт",
+      "capacity": 5,
+      "rooms": 2,
+      "fridge": true,
+      "tv": true,
+      "bar": true
+    },
+    {
+      "id": "35c26a29-e0d4-4f04-95b6-e3c007795da4",
+      "number": 301,
+      "category": "Люкс",
+      "capacity": 2,
+      "rooms": 2,
+      "fridge": true,
+      "tv": true,
+      "bar": true
+    },
+    {
+      "id": "358847e6-1f33-4794-a56d-8579e0f7cfd9",
+      "number": 302,
+      "category": "Люкс",
+      "capacity": 3,
+      "rooms": 2,
+      "fridge": true,
+      "tv": true,
+      "bar": true
+    },
+    {
+      "id": "86b36d9c-62f3-4d3f-992b-76ab370645df",
+      "number": 303,
+      "category": "Люкс",
+      "capacity": 4,
+      "rooms": 3,
+      "fridge": true,
+      "tv": true,
+      "bar": true
+    },
+    {
+      "id": "df6549cb-c4a2-40e1-b861-19a0d9e7690c",
+      "number": 304,
+      "category": "Люкс",
+      "capacity": 6,
+      "rooms": 3,
+      "fridge": true,
+      "tv": true,
+      "bar": true
+    }
+  ],
+  "guests": [
+    {
+      "id": "6aef37d0-fd81-48e4-bc4f-7f0bee9a0299",
+      "name": "Гость 001",
+      "discount": 10
+    },
+    {
+      "id": "622ace21-083f-42a7-b531-f26e630a7592",
+      "name": "Гость 002",
+      "discount": 0
+    },
+    {
+      "id": "65e18b7e-79a0-42cf-beea-f3ed68f106b6",
+      "name": "Гость 003",
+      "discount": 5
+    },
+    {
+      "id": "10860c63-17b5-4fb4-9188-4cd2e7132bf8",
+      "name": "Гость 004",
+      "discount": 0
+    },
+    {
+      "id": "a274bebe-0788-421f-bb5e-c5b420998cec",
+      "name": "Гость 005",
+      "discount": 0
+    },
+    {
+      "id": "090d9621-1615-40ca-b0eb-345d34223e50",
+      "name": "Гость 006",
+      "discount": 15
+    },
+    {
+      "id": "343aed4d-ca7a-4212-97dc-c70d15c7bc86",
+      "name": "Гость 007",
+      "discount": 0
+    },
+    {
+      "id": "fd38b73b-c378-4492-ab9a-94876ab21dcc",
+      "name": "Гость 008",
+      "discount": 10
+    },
+    {
+      "id": "2d0abc19-c061-442f-b3a4-07bd7708e095",
+      "name": "Гость 009",
+      "discount": 0
+    },
+    {
+      "id": "f1a77574-a427-43d3-a2d5-b02633927e29",
+      "name": "Гость 010",
+      "discount": 0
+    },
+    {
+      "id": "6d9a4649-5a62-44fe-9075-6b7300685b72",
+      "name": "Гость 011",
+      "discount": 0
+    },
+    {
+      "id": "7ce9a24e-390d-43ed-a550-33c64e9aacb5",
+      "name": "Гость 012",
+      "discount": 5
+    },
+    {
+      "id": "bc255025-3a7e-4b85-879b-ce594db59e9d",
+      "name": "Гость 013",
+      "discount": 0
+    },
+    {
+      "id": "b1cd2a79-3b03-49a3-8175-414363b1e55e",
+      "name": "Гость 014",
+      "discount": 0
+    },
+    {
+      "id": "b0cd53a4-898e-4dbd-ab94-cda4bc9fd7e8",
+      "name": "Гость 015",
+      "discount": 10
+    },
+    {
+      "id": "ea22393c-8c36-4fc3-b6b6-6f471593ddca",
+      "name": "Гость 016",
+      "discount": 0
+    }
+  ],
+  "stays": [
+    {
+      "id": "4219c0e2-43d1-49f6-8b0d-910af8a2f1cf",
+      "guestId": "6aef37d0-fd81-48e4-bc4f-7f0bee9a0299",
+      "roomId": "df935fde-4e8a-425d-9ea2-8da763919cbb",
+      "start": "2026-12-23",
+      "end": "2026-12-26",
+      "adults": 2,
+      "children": 0,
+      "status": "occupied"
+    },
+    {
+      "id": "6dc19817-7793-4134-ab88-9428747db113",
+      "guestId": "622ace21-083f-42a7-b531-f26e630a7592",
+      "roomId": "dbb7df50-e5c5-491b-bca6-efc1db927b67",
+      "start": "2026-12-22",
+      "end": "2026-12-25",
+      "adults": 1,
+      "children": 0,
+      "status": "occupied"
+    },
+    {
+      "id": "5c5f8ca0-dc7e-4555-88f7-cb7a988b1860",
+      "guestId": "65e18b7e-79a0-42cf-beea-f3ed68f106b6",
+      "roomId": "358847e6-1f33-4794-a56d-8579e0f7cfd9",
+      "start": "2026-12-25",
+      "end": "2026-12-29",
+      "adults": 2,
+      "children": 1,
+      "status": "booked"
+    },
+    {
+      "id": "13dfce19-806a-4f33-bda3-16b53d2c87e3",
+      "guestId": "10860c63-17b5-4fb4-9188-4cd2e7132bf8",
+      "roomId": "4d1809de-2317-4d80-aa30-95270ed4f7ea",
+      "start": "2026-12-26",
+      "end": "2026-12-28",
+      "adults": 2,
+      "children": 0,
+      "status": "booked"
+    },
+    {
+      "id": "0a92170e-d971-422e-b518-6f9409c5f1a6",
+      "guestId": "a274bebe-0788-421f-bb5e-c5b420998cec",
+      "roomId": "0fa99a56-1b70-4600-8df0-5ede7fc610f8",
+      "start": "2026-12-22",
+      "end": "2026-12-26",
+      "adults": 2,
+      "children": 2,
+      "status": "occupied"
+    },
+    {
+      "id": "fd7619ba-04ce-455d-9b2d-ce5305e8f4fd",
+      "guestId": "090d9621-1615-40ca-b0eb-345d34223e50",
+      "roomId": "df6549cb-c4a2-40e1-b861-19a0d9e7690c",
+      "start": "2026-12-29",
+      "end": "2027-01-01",
+      "adults": 4,
+      "children": 1,
+      "status": "booked"
+    },
+    {
+      "id": "90855f8f-66b6-4769-8c40-a6723f489db1",
+      "guestId": "343aed4d-ca7a-4212-97dc-c70d15c7bc86",
+      "roomId": "71805e38-5901-4aba-a5a6-f4f6ae83c7b2",
+      "start": "2026-12-25",
+      "end": "2026-12-26",
+      "adults": 1,
+      "children": 1,
+      "status": "booked"
+    },
+    {
+      "roomId": "f1a93cee-cd52-4f45-ab71-bfb79f60a2d5",
+      "guestId": "fd38b73b-c378-4492-ab9a-94876ab21dcc",
+      "adults": 2,
+      "children": 1,
+      "start": "2026-12-24",
+      "end": "2026-12-26",
+      "status": "occupied",
+      "id": "53757a17-da90-4a2e-a3c3-49bd853db5ef"
+    }
+  ]
+}

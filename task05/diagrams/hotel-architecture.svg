@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="884" viewBox="0 0 1000 884" font-family="DejaVu Sans" fill="#19324a">
+<defs>
+<marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L10 6 0 11Z" fill="#19324a"/></marker>
+<marker id="open" markerWidth="14" markerHeight="14" refX="11" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1L11 7 1 13" fill="none" stroke="#19324a" stroke-width="2"/></marker>
+<marker id="dot" markerWidth="14" markerHeight="14" refX="7" refY="7" markerUnits="userSpaceOnUse"><circle cx="7" cy="7" r="4.3" stroke="#19324a" stroke-width="2" fill="white"/></marker>
+</defs><rect width="100%" height="100%" fill="white"/>
+<rect x="162.0" y="23.0" width="676" height="94" rx="10" fill="#e8f1fb" stroke="#19324a" stroke-width="2"/>
+<text x="500" y="77.1" font-size="21" font-weight="400" text-anchor="middle">App.vue  ·  выбор вкладки, загрузка данных, ошибки</text>
+<rect x="53.0" y="173.0" width="894" height="128" rx="10" fill="#e2f4ee" stroke="#19324a" stroke-width="2"/>
+<text x="500" y="218.5" font-size="21" font-weight="400" text-anchor="middle">Компоненты вкладок</text>
+<text x="500" y="244.1" font-size="21" font-weight="400" text-anchor="middle">Подбор   ·   Размещения   ·   Номера   ·   Гости   ·   Данные   ·   Справка</text>
+<text x="500" y="269.8" font-size="21" font-weight="400" text-anchor="middle">RecordEditor.vue — общая форма справочника</text>
+<polyline points="500.0,117.0 500.0,173.0" fill="none" stroke="#19324a" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="34.0" y="376.0" width="386" height="138" rx="10" fill="#fff0d7" stroke="#19324a" stroke-width="2"/>
+<text x="227" y="426.5" font-size="21" font-weight="400" text-anchor="middle">domain.js</text>
+<text x="227" y="452.1" font-size="21" font-weight="400" text-anchor="middle">Доступность номеров,</text>
+<text x="227" y="477.8" font-size="21" font-weight="400" text-anchor="middle">тарифы и скидки</text>
+<rect x="521.0" y="376.0" width="444" height="138" rx="10" fill="#e8f1fb" stroke="#19324a" stroke-width="2"/>
+<text x="743" y="426.5" font-size="21" font-weight="400" text-anchor="middle">storage/repository.js</text>
+<text x="743" y="452.1" font-size="21" font-weight="400" text-anchor="middle">Асинхронный CRUD, проверка</text>
+<text x="743" y="477.8" font-size="21" font-weight="400" text-anchor="middle">целостности и обмен JSON</text>
+<polyline points="227.33,300.87 227.0,376.0" fill="none" stroke="#19324a" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="743.17,301.0 743.0,376.0" fill="none" stroke="#19324a" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="521.0,445.0 420.0,445.0" fill="none" stroke="#19324a" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="23.0" y="656.0" width="300" height="126" rx="10" fill="#f1f5f8" stroke="#19324a" stroke-width="2"/>
+<text x="173" y="700.5" font-size="21" font-weight="400" text-anchor="middle">seed.json</text>
+<text x="173" y="726.1" font-size="21" font-weight="400" text-anchor="middle">Начальные данные</text>
+<text x="173" y="751.8" font-size="21" font-weight="400" text-anchor="middle">и сброс</text>
+<rect x="361.0" y="656.0" width="278" height="126" rx="10" fill="#f1f5f8" stroke="#19324a" stroke-width="2"/>
+<text x="500" y="700.5" font-size="21" font-weight="400" text-anchor="middle">localStorage</text>
+<text x="500" y="726.1" font-size="21" font-weight="400" text-anchor="middle">Версия схемы</text>
+<text x="500" y="751.8" font-size="21" font-weight="400" text-anchor="middle">и записи</text>
+<rect x="688.5" y="656.0" width="283" height="126" rx="10" fill="#f1f5f8" stroke="#19324a" stroke-width="2"/>
+<text x="830" y="700.5" font-size="21" font-weight="400" text-anchor="middle">Файл JSON</text>
+<text x="830" y="726.1" font-size="21" font-weight="400" text-anchor="middle">Импорт и экспорт</text>
+<text x="830" y="751.8" font-size="21" font-weight="400" text-anchor="middle">резервной копии</text>
+<polyline points="173.0,656.0 173,566 574,566 574.28,514.0" fill="none" stroke="#19324a" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="676.4,514.0 676,598 472,598 472.2,656.0" fill="none" stroke="#19324a" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="561.16,656.0 561,630 725,630 725.24,514.0" fill="none" stroke="#19324a" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="796.28,514.0 770.57,656.0" fill="none" stroke="#19324a" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="900.75,656.0 902.84,514.0" fill="none" stroke="#19324a" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="500" y="845.1" font-size="21" font-weight="400" text-anchor="middle">Событие storage сообщает другим вкладкам об изменениях данных.</text>
+</svg>
