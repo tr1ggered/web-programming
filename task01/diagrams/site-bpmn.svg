@@ -1,91 +1,140 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="970" viewBox="0 0 1200 970">
-<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="#334155"/></marker><marker id="open-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10" fill="none" stroke="#334155" stroke-width="1.5"/></marker></defs>
-<rect width="1200" height="970" fill="white"/>
-<rect x="25" y="260" width="1150" height="480" fill="#f8fafc" stroke="#64748b" stroke-width="2"/>
-<polyline points="101,383 155,383" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
-<polyline points="420,390 470,390" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
-<polyline points="675,390 745,390" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
-<polyline points="795,390 1000,390" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
-<polyline points="770,415 770,560" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
-<polyline points="885,608 1000,608" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
-<polyline points="240,340 240,140 340,140" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#open-arrow)"/>
-<circle cx="240" cy="340" r="4" fill="white" stroke="#334155"/>
-<polyline points="550,190 550,225 350,225 350,340" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#open-arrow)"/>
-<circle cx="550" cy="190" r="4" fill="white" stroke="#334155"/>
-<polyline points="780,655 780,820" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#open-arrow)"/>
-<circle cx="780" cy="655" r="4" fill="white" stroke="#334155"/>
-<rect x="340" y="90" width="440" height="100" rx="0" fill="white" stroke="#334155" stroke-width="2"/>
-<text text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#0f172a">
-<tspan x="560.0" y="129.46" dominant-baseline="middle">Веб-сервер</tspan>
-<tspan x="560.0" y="150.54000000000002" dominant-baseline="middle">HTTP: HTML и изображение</tspan>
-</text>
-<ellipse cx="83.0" cy="383.0" rx="18.0" ry="18.0" fill="white" stroke="#334155" stroke-width="2"/>
-<rect x="155" y="340" width="265" height="100" rx="12" fill="#eff6ff" stroke="#334155" stroke-width="2"/>
-<text text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#0f172a">
-<tspan x="287.5" y="379.46" dominant-baseline="middle">Загрузить HTML и фото</tspan>
-<tspan x="287.5" y="400.53999999999996" dominant-baseline="middle">по HTTP</tspan>
-</text>
-<rect x="279.5" y="420" width="16" height="16" fill="white" stroke="#334155"/>
-<text text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#0f172a">
-<tspan x="287.5" y="428.0" dominant-baseline="middle">+</tspan>
-</text>
-<rect x="470" y="350" width="205" height="80" rx="12" fill="#eff6ff" stroke="#334155" stroke-width="2"/>
-<text text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#0f172a">
-<tspan x="572.5" y="379.46" dominant-baseline="middle">Отобразить</tspan>
-<tspan x="572.5" y="400.53999999999996" dominant-baseline="middle">страницу</tspan>
-</text>
-<polygon points="770.0,365 795,390.0 770.0,415 745,390.0" fill="white" stroke="#334155" stroke-width="2"/>
-<text text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#0f172a">
-<tspan x="770.0" y="390.0" dominant-baseline="middle">×</tspan>
-</text>
-<ellipse cx="1018.0" cy="390.0" rx="18.0" ry="18.0" fill="white" stroke="#334155" stroke-width="4"/>
-<rect x="675" y="560" width="210" height="95" rx="12" fill="#eff6ff" stroke="#334155" stroke-width="2"/>
-<text text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#0f172a">
-<tspan x="780.0" y="596.96" dominant-baseline="middle">Открыть ссылку</tspan>
-<tspan x="780.0" y="618.0400000000001" dominant-baseline="middle">mailto</tspan>
-</text>
-<ellipse cx="1018.0" cy="608.0" rx="18.0" ry="18.0" fill="white" stroke="#334155" stroke-width="4"/>
-<rect x="620" y="820" width="420" height="95" rx="0" fill="white" stroke="#334155" stroke-width="2"/>
-<text text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#0f172a">
-<tspan x="830.0" y="856.96" dominant-baseline="middle">Почтовый обработчик</tspan>
-<tspan x="830.0" y="878.0400000000001" dominant-baseline="middle">Создаёт черновик письма</tspan>
-</text>
-<text text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="23" fill="#0f172a">
-<tspan x="600.0" y="30.0" dominant-baseline="middle">BPMN — открытие сайта и почтовой ссылки</tspan>
-</text>
-<text text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#0f172a">
-<tspan x="600.0" y="63.0" dominant-baseline="middle">Обмен с внешними участниками показан пунктирными потоками сообщений.</tspan>
-</text>
-<text text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#0f172a">
-<tspan x="955" y="289.0" dominant-baseline="middle">Пользователь и браузер</tspan>
-</text>
-<text text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#0f172a">
-<tspan x="82" y="435.0" dominant-baseline="middle">Открыть URL</tspan>
-</text>
-<text text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#0f172a">
-<tspan x="770" y="322.0" dominant-baseline="middle">Написать автору?</tspan>
-</text>
-<text text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#0f172a">
-<tspan x="1018" y="427.46" dominant-baseline="middle">Просмотр</tspan>
-<tspan x="1018" y="448.53999999999996" dominant-baseline="middle">завершён</tspan>
-</text>
-<text text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#0f172a">
-<tspan x="1020" y="654.46" dominant-baseline="middle">Переход к почтовому</tspan>
-<tspan x="1020" y="675.5400000000001" dominant-baseline="middle">обработчику</tspan>
-</text>
-<text text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#0f172a">
-<tspan x="890" y="363.0" dominant-baseline="middle">Нет</tspan>
-</text>
-<text text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#0f172a">
-<tspan x="805" y="485.0" dominant-baseline="middle">Да</tspan>
-</text>
-<text text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#0f172a">
-<tspan x="220" y="225.0" dominant-baseline="middle">HTTP GET</tspan>
-</text>
-<text text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#0f172a">
-<tspan x="460" y="247.0" dominant-baseline="middle">Ответы HTTP</tspan>
-</text>
-<text text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#0f172a">
-<tspan x="900" y="780.0" dominant-baseline="middle">URI mailto</tspan>
-</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="1170" viewBox="0 0 1100 1170" font-family="DejaVu Sans" fill="#172438">
+<defs>
+<marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="11" refX="9" refY="5" orient="auto" viewBox="0 0 10 10">
+<path d="M 0 0 L 9 5 L 0 10 Z" fill="#172438"/></marker>
+<marker id="open-arrow" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="14" refX="10" refY="6" orient="auto" viewBox="0 0 12 12">
+<path d="M 1 1 L 10 6 L 1 11" fill="none" stroke="#172438" stroke-width="1.7"/></marker>
+<marker id="circle" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="6" refY="6" orient="auto" viewBox="0 0 12 12">
+<circle cx="6" cy="6" r="4.3" fill="white" stroke="#172438" stroke-width="1.6"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="white"/>
+<rect x="10" y="10" width="295" height="1150" stroke="#172438" stroke-width="2" fill="white"/><rect x="10" y="10" width="295" height="50" stroke="#172438" stroke-width="2" fill="#edf1f6"/>
+<text x="157.5" y="42.5" font-size="22" font-weight="700" text-anchor="middle">Пользователь</text>
+<rect x="407" y="10" width="310" height="1150" stroke="#172438" stroke-width="2" fill="white"/><rect x="407" y="10" width="310" height="50" stroke="#172438" stroke-width="2" fill="#edf1f6"/>
+<text x="562.0" y="42.5" font-size="22" font-weight="700" text-anchor="middle">Браузер</text>
+<rect x="840" y="145" width="250" height="515" stroke="#172438" stroke-width="2" fill="white"/><rect x="840" y="145" width="250" height="50" stroke="#172438" stroke-width="2" fill="#edf1f6"/>
+<text x="965.0" y="177.5" font-size="22" font-weight="700" text-anchor="middle">Веб-сервер</text>
+<rect x="804" y="786" width="286" height="374" stroke="#172438" stroke-width="2" fill="white"/><rect x="804" y="786" width="286" height="50" stroke="#172438" stroke-width="2" fill="#edf1f6"/>
+<text x="947.0" y="817.8" font-size="20" font-weight="700" text-anchor="middle">Почтовый обработчик</text>
+<circle cx="158" cy="100" r="18" fill="white" stroke="#172438" stroke-width="2"/>
+<rect x="39.0" y="142.0" width="238" height="64" rx="10" stroke="#172438" stroke-width="2" fill="#e9f4ed"/>
+<text x="158" y="168.9" font-size="21" font-weight="400" text-anchor="middle">Ввести адрес</text>
+<text x="158" y="193.4" font-size="21" font-weight="400" text-anchor="middle">и нажать Enter</text>
+<circle cx="158" cy="615" r="22" fill="white" stroke="#172438" stroke-width="2"/>
+<circle cx="158" cy="615" r="18" fill="white" stroke="#172438" stroke-width="1.5"/>
+<path d="M146 607h24v16h-24z M146 607l12 9 12 -9" stroke="#172438" stroke-width="1.6" fill="none"/>
+<rect x="38.0" y="662.0" width="240" height="64" rx="10" stroke="#172438" stroke-width="2" fill="#e9f4ed"/>
+<text x="158" y="688.9" font-size="21" font-weight="400" text-anchor="middle">Просмотреть</text>
+<text x="158" y="713.4" font-size="21" font-weight="400" text-anchor="middle">визитку</text>
+<path d="M128 799l30 -30 30 30 -30 30z" fill="#fff4d8" stroke="#172438" stroke-width="2"/>
+<text x="158" y="810.6" font-size="34" font-weight="700" text-anchor="middle">×</text>
+<text x="233" y="749.3" font-size="19" font-weight="400" text-anchor="middle">Написать</text>
+<text x="233" y="771.6" font-size="19" font-weight="400" text-anchor="middle">автору?</text>
+<text x="80" y="786.8" font-size="20" font-weight="400" text-anchor="middle">Да</text>
+<text x="216" y="844.8" font-size="20" font-weight="400" text-anchor="middle">Нет</text>
+<rect x="74.0" y="857.0" width="210" height="60" rx="10" stroke="#172438" stroke-width="2" fill="#e9f4ed"/>
+<text x="179" y="881.9" font-size="21" font-weight="400" text-anchor="middle">Закрыть</text>
+<text x="179" y="906.4" font-size="21" font-weight="400" text-anchor="middle">вкладку</text>
+<circle cx="179" cy="950" r="18" fill="white" stroke="#172438" stroke-width="4.2"/>
+<rect x="68.0" y="976.0" width="222" height="62" rx="10" stroke="#172438" stroke-width="2" fill="#e9f4ed"/>
+<text x="179" y="1001.9" font-size="21" font-weight="400" text-anchor="middle">Нажать ссылку</text>
+<text x="179" y="1026.4" font-size="21" font-weight="400" text-anchor="middle">mailto:</text>
+<circle cx="179" cy="1092" r="18" fill="white" stroke="#172438" stroke-width="4.2"/>
+<polyline points="158.0,118 158.0,142.0" fill="none" stroke="#172438" stroke-width="2.2" marker-end="url(#arrow)"/>
+<polyline points="158.0,206.0 158.0,593" fill="none" stroke="#172438" stroke-width="2.2" marker-end="url(#arrow)"/>
+<polyline points="158.0,637 158.0,662.0" fill="none" stroke="#172438" stroke-width="2.2" marker-end="url(#arrow)"/>
+<polyline points="158.0,726.0 158.0,769" fill="none" stroke="#172438" stroke-width="2.2" marker-end="url(#arrow)"/>
+<polyline points="158.0,829 158,839 179,839 179.0,857.0" fill="none" stroke="#172438" stroke-width="2.2" marker-end="url(#arrow)"/>
+<polyline points="128,799.0 36,799 36,1007 68.0,1007.0" fill="none" stroke="#172438" stroke-width="2.2" marker-end="url(#arrow)"/>
+<polyline points="179.0,917.0 179.0,932" fill="none" stroke="#172438" stroke-width="2.2" marker-end="url(#arrow)"/>
+<polyline points="179.0,1038.0 179.0,1074" fill="none" stroke="#172438" stroke-width="2.2" marker-end="url(#arrow)"/>
+<circle cx="562" cy="174" r="22" fill="white" stroke="#172438" stroke-width="2"/>
+<path d="M550 166h24v16h-24z M550 166l12 9 12 -9" stroke="#172438" stroke-width="1.6" fill="none"/>
+<rect x="442.0" y="223.0" width="240" height="54" rx="10" stroke="#172438" stroke-width="2" fill="#e9f1fb"/>
+<text x="562" y="257.1" font-size="21" font-weight="400" text-anchor="middle">Запросить HTML</text>
+<circle cx="562" cy="328" r="22" fill="white" stroke="#172438" stroke-width="2"/>
+<circle cx="562" cy="328" r="18" fill="white" stroke="#172438" stroke-width="1.5"/>
+<path d="M550 320h24v16h-24z M550 320l12 9 12 -9" stroke="#172438" stroke-width="1.6" fill="none"/>
+<rect x="430.0" y="370.0" width="264" height="64" rx="10" stroke="#172438" stroke-width="2" fill="#e9f1fb"/>
+<text x="562" y="396.9" font-size="21" font-weight="400" text-anchor="middle">Найти адрес фото</text>
+<text x="562" y="421.4" font-size="21" font-weight="400" text-anchor="middle">в разметке HTML</text>
+<rect x="442.0" y="450.0" width="240" height="50" rx="10" stroke="#172438" stroke-width="2" fill="#e9f1fb"/>
+<text x="562" y="482.1" font-size="21" font-weight="400" text-anchor="middle">Запросить фото</text>
+<circle cx="562" cy="540" r="22" fill="white" stroke="#172438" stroke-width="2"/>
+<circle cx="562" cy="540" r="18" fill="white" stroke="#172438" stroke-width="1.5"/>
+<path d="M550 532h24v16h-24z M550 532l12 9 12 -9" stroke="#172438" stroke-width="1.6" fill="none"/>
+<rect x="438.0" y="584.0" width="248" height="62" rx="10" stroke="#172438" stroke-width="2" fill="#e9f1fb"/>
+<text x="562" y="609.9" font-size="21" font-weight="400" text-anchor="middle">Показать визитку</text>
+<text x="562" y="634.4" font-size="21" font-weight="400" text-anchor="middle">с фотографией</text>
+<path d="M532 799l30 -30 30 30 -30 30z" fill="#fff4d8" stroke="#172438" stroke-width="2"/>
+<circle cx="562" cy="799" r="17" fill="white" stroke="#172438" stroke-width="1.7"/>
+<circle cx="562" cy="799" r="14" fill="white" stroke="#172438" stroke-width="1.3"/>
+<polyline points="562.0,789.0 571.51,795.91 567.88,807.09 556.12,807.09 552.49,795.91 562.0,789.0" stroke="#172438" fill="none" stroke-width="1.6"/>
+<text x="638" y="717.3" font-size="19" font-weight="400" text-anchor="middle">Ожидание</text>
+<text x="638" y="739.6" font-size="19" font-weight="400" text-anchor="middle">команды</text>
+<circle cx="475" cy="887" r="22" fill="white" stroke="#172438" stroke-width="2"/>
+<circle cx="475" cy="887" r="18" fill="white" stroke="#172438" stroke-width="1.5"/>
+<path d="M463 879h24v16h-24z M463 879l12 9 12 -9" stroke="#172438" stroke-width="1.6" fill="none"/>
+<circle cx="475" cy="950" r="18" fill="white" stroke="#172438" stroke-width="4.2"/>
+<text x="565" y="893.5" font-size="19" font-weight="400" text-anchor="middle">Закрытие</text>
+<circle cx="650" cy="1007" r="22" fill="white" stroke="#172438" stroke-width="2"/>
+<circle cx="650" cy="1007" r="18" fill="white" stroke="#172438" stroke-width="1.5"/>
+<path d="M638 999h24v16h-24z M638 999l12 9 12 -9" stroke="#172438" stroke-width="1.6" fill="none"/>
+<text x="537" y="993.5" font-size="19" font-weight="400" text-anchor="middle">Ссылка выбрана</text>
+<rect x="441.0" y="1045.0" width="242" height="48" rx="10" stroke="#172438" stroke-width="2" fill="#e9f1fb"/>
+<text x="562" y="1076.1" font-size="21" font-weight="400" text-anchor="middle">Передать URI</text>
+<circle cx="562" cy="1129" r="18" fill="white" stroke="#172438" stroke-width="4.2"/>
+<polyline points="562.0,196 562.0,223.0" fill="none" stroke="#172438" stroke-width="2.2" marker-end="url(#arrow)"/>
+<polyline points="562.0,277.0 562.0,306" fill="none" stroke="#172438" stroke-width="2.2" marker-end="url(#arrow)"/>
+<polyline points="562.0,350 562.0,370.0" fill="none" stroke="#172438" stroke-width="2.2" marker-end="url(#arrow)"/>
+<polyline points="562.0,434.0 562.0,450.0" fill="none" stroke="#172438" stroke-width="2.2" marker-end="url(#arrow)"/>
+<polyline points="562.0,500.0 562.0,518" fill="none" stroke="#172438" stroke-width="2.2" marker-end="url(#arrow)"/>
+<polyline points="562.0,562 562.0,584.0" fill="none" stroke="#172438" stroke-width="2.2" marker-end="url(#arrow)"/>
+<polyline points="562.0,646.0 562.0,769" fill="none" stroke="#172438" stroke-width="2.2" marker-end="url(#arrow)"/>
+<polyline points="532,799.0 475,799 475.0,865" fill="none" stroke="#172438" stroke-width="2.2" marker-end="url(#arrow)"/>
+<polyline points="592,799.0 650,799 650.0,985" fill="none" stroke="#172438" stroke-width="2.2" marker-end="url(#arrow)"/>
+<polyline points="475.0,909 475.0,932" fill="none" stroke="#172438" stroke-width="2.2" marker-end="url(#arrow)"/>
+<polyline points="650.0,1029 650,1037 562,1037 562.0,1045.0" fill="none" stroke="#172438" stroke-width="2.2" marker-end="url(#arrow)"/>
+<polyline points="562.0,1093.0 562.0,1111" fill="none" stroke="#172438" stroke-width="2.2" marker-end="url(#arrow)"/>
+<circle cx="965" cy="250" r="22" fill="white" stroke="#172438" stroke-width="2"/>
+<path d="M953 242h24v16h-24z M953 242l12 9 12 -9" stroke="#172438" stroke-width="1.6" fill="none"/>
+<rect x="856.0" y="299.0" width="218" height="58" rx="10" stroke="#172438" stroke-width="2" fill="#f1effb"/>
+<text x="965" y="322.9" font-size="21" font-weight="400" text-anchor="middle">Вернуть HTML</text>
+<text x="965" y="347.4" font-size="21" font-weight="400" text-anchor="middle">страницы</text>
+<circle cx="965" cy="400" r="18" fill="white" stroke="#172438" stroke-width="4.2"/>
+<polyline points="965.0,272 965.0,299.0" fill="none" stroke="#172438" stroke-width="2.2" marker-end="url(#arrow)"/>
+<polyline points="965.0,357.0 965.0,382" fill="none" stroke="#172438" stroke-width="2.2" marker-end="url(#arrow)"/>
+<polyline points="682.0,250.0 943,250.0" fill="none" stroke="#172438" stroke-width="2.2" marker-start="url(#circle)" marker-end="url(#open-arrow)" stroke-dasharray="8 6"/>
+<text x="778" y="237.5" font-size="19" font-weight="400" text-anchor="middle">HTTP GET</text>
+<polyline points="856.0,328.0 584,328.0" fill="none" stroke="#172438" stroke-width="2.2" marker-start="url(#circle)" marker-end="url(#open-arrow)" stroke-dasharray="8 6"/>
+<text x="778" y="315.5" font-size="19" font-weight="400" text-anchor="middle">HTTP 200</text>
+<circle cx="965" cy="475" r="22" fill="white" stroke="#172438" stroke-width="2"/>
+<path d="M953 467h24v16h-24z M953 467l12 9 12 -9" stroke="#172438" stroke-width="1.6" fill="none"/>
+<rect x="856.0" y="511.0" width="218" height="58" rx="10" stroke="#172438" stroke-width="2" fill="#f1effb"/>
+<text x="965" y="534.9" font-size="21" font-weight="400" text-anchor="middle">Вернуть файл</text>
+<text x="965" y="559.4" font-size="21" font-weight="400" text-anchor="middle">фотографии</text>
+<circle cx="965" cy="615" r="18" fill="white" stroke="#172438" stroke-width="4.2"/>
+<polyline points="965.0,497 965.0,511.0" fill="none" stroke="#172438" stroke-width="2.2" marker-end="url(#arrow)"/>
+<polyline points="965.0,569.0 965.0,597" fill="none" stroke="#172438" stroke-width="2.2" marker-end="url(#arrow)"/>
+<polyline points="682.0,475.0 943,475.0" fill="none" stroke="#172438" stroke-width="2.2" marker-start="url(#circle)" marker-end="url(#open-arrow)" stroke-dasharray="8 6"/>
+<text x="778" y="462.5" font-size="19" font-weight="400" text-anchor="middle">HTTP GET</text>
+<polyline points="856.0,540.0 584,540.0" fill="none" stroke="#172438" stroke-width="2.2" marker-start="url(#circle)" marker-end="url(#open-arrow)" stroke-dasharray="8 6"/>
+<text x="778" y="527.5" font-size="19" font-weight="400" text-anchor="middle">HTTP 200</text>
+<circle cx="955" cy="902" r="22" fill="white" stroke="#172438" stroke-width="2"/>
+<path d="M943 894h24v16h-24z M943 894l12 9 12 -9" stroke="#172438" stroke-width="1.6" fill="none"/>
+<rect x="838.0" y="972.0" width="234" height="80" rx="10" stroke="#172438" stroke-width="2" fill="#f1effb"/>
+<text x="955" y="994.6" font-size="21" font-weight="400" text-anchor="middle">Открыть черновик</text>
+<text x="955" y="1019.1" font-size="21" font-weight="400" text-anchor="middle">с адресом</text>
+<text x="955" y="1043.7" font-size="21" font-weight="400" text-anchor="middle">получателя</text>
+<circle cx="955" cy="1120" r="18" fill="white" stroke="#172438" stroke-width="4.2"/>
+<polyline points="955.0,924 955.0,972.0" fill="none" stroke="#172438" stroke-width="2.2" marker-end="url(#arrow)"/>
+<polyline points="955.0,1052.0 955.0,1102" fill="none" stroke="#172438" stroke-width="2.2" marker-end="url(#arrow)"/>
+<polyline points="277.0,174.0 540,174.0" fill="none" stroke="#172438" stroke-width="2.2" marker-start="url(#circle)" marker-end="url(#open-arrow)" stroke-dasharray="8 6"/>
+<text x="356" y="161.5" font-size="19" font-weight="400" text-anchor="middle">URL</text>
+<polyline points="438.0,615.0 180,615.0" fill="none" stroke="#172438" stroke-width="2.2" marker-start="url(#circle)" marker-end="url(#open-arrow)" stroke-dasharray="8 6"/>
+<text x="356" y="602.5" font-size="19" font-weight="400" text-anchor="middle">Страница</text>
+<polyline points="284.0,887.0 453,887.0" fill="none" stroke="#172438" stroke-width="2.2" marker-start="url(#circle)" marker-end="url(#open-arrow)" stroke-dasharray="8 6"/>
+<polyline points="290.0,1007.0 628,1007.0" fill="none" stroke="#172438" stroke-width="2.2" marker-start="url(#circle)" marker-end="url(#open-arrow)" stroke-dasharray="8 6"/>
+<polyline points="683.0,1069.0 763,1069 763,902 933,902.0" fill="none" stroke="#172438" stroke-width="2.2" marker-start="url(#circle)" marker-end="url(#open-arrow)" stroke-dasharray="8 6"/>
+<text x="866" y="888.5" font-size="19" font-weight="400" text-anchor="middle">mailto:</text>
 </svg>

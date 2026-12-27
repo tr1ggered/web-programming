@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Жизненный цикл компонента · Практикум Vue</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="bar">
+      <strong class="brand">Практикум Vue</strong>
+      <nav aria-label="Задачи">
+        <a href="index-hooks_Tumasyan_T_A.html" aria-current="page">4.1 Хуки</a>
+        <a href="index-v-for_Tumasyan_T_A.html">4.2 Списки</a>
+        <a href="index-watches_Tumasyan_T_A.html">4.3 Наблюдатели</a>
+      </nav>
+    </div>
+  </header>
+  <main id="app" v-cloak>
+    <p class="label">Вариант 7 / KeepAlive</p>
+    <h1>Жизненный цикл компонента</h1>
+    <p>Увеличьте счётчик, скройте его и верните. Сравните результат с повторным созданием.</p>
+
+    <div class="columns">
+      <section>
+        <div class="row">
+          <h2>Счётчик</h2>
+          <span class="status" :class="{ idle: !visible || !running }">
+            {{ !running ? 'Размонтирован' : visible ? 'Активен' : 'В кэше' }}
+          </span>
+        </div>
+        <keep-alive v-if="running">
+          <counter v-if="visible" @hook="record"></counter>
+        </keep-alive>
+        <div class="placeholder" v-if="!running || !visible">
+          <strong>{{ running ? 'Счётчик скрыт' : 'Кэш очищен' }}</strong>
+          <p>{{ running ? 'KeepAlive сохраняет экземпляр и его значение.' : 'Новый счётчик начнёт с нуля.' }}</p>
+        </div>
+        <div class="controls">
+          <button :disabled="!running" @click="toggle">{{ visible ? 'Скрыть' : 'Вернуть' }}</button>
+          <button @click="switchMount">{{ running ? 'Размонтировать' : 'Создать' }}</button>
+        </div>
+      </section>
+      <section class="journal">
+        <div class="row">
+          <h2>Журнал хуков</h2>
+          <button class="link" @click="events = []" :disabled="!events.length">Очистить журнал</button>
+        </div>
+        <ol v-if="events.length" reversed>
+          <li v-for="(name, index) in events" :key="events.length - index">
+            <small>{{ events.length - index }}</small>
+            <code>{{ name }}</code>
+            <span>{{ descriptions[name] }}</span>
+          </li>
+        </ol>
+        <p v-else>Здесь появятся следующие вызовы хуков.</p>
+      </section>
+    </div>
+  </main>
+
+  <template id="counter">
+    <div class="counter">
+      <output>{{ count }}</output>
+      <button class="primary" @click="count++" aria-label="Увеличить на один">+1</button>
+    </div>
+  </template>
+  <script src="vendor/vue.global.prod.js"></script>
+  <script>
+    const Counter = {
+      template: '#counter',
+      emits: ['hook'],
+      data() {
+        return { count: 0 };
+      },
+      beforeCreate() { this.$emit('hook', 'beforeCreate'); },
+      created() { this.$emit('hook', 'created'); },
+      beforeMount() { this.$emit('hook', 'beforeMount'); },
+      mounted() { this.$emit('hook', 'mounted'); },
+      activated() { this.$emit('hook', 'activated'); },
+      deactivated() { this.$emit('hook', 'deactivated'); },
+      beforeUpdate() { this.$emit('hook', 'beforeUpdate'); },
+      updated() { this.$emit('hook', 'updated'); },
+      beforeUnmount() { this.$emit('hook', 'beforeUnmount'); },
+      unmounted() { this.$emit('hook', 'unmounted'); }
+    };
+
+    Vue.createApp({
+      components: { Counter },
+      data() {
+        return {
+          running: true,
+          visible: true,
+          events: [],
+          descriptions: {
+            beforeCreate: 'До создания',
+            created: 'Создан',
+            beforeMount: 'До монтажа',
+            mounted: 'Смонтирован',
+            activated: 'Активирован',
+            deactivated: 'Деактивирован',
+            beforeUpdate: 'До обновления',
+            updated: 'Обновлён',
+            beforeUnmount: 'До размонтирования',
+            unmounted: 'Размонтирован'
+          }
+        };
+      },
+      methods: {
+        record(name) {
+          this.events.unshift(name);
+        },
+        toggle() {
+          this.visible = !this.visible;
+        },
+        switchMount() {
+          this.running = !this.running;
+          this.visible = true;
+        }
+      }
+    }).mount('#app');
+  </script>
+</body>
+</html>

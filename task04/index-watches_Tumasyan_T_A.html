@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Чат с ботом · Практикум Vue</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="bar">
+      <strong class="brand">Практикум Vue</strong>
+      <nav aria-label="Задачи">
+        <a href="index-hooks_Tumasyan_T_A.html">4.1 Хуки</a>
+        <a href="index-v-for_Tumasyan_T_A.html">4.2 Списки</a>
+        <a href="index-watches_Tumasyan_T_A.html" aria-current="page">4.3 Наблюдатели</a>
+      </nav>
+    </div>
+  </header>
+  <main id="app" class="chat" v-cloak>
+    <p class="label">Вариант 7 / watch</p>
+    <div class="row">
+      <h1>Чат с ботом</h1>
+      <button @click="open = !open">{{ open ? 'Закрыть чат' : 'Открыть чат' }}</button>
+    </div>
+    <p>Ответ через 1,5 с после последней фразы. При закрытии чата история удаляется.</p>
+    <chat-window v-if="open"></chat-window>
+    <section v-else class="placeholder">Чат закрыт. Откройте его, чтобы начать новую беседу.</section>
+  </main>
+
+  <template id="chat-window">
+    <section>
+      <div class="feed" ref="feed" role="log" aria-label="Переписка">
+        <p v-for="(message, index) in messages" :key="index" :class="message.author">
+          <strong>{{ message.author === 'bot' ? 'Бот' : 'Вы' }}</strong>
+          {{ message.text }}
+        </p>
+        <p v-if="typing" class="typing">Бот печатает…</p>
+      </div>
+      <form @submit.prevent="send">
+        <input v-model="draft" aria-label="Сообщение" autocomplete="off"
+               placeholder="Сообщение (Enter)">
+        <button class="primary" :disabled="!draft.trim()">Отправить</button>
+      </form>
+    </section>
+  </template>
+  <script src="vendor/vue.global.prod.js"></script>
+  <script>
+    const ChatWindow = {
+      template: '#chat-window',
+      data() {
+        return {
+          messages: [{ author: 'bot', text: 'Привет! Я эхо-бот. Повторю вашу последнюю фразу.' }],
+          draft: '',
+          timer: null,
+          typing: false
+        };
+      },
+      watch: {
+        'messages.length'() {
+          this.$nextTick(() => {
+            const feed = this.$refs.feed;
+            if (feed) feed.scrollTop = feed.scrollHeight;
+          });
+        }
+      },
+      methods: {
+        send() {
+          const text = this.draft.trim();
+          if (!text) return;
+          this.cancelReply();
+          this.messages.push({ author: 'user', text });
+          this.draft = '';
+          this.typing = true;
+          this.timer = setTimeout(this.reply, 1500);
+        },
+        reply() {
+          const last = this.messages[this.messages.length - 1];
+          this.messages.push({ author: 'bot', text: 'Вы написали «' + last.text + '»' });
+          this.typing = false;
+          this.timer = null;
+        },
+        cancelReply() {
+          clearTimeout(this.timer);
+          this.timer = null;
+          this.typing = false;
+        }
+      },
+      beforeUnmount() {
+        this.cancelReply();
+      }
+    };
+    Vue.createApp({
+      components: { ChatWindow },
+      data() {
+        return { open: true };
+      }
+    }).mount('#app');
+  </script>
+</body>
+</html>
