@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="1200" viewBox="0 0 1040 1200">
+  <title>Vue 3 · Жизненный цикл</title>
+  <rect width="1040" height="1200" fill="#FFFFFF" />
+  <rect x="301.0" y="9.0" width="360" height="68" rx="12" fill="#EAF3FF" stroke="#235B9C" stroke-width="2.3" />
+  <text x="481" y="37.87" fill="#235B9C" font-family="Liberation Sans, Arial, sans-serif" font-size="23" font-weight="700" text-anchor="middle">Vue начинает отрисовку</text>
+  <text x="481" y="63.87" fill="#235B9C" font-family="Liberation Sans, Arial, sans-serif" font-size="23" font-weight="700" text-anchor="middle">компонента</text>
+  <polyline points="481.00,77.00 481.00,223.00" stroke="#172B42" stroke-width="2.5" fill="none" />
+  <polygon points="475.30,220.00 481,232 486.70,220.00" stroke="#172B42" fill="#172B42" stroke-width="1" />
+  <rect x="16.0" y="88.0" width="226" height="56" rx="12" fill="#FFFFFF" stroke="#235B9C" stroke-width="2.3" />
+  <text x="129" y="123.87" fill="#235B9C" font-family="Liberation Sans, Arial, sans-serif" font-size="23" font-weight="700" text-anchor="middle">setup()</text>
+  <polyline points="481.00,116.00 251.00,116.00" stroke="#235B9C" stroke-width="2.5" fill="none" stroke-dasharray="10 7" />
+  <polygon points="254.00,110.30 242,116 254.00,121.70" stroke="#235B9C" fill="#235B9C" stroke-width="1" />
+  <text x="360" y="103.5" fill="#235B9C" font-family="Liberation Sans, Arial, sans-serif" font-size="19" font-weight="400" text-anchor="middle">Composition API</text>
+  <rect x="16.0" y="160.0" width="226" height="56" rx="12" fill="#FFFFFF" stroke="#A33647" stroke-width="2.3" />
+  <text x="129" y="195.87" fill="#A33647" font-family="Liberation Sans, Arial, sans-serif" font-size="23" font-weight="700" text-anchor="middle">beforeCreate</text>
+  <polyline points="481.00,188.00 251.00,188.00" stroke="#A33647" stroke-width="2.5" fill="none" stroke-dasharray="10 7" />
+  <polygon points="254.00,182.30 242,188 254.00,193.70" stroke="#A33647" fill="#A33647" stroke-width="1" />
+  <rect x="309.0" y="232.0" width="344" height="64" rx="12" fill="#E6F5EE" stroke="#146C59" stroke-width="2.3" />
+  <text x="481" y="258.87" fill="#146C59" font-family="Liberation Sans, Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle">Инициализация</text>
+  <text x="481" y="284.87" fill="#146C59" font-family="Liberation Sans, Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle">параметров Options API</text>
+  <polyline points="481.00,296.00 481.00,368.00" stroke="#172B42" stroke-width="2.5" fill="none" />
+  <polygon points="475.30,365.00 481,377 486.70,365.00" stroke="#172B42" fill="#172B42" stroke-width="1" />
+  <rect x="16.0" y="304.0" width="226" height="56" rx="12" fill="#FFFFFF" stroke="#A33647" stroke-width="2.3" />
+  <text x="129" y="339.87" fill="#A33647" font-family="Liberation Sans, Arial, sans-serif" font-size="23" font-weight="700" text-anchor="middle">created</text>
+  <polyline points="481.00,332.00 251.00,332.00" stroke="#A33647" stroke-width="2.5" fill="none" stroke-dasharray="10 7" />
+  <polygon points="254.00,326.30 242,332 254.00,337.70" stroke="#A33647" fill="#A33647" stroke-width="1" />
+  <polygon points="288.0,445 481,377.0 674.0,445 481,513.0" fill="#F3EFFC" stroke="#64438F" stroke-width="2.3" />
+  <text x="481" y="440.02" fill="#64438F" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="middle">Шаблон уже</text>
+  <text x="481" y="465.02" fill="#64438F" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="middle">скомпилирован?</text>
+  <polyline points="674.00,445.00 851.00,445.00 851.00,483.00" stroke="#172B42" stroke-width="2.5" fill="none" />
+  <polygon points="845.30,480.00 851,492 856.70,480.00" stroke="#172B42" fill="#172B42" stroke-width="1" />
+  <text x="750" y="432.52" fill="#64438F" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="middle">Нет</text>
+  <rect x="687.0" y="492.0" width="328" height="80" rx="12" fill="#E6F5EE" stroke="#146C59" stroke-width="2.3" />
+  <text x="851" y="526.87" fill="#146C59" font-family="Liberation Sans, Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle">Компиляция шаблона</text>
+  <text x="851" y="552.87" fill="#146C59" font-family="Liberation Sans, Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle">в браузере</text>
+  <polyline points="851.00,572.00 851.00,595.00 490.00,595.00" stroke="#172B42" stroke-width="2.5" fill="none" />
+  <polygon points="493.00,589.30 481,595 493.00,600.70" stroke="#172B42" fill="#172B42" stroke-width="1" />
+  <polyline points="481.00,513.00 481.00,667.00" stroke="#172B42" stroke-width="2.5" fill="none" />
+  <polygon points="475.30,664.00 481,676 486.70,664.00" stroke="#172B42" fill="#172B42" stroke-width="1" />
+  <text x="442" y="558.52" fill="#64438F" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="middle">Да</text>
+  <rect x="16.0" y="606.0" width="226" height="56" rx="12" fill="#FFFFFF" stroke="#A33647" stroke-width="2.3" />
+  <text x="129" y="641.87" fill="#A33647" font-family="Liberation Sans, Arial, sans-serif" font-size="23" font-weight="700" text-anchor="middle">beforeMount</text>
+  <polyline points="481.00,634.00 251.00,634.00" stroke="#A33647" stroke-width="2.5" fill="none" stroke-dasharray="10 7" />
+  <polygon points="254.00,628.30 242,634 254.00,639.70" stroke="#A33647" fill="#A33647" stroke-width="1" />
+  <rect x="300.0" y="676.0" width="362" height="76" rx="12" fill="#E6F5EE" stroke="#146C59" stroke-width="2.3" />
+  <text x="481" y="708.87" fill="#146C59" font-family="Liberation Sans, Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle">Первая отрисовка</text>
+  <text x="481" y="734.87" fill="#146C59" font-family="Liberation Sans, Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle">и вставка узлов в DOM</text>
+  <polyline points="481.00,752.00 481.00,822.00" stroke="#172B42" stroke-width="2.5" fill="none" />
+  <polygon points="475.30,819.00 481,831 486.70,819.00" stroke="#172B42" fill="#172B42" stroke-width="1" />
+  <rect x="16.0" y="761.0" width="226" height="56" rx="12" fill="#FFFFFF" stroke="#A33647" stroke-width="2.3" />
+  <text x="129" y="796.87" fill="#A33647" font-family="Liberation Sans, Arial, sans-serif" font-size="23" font-weight="700" text-anchor="middle">mounted</text>
+  <polyline points="481.00,789.00 251.00,789.00" stroke="#A33647" stroke-width="2.5" fill="none" stroke-dasharray="10 7" />
+  <polygon points="254.00,783.30 242,789 254.00,794.70" stroke="#A33647" fill="#A33647" stroke-width="1" />
+  <rect x="319.0" y="831.0" width="324" height="84" rx="39" fill="#EAF3FF" stroke="#235B9C" stroke-width="2.3" />
+  <text x="481" y="867.71" fill="#235B9C" font-family="Liberation Sans, Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle">Компонент</text>
+  <text x="481" y="894.71" fill="#235B9C" font-family="Liberation Sans, Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle">смонтирован</text>
+  <polyline points="643.00,873.00 697.00,873.00 697.00,704.00 855.00,704.00 855.00,746.00" stroke="#172B42" stroke-width="2.5" fill="none" />
+  <polygon points="849.30,743.00 855,755 860.70,743.00" stroke="#172B42" fill="#172B42" stroke-width="1" />
+  <text x="855" y="651.02" fill="#172B42" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="400" text-anchor="middle">Изменились данные</text>
+  <text x="855" y="676.02" fill="#172B42" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="400" text-anchor="middle">для отрисовки</text>
+  <rect x="722.5" y="755.0" width="265" height="58" rx="12" fill="#FFFFFF" stroke="#A33647" stroke-width="2.3" />
+  <text x="855" y="791.87" fill="#A33647" font-family="Liberation Sans, Arial, sans-serif" font-size="23" font-weight="700" text-anchor="middle">beforeUpdate</text>
+  <polyline points="855.00,813.00 855.00,834.00" stroke="#172B42" stroke-width="2.5" fill="none" />
+  <polygon points="849.30,831.00 855,843 860.70,831.00" stroke="#172B42" fill="#172B42" stroke-width="1" />
+  <rect x="713.0" y="843.0" width="284" height="76" rx="12" fill="#E6F5EE" stroke="#146C59" stroke-width="2.3" />
+  <text x="855" y="875.87" fill="#146C59" font-family="Liberation Sans, Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle">Повторная отрисовка</text>
+  <text x="855" y="901.87" fill="#146C59" font-family="Liberation Sans, Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle">и обновление DOM</text>
+  <polyline points="855.00,919.00 855.00,941.00" stroke="#172B42" stroke-width="2.5" fill="none" />
+  <polygon points="849.30,938.00 855,950 860.70,938.00" stroke="#172B42" fill="#172B42" stroke-width="1" />
+  <rect x="722.5" y="950.0" width="265" height="58" rx="12" fill="#FFFFFF" stroke="#A33647" stroke-width="2.3" />
+  <text x="855" y="986.87" fill="#A33647" font-family="Liberation Sans, Arial, sans-serif" font-size="23" font-weight="700" text-anchor="middle">updated</text>
+  <polyline points="722.50,979.00 675.00,979.00 675.00,898.00 652.00,898.00" stroke="#172B42" stroke-width="2.5" fill="none" />
+  <polygon points="655.00,892.30 643,898 655.00,903.70" stroke="#172B42" fill="#172B42" stroke-width="1" />
+  <polyline points="481.00,915.00 481.00,1041.00" stroke="#172B42" stroke-width="2.5" fill="none" />
+  <polygon points="475.30,1038.00 481,1050 486.70,1038.00" stroke="#172B42" fill="#172B42" stroke-width="1" />
+  <text x="315" y="955.52" fill="#172B42" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="400" text-anchor="middle">Удаление компонента</text>
+  <rect x="16.0" y="973.0" width="226" height="56" rx="12" fill="#FFFFFF" stroke="#A33647" stroke-width="2.3" />
+  <text x="129" y="1008.87" fill="#A33647" font-family="Liberation Sans, Arial, sans-serif" font-size="23" font-weight="700" text-anchor="middle">beforeUnmount</text>
+  <polyline points="481.00,1001.00 251.00,1001.00" stroke="#A33647" stroke-width="2.5" fill="none" stroke-dasharray="10 7" />
+  <polygon points="254.00,995.30 242,1001 254.00,1006.70" stroke="#A33647" fill="#A33647" stroke-width="1" />
+  <rect x="305.0" y="1050.0" width="352" height="80" rx="39" fill="#EAF3FF" stroke="#235B9C" stroke-width="2.3" />
+  <text x="481" y="1084.71" fill="#235B9C" font-family="Liberation Sans, Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle">Компонент</text>
+  <text x="481" y="1111.71" fill="#235B9C" font-family="Liberation Sans, Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle">размонтирован</text>
+  <rect x="16.0" y="1062.0" width="226" height="56" rx="12" fill="#FFFFFF" stroke="#A33647" stroke-width="2.3" />
+  <text x="129" y="1097.87" fill="#A33647" font-family="Liberation Sans, Arial, sans-serif" font-size="23" font-weight="700" text-anchor="middle">unmounted</text>
+  <polyline points="305.00,1090.00 251.00,1090.00" stroke="#A33647" stroke-width="2.5" fill="none" stroke-dasharray="10 7" />
+  <polygon points="254.00,1084.30 242,1090 254.00,1095.70" stroke="#A33647" fill="#A33647" stroke-width="1" />
+  <text x="520" y="1175.18" fill="#172B42" font-family="Liberation Sans, Arial, sans-serif" font-size="21" font-weight="400" text-anchor="middle">По схеме Vue.js 3  ·  vuejs.org/guide/essentials/lifecycle.html#lifecycle-diagram</text>
+</svg>
