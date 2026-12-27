@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Подсчёт символов, слов и предложений</title>
+</head>
+<body style="margin: 0; padding: 24px 12px; background: #edf2f7;
+             color: #17243b; font-family: system-ui, sans-serif">
+  <main id="app" style="max-width: 640px; margin: auto; padding: 24px;
+                        background: white; border-radius: 12px">
+    <h1 style="margin-top: 0">Подсчёт символов, слов и предложений</h1>
+    <p>
+      <label for="counted-text">Текст для подсчёта</label><br>
+      <textarea id="counted-text" rows="4" v-model.lazy="text"
+                aria-describedby="instruction"
+                style="width: 100%; box-sizing: border-box; padding: 8px">
+      </textarea>
+    </p>
+    <p id="instruction">Подсчёт обновится, когда поле потеряет фокус.</p>
+    <p role="status" style="padding: 12px; background: #edf2f7">
+      Символов {{ counts.characters }} · слов {{ counts.words }} ·
+      предложений {{ counts.sentences }}
+    </p>
+  </main>
+  <script src="vendor/vue.global.prod.js"></script>
+  <script>
+    const characters = new Intl.Segmenter('ru');
+    const words = new Intl.Segmenter('ru', { granularity: 'word' });
+    const sentences = new Intl.Segmenter('ru', { granularity: 'sentence' });
+
+    Vue.createApp({
+      data() {
+        return { text: '' };
+      },
+      computed: {
+        counts() {
+          return {
+            characters: Array.from(characters.segment(this.text)).length,
+            words: Array.from(words.segment(this.text))
+              .filter(part => part.isWordLike).length,
+            sentences: Array.from(sentences.segment(this.text))
+              .filter(part => /[\p{L}\p{N}]/u.test(part.segment)).length
+          };
+        }
+      }
+    }).mount('#app');
+  </script>
+</body>
+</html>
